@@ -9,7 +9,7 @@ export async function getVisibleArticles() {
 
 export async function getSortedArticles() {
 	const articles = await getVisibleArticles();
-	return articles.sort(
+	return articles.filter((article) => !article.data.draft).sort(
 		(a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf(),
 	);
 }

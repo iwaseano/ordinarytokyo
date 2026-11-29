@@ -1,0 +1,119 @@
+import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import { cp, mkdtemp, readFile, rm, symlink, writeFile } from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
+import test from 'node:test';
+import vm from 'node:vm';
+import sharp from 'sharp';
+import ts from 'typescript';
+
+test('表示切替は絞り込みや件数を変えず、リセット後も表示形式を維持する', async () => {
+	const source = await readFile('src/pages/guides.astro', 'utf8');
+	const script = source.match(/<script>([\s\S]*?)<\/script>/)?.[1];
+	assert.ok(script);
+	const element = (dataset = {}) => ({
+		dataset, hidden: true, textContent: '', attributes: {},
+		addEventListener(type, handler) { this[type] = handler; },
+		setAttribute(name, value) { this.attributes[name] = value; },
+	});
+	const cards = [
+		element({ domain: 'food', stage: 'first-trip' }),
+		element({ domain: 'shopping', stage: 'first-trip' }),
+	];
+	const filters = [
+		element({ filter: 'domain', value: '' }),
+		element({ filter: 'domain', value: 'food' }),
+		element({ filter: 'stage', value: '' }),
+		element({ filter: 'stage', value: 'repeat' }),
+	];
+	const views = [element({ view: 'cards' }), element({ view: 'list' })];
+	const results = { classList: { toggle(_name, enabled) { this.list = enabled; } } };
+	const count = element();
+	const empty = element();
+	const reset = element();
+	const view = element();
+	const filterContainer = element();
+	const singles = {
+		'.guide-filters': filterContainer, '.guide-count': count, '.guides-empty': empty,
+		'[data-reset-filters]': reset, '.guide-view': view, '.guide-results': results,
+	};
+	vm.runInNewContext(ts.transpile(script), {
+		document: {
+			querySelector: (selector) => singles[selector],
+			querySelectorAll: (selector) => ({
+				'.article-card': cards, '[data-filter]': filters, '[data-view]': views,
+			})[selector],
+		},
+		window: { location: { search: '?domain=food' } },
+		URLSearchParams,
+	});
+	assert.equal(count.textContent, '1 guide');
+	views[1].click();
+	assert.equal(results.classList.list, true);
+	assert.equal(views[1].attributes['aria-pressed'], 'true');
+	assert.equal(views[0].attributes['aria-pressed'], 'false');
+	assert.deepEqual(cards.map((card) => card.hidden), [false, true]);
+	filters[3].click();
+	assert.equal(count.textContent, '0 guides');
+	assert.equal(empty.hidden, false);
+	reset.click();
+	assert.equal(count.textContent, '2 guides');
+	assert.equal(results.classList.list, true);
+	views[0].click();
+	assert.equal(results.classList.list, false);
+	assert.deepEqual(cards.map((card) => card.hidden), [false, false]);
+});
+
+test('一覧に公開記事だけを新着順で表示し、サムネイルとフォールバックを生成する', async () => {
+	const root = process.cwd();
+	const project = await mkdtemp(path.join(os.tmpdir(), 'ordinary-tokyo-guides-'));
+	try {
+		for (const name of ['src', 'scripts', 'public', 'astro.config.mjs', 'package.json', 'tsconfig.json']) {
+			await cp(path.join(root, name), path.join(project, name), { recursive: true });
+		}
+		await symlink(path.join(root, 'node_modules'), path.join(project, 'node_modules'), 'dir');
+		const configPath = path.join(project, 'astro.config.mjs');
+		const config = await readFile(configPath, 'utf8');
+		await writeFile(configPath, config.replace('export default defineConfig({', "export default defineConfig({\n\tcacheDir: './.astro-cache',"));
+		const original = await readFile(path.join(root, 'src/content/articles/saizeriya-ordering.md'), 'utf8');
+		const fixture = original
+			.replace('slug: saizeriya-ordering', 'slug: thumbnail-fixture')
+			.replace('heroImage: "./images/hero.webp"\n', '')
+			.replace(/publishedAt: "[^"]+"/, 'publishedAt: "2099-01-01"');
+		await writeFile(path.join(project, 'src/content/articles/thumbnail-fixture.md'), fixture);
+		await writeFile(
+			path.join(project, 'src/content/articles/draft-fixture.md'),
+			fixture.replace('slug: thumbnail-fixture', 'slug: draft-fixture').replace('draft: false', 'draft: true'),
+		);
+		const svgArticlePath = path.join(project, 'src/content/articles/konbini-first-buys.md');
+		const svgArticle = await readFile(svgArticlePath, 'utf8');
+		await writeFile(svgArticlePath, svgArticle.replace('./images/hero.webp', './images/hero.svg'));
+		execFileSync('npm', ['run', 'build'], {
+			cwd: project, encoding: 'utf8', stdio: 'pipe',
+			env: { ...process.env, PUBLIC_SHOW_DRAFTS: 'true', PUBLIC_ADSENSE_CLIENT_ID: 'ca-pub-test' },
+		});
+		const guides = await readFile(path.join(project, 'dist/guides/index.html'), 'utf8');
+		const home = await readFile(path.join(project, 'dist/index.html'), 'utf8');
+		const stage = await readFile(path.join(project, 'dist/stage/first-trip/index.html'), 'utf8');
+		const domain = await readFile(path.join(project, 'dist/domain/food/index.html'), 'utf8');
+		const related = await readFile(path.join(project, 'dist/saizeriya-ordering/index.html'), 'utf8');
+		for (const html of [guides, home, stage, domain, related]) {
+			assert.doesNotMatch(html, /href="\/draft-fixture\/"/);
+		}
+		assert.ok(guides.indexOf('href="/thumbnail-fixture/"') < guides.indexOf('href="/saizeriya-ordering/"'));
+		assert.match(guides, /href="\/thumbnail-fixture\/"><img class="article-card__image" src="\/og-default\.svg"[^>]*loading="lazy"/);
+		assert.match(guides, /href="\/konbini-first-buys\/"><img src="[^"]+\.svg"[^>]*loading="lazy"[^>]*class="article-card__image"/);
+		const thumbnail = guides.match(/<img src="([^"]+\.webp)"[^>]*loading="lazy"[^>]*class="article-card__image"/);
+		assert.ok(thumbnail);
+		const metadata = await sharp(path.join(project, 'dist', thumbnail[1])).metadata();
+		assert.equal(metadata.width, 640);
+		assert.equal(metadata.height, 360);
+		assert.match(guides, /class="guide-filters" hidden/);
+		assert.match(guides, /https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=ca-pub-test/);
+		assert.deepEqual(await readFile(path.join(project, 'dist/ads.txt')), await readFile(path.join(project, 'public/ads.txt')));
+		assert.match(await readFile(path.join(project, 'dist/sitemap.xml'), 'utf8'), /https:\/\/ordinarytokyo\.com\/guides\//);
+	} finally {
+		await rm(project, { recursive: true, force: true });
+	}
+});

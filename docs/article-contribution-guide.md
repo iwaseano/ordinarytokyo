@@ -102,6 +102,8 @@ galleries:
 
 `draft`は省略可能で、省略時は`false`です。`affiliateLinks`と`faq`も省略可能で、省略時は空配列になります。省略する場合も含め、テンプレートを使って項目を確認してください。
 
+`draft: true`の記事は、開発・下書きプレビューを含めてカードや全記事一覧、件数には表示されません。開発サーバーまたは下書きプレビューでは記事URLを直接開いて確認します。
+
 - `stage`は`first-trip`、`repeat`、`live-like-local`から選びます。
 - `domain`は`food`、`shopping`、`infrastructure`、`local-places`から選びます。新しいdomainが必要なら、記事を追加する前に担当者へ相談してください。
 - `chain`は[サイト設定](../src/data/site.ts)にあるIDを使います。新しいチェーンの追加も担当者と調整してください。

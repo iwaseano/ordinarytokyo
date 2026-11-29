@@ -1,5 +1,7 @@
 ---
+import { Image } from 'astro:assets';
 import type { CollectionEntry } from 'astro:content';
+import type { ImageMetadata } from 'astro';
 import { getArticlePath } from '../data/articles';
 import { STAGES, domainInfo } from '../data/site';
 import { formatDate } from '../utils/format';
@@ -11,10 +13,34 @@ interface Props {
 const { article } = Astro.props;
 const stageTitle = STAGES[article.data.stage].title;
 const domainTitle = domainInfo(article.data.domain).title;
+const images = import.meta.glob<{ default: ImageMetadata }>(
+	'/src/assets/articles/**/images/*.{svg,png,jpg,jpeg,webp,avif}',
+	{ eager: true },
+);
+const relativeImage = article.data.heroImage?.replace(/^\.\//, '');
+const imagePath = relativeImage ? `/src/assets/articles/${article.data.slug}/${relativeImage}` : undefined;
+const image = imagePath ? images[imagePath] : undefined;
+
+if (imagePath && !image) {
+	console.warn(`Hero image not found for "${article.data.slug}": expected ${imagePath}. Using /og-default.svg.`);
+}
 ---
 
-<article class="article-card">
+<article class="article-card" data-domain={article.data.domain} data-stage={article.data.stage}>
 	<a class="article-card__link" href={getArticlePath(article.data.slug)}>
+		{image ? (
+			<Image
+				class="article-card__image"
+				src={image.default}
+				alt={article.data.heroAlt ?? ''}
+				width={640}
+				height={360}
+				format={article.data.heroImage?.toLowerCase().endsWith('.svg') ? 'svg' : 'webp'}
+				loading="lazy"
+			/>
+		) : (
+			<img class="article-card__image" src="/og-default.svg" alt="" width="640" height="360" loading="lazy" />
+		)}
 		<p class="article-card__meta">{stageTitle} · {domainTitle}</p>
 		<div class="article-card__body">
 			<h3>{article.data.title}</h3>
