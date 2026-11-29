@@ -14,6 +14,7 @@ export async function GET() {
 	const articles = await getVisibleArticles();
 	const staticPaths = [
 		'/',
+		'/guides/',
 		'/about/',
 		'/privacy-policy/',
 		'/affiliate-disclosure/',
