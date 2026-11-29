@@ -5,6 +5,7 @@ import type { ImageMetadata } from 'astro';
 import AdSlot from '../components/AdSlot.astro';
 import ArticleList from '../components/ArticleList.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
+import GalleryContent from '../components/GalleryContent.astro';
 import SiteLayout from '../layouts/SiteLayout.astro';
 import { getAffiliateLink } from '../data/affiliate';
 import { getArticlePath, getSayPhraseId, getSortedArticles } from '../data/articles';
@@ -181,7 +182,9 @@ const structuredData = JSON.stringify([
 		<AdSlot position="top" />
 
 		<article id="guide" class="article-body">
-			<Content />
+			<GalleryContent slug={data.slug} galleries={data.galleries} images={heroImages}>
+				<Content />
+			</GalleryContent>
 		</article>
 
 		<section id="measured" aria-labelledby="measured-heading">
