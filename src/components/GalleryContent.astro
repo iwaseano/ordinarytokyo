@@ -1,0 +1,136 @@
+---
+import { getImage } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import type { CollectionEntry } from 'astro:content';
+
+interface Props {
+	slug: string;
+	galleries: CollectionEntry<'articles'>['data']['galleries'];
+	images: Record<string, { default: ImageMetadata }>;
+}
+
+const { slug, galleries, images } = Astro.props;
+const body = await Astro.slots.render('default');
+const marker = /<!--\s*gallery:([a-z0-9]+(?:-[a-z0-9]+)*)\s*-->/g;
+const matches = [...body.matchAll(marker)];
+
+function escapeHtml(value: string): string {
+	return value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+		.replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+}
+
+const rendered = await Promise.all(matches.map(async (match) => {
+	const key = match[1];
+	const photos = galleries && Object.hasOwn(galleries, key) ? galleries[key] : undefined;
+	if (!photos?.length) return '';
+
+	const slides = await Promise.all(photos.map(async (photo) => {
+		const imagePath = `/src/assets/articles/${slug}/${photo.src.slice(2)}`;
+		const image = images[imagePath]?.default;
+		if (!image) throw new Error(`Gallery image not found for "${slug}": ${imagePath}`);
+
+		const thumbHeight = Math.min(image.height, 680);
+		const thumbWidth = Math.max(1, Math.round(image.width * thumbHeight / image.height));
+		const scale = Math.min(1, 1800 / image.width, 1800 / image.height);
+		const [thumb, full] = await Promise.all([
+			getImage({ src: image, width: thumbWidth, height: thumbHeight, format: 'webp', quality: 80 }),
+			getImage({
+				src: image,
+				width: Math.max(1, Math.round(image.width * scale)),
+				height: Math.max(1, Math.round(image.height * scale)),
+				format: 'webp',
+				quality: 85,
+			}),
+		]);
+		const alt = escapeHtml(photo.alt);
+		const caption = escapeHtml(photo.caption ?? '');
+		return `<figure class="photo-gallery__slide" style="--photo-ratio: ${image.width / image.height}">
+			<a class="photo-gallery__link" href="${escapeHtml(full.src)}" data-caption="${caption}" aria-label="View photo: ${alt}"><img src="${escapeHtml(thumb.src)}" alt="${alt}" width="${thumbWidth}" height="${thumbHeight}" loading="lazy" decoding="async"></a>
+			<figcaption>${caption}</figcaption>
+		</figure>`;
+	}));
+	const label = escapeHtml(key.replaceAll('-', ' '));
+	return `<section class="photo-gallery" aria-label="Photos: ${label}">
+		<div class="photo-gallery__track">${slides.join('')}</div>
+		<div class="photo-gallery__controls" hidden>
+			<button type="button" data-gallery-previous aria-label="Previous photos">‹</button>
+			<button type="button" data-gallery-next aria-label="Next photos">›</button>
+		</div>
+		<dialog class="photo-gallery__dialog" aria-label="Photo viewer">
+			<div class="photo-gallery__viewer">
+				<button type="button" data-gallery-close aria-label="Close">×</button>
+				<img alt="">
+				<p class="photo-gallery__caption"></p>
+				<div class="photo-gallery__dialog-controls">
+					<button type="button" data-dialog-previous aria-label="Previous photo">‹</button>
+					<button type="button" data-dialog-next aria-label="Next photo">›</button>
+				</div>
+			</div>
+		</dialog>
+	</section>`;
+}));
+let index = 0;
+const html = body.replace(marker, () => rendered[index++]);
+---
+
+<Fragment set:html={html} />
+
+<script>
+	for (const gallery of document.querySelectorAll<HTMLElement>('.photo-gallery')) {
+		const track = gallery.querySelector<HTMLElement>('.photo-gallery__track');
+		const controls = gallery.querySelector<HTMLElement>('.photo-gallery__controls');
+		const dialog = gallery.querySelector<HTMLDialogElement>('dialog');
+		const image = dialog?.querySelector<HTMLImageElement>('img');
+		const caption = dialog?.querySelector<HTMLElement>('.photo-gallery__caption');
+		const slides = [...gallery.querySelectorAll<HTMLAnchorElement>('.photo-gallery__link')];
+		if (!track || !controls || !dialog || !image || !caption || !slides.length) {
+			console.error('Incomplete photo gallery markup', gallery);
+			continue;
+		}
+
+		const viewerImage = image;
+		const viewerCaption = caption;
+		controls.hidden = false;
+		let current = 0;
+		function showPhoto(index: number) {
+			current = (index + slides.length) % slides.length;
+			const slide = slides[current];
+			viewerImage.src = slide.href;
+			viewerImage.alt = slide.querySelector('img')?.alt ?? '';
+			viewerCaption.textContent = slide.dataset.caption ?? '';
+			viewerCaption.hidden = !viewerCaption.textContent;
+		}
+		slides.forEach((slide, index) => {
+			slide.addEventListener('click', (event) => {
+				if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+				event.preventDefault();
+				showPhoto(index);
+				dialog.showModal();
+			});
+		});
+		gallery.querySelector('[data-gallery-previous]')?.addEventListener('click', () =>
+			track.scrollBy({ left: -track.clientWidth * 0.8, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' }));
+		gallery.querySelector('[data-gallery-next]')?.addEventListener('click', () =>
+			track.scrollBy({ left: track.clientWidth * 0.8, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' }));
+		track.addEventListener('wheel', (event) => {
+			if (!event.shiftKey || !event.deltaY || event.deltaX) return;
+			event.preventDefault();
+			track.scrollBy({ left: Math.sign(event.deltaY) * track.clientWidth * 0.8 });
+		}, { passive: false });
+		dialog.querySelector('[data-gallery-close]')?.addEventListener('click', () => dialog.close());
+		dialog.querySelector('[data-dialog-previous]')?.addEventListener('click', () => showPhoto(current - 1));
+		dialog.querySelector('[data-dialog-next]')?.addEventListener('click', () => showPhoto(current + 1));
+		dialog.addEventListener('keydown', (event) => {
+			if (event.key === 'Escape') { event.preventDefault(); dialog.close(); }
+			if (event.key === 'ArrowLeft') { event.preventDefault(); showPhoto(current - 1); }
+			if (event.key === 'ArrowRight') { event.preventDefault(); showPhoto(current + 1); }
+		});
+		dialog.addEventListener('click', (event) => {
+			if (event.target !== dialog) return;
+			const rect = dialog.getBoundingClientRect();
+			if (event.clientX < rect.left || event.clientX > rect.right ||
+				event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+		});
+		dialog.addEventListener('close', () => { image.removeAttribute('src'); });
+	}
+</script>

@@ -23,22 +23,26 @@ const recent = articles.slice(0, 6);
 					that make daily life in Japan work.
 				</p>
 				<p class="hero-copy">
-					Every guide comes with phrase cards in big, clear Japanese. No pronunciation needed — just open the page and show the card to the staff.
+					<strong>Based on real experience, not just research.</strong><br />
+					I live in Tokyo, and these guides come from my everyday life here — going to the shops, ordering the food, and paying at the register myself.
 				</p>
 				<div class="hero-actions">
 					<a class="button" href="/stage/first-trip/">Start with your first trip</a>
 					<a class="hero-stage-link" href="#stage-heading">See all starting points</a>
 				</div>
 			</div>
-			<div class="show-card sample-card sample-card--hero">
-				<div class="sample-card__inner">
-					<p class="sample-card__brand"><span aria-hidden="true">O</span> Ordinary Tokyo</p>
-					<div class="sample-card__phrase">
-						<p class="sample-card__jp" lang="ja">見てくれてありがとう</p>
-						<p class="sample-card__romaji">Mite kurete arigatou</p>
-						<p class="sample-card__en">Thanks for stopping by.</p>
+			<div>
+				<div class="show-card sample-card sample-card--hero">
+					<div class="sample-card__inner">
+						<p class="sample-card__brand"><span aria-hidden="true">O</span> Ordinary Tokyo</p>
+						<div class="sample-card__phrase">
+							<p class="sample-card__jp" lang="ja">見てくれてありがとう</p>
+							<p class="sample-card__romaji">Mite kurete arigatou</p>
+							<p class="sample-card__en">Thanks for stopping by.</p>
+						</div>
 					</div>
 				</div>
+				<p class="hero-card-caption">Every guide comes with phrase cards in big, clear Japanese. No pronunciation needed — just open the page and show the card to the staff.</p>
 			</div>
 		</section>
 
@@ -90,11 +94,15 @@ const recent = articles.slice(0, 6);
 			</div>
 			<div class="stage-grid">
 				{Object.entries(STAGES).map(([id, stage]) => (
-					<a class="entry-card" href={`/stage/${id}/`}>
+					<a class="entry-card" href={`/guides/?stage=${id}`}>
 						<h3>{stage.title}</h3>
 						<p>{stage.description}</p>
 					</a>
 				))}
+				<a class="entry-card" href="/guides/">
+					<h3>All guides</h3>
+					<p>{articles.length} {articles.length === 1 ? 'guide' : 'guides'}</p>
+				</a>
 			</div>
 		</section>
 
@@ -107,7 +115,7 @@ const recent = articles.slice(0, 6);
 			</div>
 			<div class="domain-grid">
 				{Object.entries(DOMAINS).map(([id, domain]) => (
-					<a class="entry-card" href={`/domain/${id}/`}>
+					<a class="entry-card" href={`/guides/?domain=${id}`}>
 						<h3>{domain.title}</h3>
 						<p>{domain.description}</p>
 					</a>
@@ -156,6 +164,12 @@ const recent = articles.slice(0, 6);
 		min-height: 44px;
 		align-items: center;
 		font-weight: 650;
+	}
+
+	.hero-card-caption {
+		margin: 0.75rem 0 0;
+		color: #4a5058;
+		font-size: 0.94rem;
 	}
 
 	#stage-heading {

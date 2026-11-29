@@ -28,6 +28,26 @@ const articleSchema = z.object({
 	checkedAt: z.coerce.date(),
 	heroImage: z.string().min(1).optional(),
 	heroAlt: z.string().min(1).optional(),
+	galleries: z.record(
+		z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
+		z.array(z.object({
+			src: z.string().regex(/^\.\/images\/[a-z0-9]+(?:-[a-z0-9]+)*\.jpg$/),
+			alt: z.string().trim().min(1),
+			caption: z.string().optional(),
+		}).strict()),
+	).superRefine((galleries, ctx) => {
+		for (const [key, photos] of Object.entries(galleries)) {
+			photos.forEach((photo, index) => {
+				if (!photo.src.startsWith(`./images/${key}-`) || photo.src === `./images/${key}-.jpg`) {
+					ctx.addIssue({
+						code: 'custom',
+						path: [key, index, 'src'],
+						message: `gallery image filename must start with "${key}-" followed by a subject`,
+					});
+				}
+			});
+		}
+	}).optional(),
 	draft: z.boolean().default(false),
 	measured: z
 		.array(

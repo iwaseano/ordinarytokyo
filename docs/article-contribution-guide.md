@@ -69,6 +69,26 @@ faq: []
 
 `heroImage`と`heroAlt`は画像を使う場合の項目です。画像が不要なら両方を省略できます。独自画像のパスが見つからない場合も共通画像が使われます。
 
+### 店舗写真のギャラリー
+
+写真を`src/assets/articles/<slug>/images/`に置き、Front Matterに任意の`galleries`を追加します。キーは英小文字・数字・ハイフンのセクションIDです。ファイル名は`<セクションID>-<被写体>.jpg`とし、被写体は短い英語のkebab-caseで記入します。日本語・空白・大文字・連番は使わず、表示順は配列順で指定します。各写真の`src`と、内容を説明する英語の`alt`は必須、`caption`は任意です。キャプションはサムネイルの下と拡大表示の両方に表示されます。実際の写真と確認済みの情報に合わせて記入します。
+
+```yaml
+galleries:
+  gogo-curry:
+    - src: "./images/gogo-curry-kiosk.jpg"
+      alt: "Go Go Curry ordering kiosk"
+      caption: "The ordering kiosk."
+```
+
+本文の表示したい場所に、対応するIDのコメントを単独で置きます。
+
+```md
+<!-- gallery:gogo-curry -->
+```
+
+写真がない場合やキーに対応する写真がない場合、マーカーは表示されません。マーカーがないキーの写真は表示されません。指定された写真のファイルが見つからない場合はビルドが失敗するので、配置場所とファイル名を確認してください。JavaScriptが無効でも写真は横スクロールでき、画像リンクから拡大画像を開けます。
+
 ### 必須項目
 
 次の項目はFront Matterから省略できません。
@@ -81,6 +101,8 @@ faq: []
 - 各`phrasesSay`項目: `jp`、`romaji`、`en`、`situation`
 
 `draft`は省略可能で、省略時は`false`です。`affiliateLinks`と`faq`も省略可能で、省略時は空配列になります。省略する場合も含め、テンプレートを使って項目を確認してください。
+
+`draft: true`の記事は、開発・下書きプレビューを含めてカードや全記事一覧、件数には表示されません。開発サーバーまたは下書きプレビューでは記事URLを直接開いて確認します。
 
 - `stage`は`first-trip`、`repeat`、`live-like-local`から選びます。
 - `domain`は`food`、`shopping`、`infrastructure`、`local-places`から選びます。新しいdomainが必要なら、記事を追加する前に担当者へ相談してください。

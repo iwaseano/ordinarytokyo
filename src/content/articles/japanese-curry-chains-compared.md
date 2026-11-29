@@ -7,8 +7,8 @@ domain: food
 tags: [curry, chain-restaurants, comparison, coco-ichibanya, kanazawa-curry, first-trip]
 chain: [coco-ichibanya, gogo-curry, my-curry-shokudo, hinoya-curry]
 publishedAt: "2026-11-26"
-updatedAt: "2026-11-26"
-checkedAt: "2026-11-26"
+updatedAt: "2026-11-29"
+checkedAt: "2026-11-29"
 heroImage: "./images/hero.webp"
 heroAlt: "Illustration of Japanese curry and rice on a plate"
 draft: false
@@ -21,6 +21,10 @@ measured:
     priceJpy: 950
     place: "Go Go Curry, Tokyo"
     note: "Menu price checked 2026-11-26; Go Go Curry prices vary by store. Tax included. A plain Go Go Curry (no cutlet) in medium is ¥700. Replace with the actual price paid at the field check."
+  - item: "Chicken Katsu Curry (medium size)"
+    priceJpy: 1030
+    place: "Go Go Curry, Tokyo"
+    note: "Measured in-store: price as paid, confirmed by the receipt on 2026-11-29. Tax included."
   - item: "Original Curry (regular size)"
     priceJpy: 550
     place: "My Curry Shokudo, Tokyo"
@@ -88,9 +92,9 @@ phrasesSay:
     romaji: "Toppingu ni chiizu o tsuika shite kudasai"
     en: "Please add cheese as a topping."
     situation: "At CoCo Ichibanya, toppings are half the fun. Point at the topping on the menu photo while you say this — cheese, spinach, and a soft egg are the classic first choices."
-  - jp: "キャベツのおかわりはできますか？"
-    romaji: "Kyabetsu no okawari wa dekimasu ka?"
-    en: "Can I get a refill of cabbage?"
+  - jp: "キャベツのおかわりをください"
+    romaji: "Kyabetsu no okawari o kudasai"
+    en: "More cabbage, please."
     situation: "At Go Go Curry, the shredded cabbage on the plate is part of the style and refills are free at many stores. This is how you ask for more."
   - jp: "福神漬けをください"
     romaji: "Fukujinzuke o kudasai"
@@ -105,6 +109,23 @@ phrasesSay:
     en: "It was delicious."
     situation: "The compliment to show or say as you pay or leave, ideally paired with gochisousama. Staff hear it as genuine praise, and it costs nothing."
 affiliateLinks: []
+galleries:
+  gogo-curry:
+    - src: "./images/gogo-curry-kiosk.jpg"
+      alt: "Go Go Curry ordering kiosk showing language and dining options"
+      caption: "The ordering kiosk offers several language options."
+    - src: "./images/gogo-curry-payment-machine.jpg"
+      alt: "Go Go Curry payment machine with coin and banknote slots"
+      caption: "The payment machine has separate slots for coins and banknotes."
+    - src: "./images/gogo-curry-receipt.jpg"
+      alt: "Receipt for a medium chicken katsu curry at Go Go Curry"
+      caption: "The receipt shows a medium chicken katsu curry for ¥1,030. The number printed on it is your reception number — you are called by this number when your order is ready."
+    - src: "./images/gogo-curry-chicken-katsu-curry.jpg"
+      alt: "Chicken katsu curry with shredded cabbage on a metal plate"
+      caption: "Chicken katsu curry served with shredded cabbage."
+    - src: "./images/gogo-curry-cabbage-refill-sign.jpg"
+      alt: "Go Go Curry sign saying cabbage refills are available"
+      caption: "A sign at the store says cabbage refills are available."
 faq:
   - question: "Is Japanese curry the same as Indian or Thai curry?"
     answer: "No. Japanese curry is thick, mild, and slightly sweet — closer to a stew served over rice. It arrived via British naval cooking in the Meiji era and became home cooking, so the chains in this article taste more like a family dinner than a spice dish."
@@ -182,7 +203,11 @@ Portions are serious. A medium is a full lunch for most people, and the larger s
 
 And because this is Kanazawa curry, **the main event is katsu curry**. The Roast Katsu Curry is the chain's runaway No. 1 plate; the plain curry exists mostly as a base camp for toppings. If you order one thing here, that is the order.
 
+One variation worth knowing — it is the plate photographed for this article: the **Chicken Katsu Curry**. Same paste-thick roux, same cabbage, same stainless plate, but the cutlet is chicken instead of pork. If you care even slightly about calories, this is your order: it eats noticeably lighter while giving up almost nothing of what makes the plate work. As measured for this article, a medium costs ¥1,030.
+
 **The challenge plate.** Go Go Curry also runs a formal food challenge: the **Major Curry World Champion Class** — about 2.5 kilograms of curry, rice, cutlet, and toppings on one plate, limited to five servings a day per store. Finish the whole thing and your photo joins the champions on the chain's official website, which is either immortality or evidence, depending on how the attempt felt. Two structural warnings. The challenge is **eat-in only, and the leftovers cannot be taken home** — the plate is finished at that table or not at all. And 2.5 kg is not a large lunch; it is several lunches in a trench coat. Do not attempt it on a whim, on a dare, or on the theory that curry is mostly liquid — at Go Go, as established above, it is not. Most people never attempt it, and the regulars respect that decision.
+
+<!-- gallery:gogo-curry -->
 
 ## My Curry Shokudo: the curry specialist inside the beef-bowl empire
 
@@ -205,7 +230,8 @@ There is no customisation system to learn and no spice dial to set: one roux, ho
 - **No tipping, anywhere.** All four chains run on exact prices. Coins left behind will be treated as forgotten change.
 - **Go easy on the free pickles.** Fukujinzuke (and the cabbage and table seasonings) are shared, free, and refilled by the store — take what you will actually eat, use the serving spoon or tongs provided, and do not heap a mountain onto the plate as a free side dish.
 - **Do not linger at lunch peak.** These are fast-turnover restaurants. At midday, office workers are queueing behind you; finishing, clearing your tray if the store is self-service, and leaving promptly is the local rhythm. Off-peak, nobody will rush you.
-- **Leave the tray on the table at these four chains.** CoCo Ichi, Go Go, My Curry Shokudo, and Hinoya are staff-clearing restaurants — there is no return counter, and wandering off with your tray in search of one only confuses everyone. What is expected of you is smaller: wipe up your own spills with the napkin or table cloth, leave the dishes grouped neatly, and push your chair in. The exception is a food-court location — there the food court's rules win, and the tray goes back to the shared return stand.
+- **Trays: return yours at three of these chains — CoCo Ichi is the exception.** At Go Go Curry, My Curry Shokudo, and Hinoya, carry your tray and dishes to the return space when you finish; leaving them on the table marks you as a visitor. CoCo Ichibanya alone runs the other way: staff clear the tables, there is no return counter, and wandering off with your tray in search of one only confuses everyone — just wipe up your own spills, leave the dishes grouped neatly, and push your chair in. At food-court locations the food court's rules win over any chain's, and the tray goes back to the shared return stand.
+- **Water is self-service almost everywhere.** At nearly all stores of all four chains, nobody brings water to your table: there is a water station — a dispenser or pitcher with cups — near the counter or the entrance. Pour your own when you sit down, and refill it yourself whenever you like.
 - **Photograph your own food, not the room.** A quick photo of your plate is normal. Filming staff, other customers, or the whole dining room is not.
 
 ## How locals actually choose

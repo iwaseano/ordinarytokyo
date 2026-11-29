@@ -1,0 +1,245 @@
+---
+import ArticleList from '../components/ArticleList.astro';
+import SiteLayout from '../layouts/SiteLayout.astro';
+import { getSortedArticles } from '../data/articles';
+import { DOMAINS, SITE, STAGES } from '../data/site';
+import type { DomainId } from '../data/site';
+
+const articles = await getSortedArticles();
+const domainIds: DomainId[] = ['food', 'infrastructure', 'shopping', 'local-places'];
+---
+
+<SiteLayout title={`All guides | ${SITE.name}`} description={SITE.description} canonicalPath="/guides/">
+	<div class="page-shell">
+		<header class="page-intro">
+			<h1>All guides</h1>
+		</header>
+		<div class="guide-filters" hidden>
+			<fieldset>
+				<legend>Everyday areas</legend>
+				<div class="guide-filters__chips">
+					<button type="button" data-filter="domain" data-value="" aria-pressed="true">All</button>
+					{domainIds.map((id) => (
+						<button type="button" data-filter="domain" data-value={id} aria-pressed="false">{DOMAINS[id].title}</button>
+					))}
+				</div>
+			</fieldset>
+			<fieldset>
+				<legend>Journey stage</legend>
+				<div class="guide-filters__chips">
+					<button type="button" data-filter="stage" data-value="" aria-pressed="true">All</button>
+					{Object.entries(STAGES).map(([id, stage]) => (
+						<button type="button" data-filter="stage" data-value={id} aria-pressed="false">{stage.title}</button>
+					))}
+				</div>
+			</fieldset>
+		</div>
+		<div class="guide-toolbar">
+			<p class="guide-count" aria-live="polite">{articles.length} {articles.length === 1 ? 'guide' : 'guides'}</p>
+			<div class="guide-view" role="group" aria-label="Display mode" hidden>
+				<button type="button" data-view="cards" aria-controls="guide-results" aria-pressed="true">Cards</button>
+				<button type="button" data-view="list" aria-controls="guide-results" aria-pressed="false">List</button>
+			</div>
+		</div>
+		<div id="guide-results" class="guide-results">
+			<ArticleList articles={articles} />
+		</div>
+		<div class="guides-empty" hidden>
+			<p>No guides match these filters.</p>
+			<button class="button" type="button" data-reset-filters>Reset filters</button>
+		</div>
+	</div>
+</SiteLayout>
+
+<script>
+	const filters = document.querySelector<HTMLElement>('.guide-filters');
+	const count = document.querySelector<HTMLElement>('.guide-count');
+	const empty = document.querySelector<HTMLElement>('.guides-empty');
+	const reset = document.querySelector<HTMLButtonElement>('[data-reset-filters]');
+	const cards = [...document.querySelectorAll<HTMLElement>('.article-card')];
+	const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-filter]')];
+
+	if (filters && count && empty && reset) {
+		const params = new URLSearchParams(window.location.search);
+		const initialValue = (axis: string) => {
+			const value = params.get(axis) ?? '';
+			return buttons.some((button) => button.dataset.filter === axis && button.dataset.value === value)
+				? value : '';
+		};
+		let domain = initialValue('domain');
+		let stage = initialValue('stage');
+
+		const update = () => {
+			let visible = 0;
+			for (const card of cards) {
+				const matches = (!domain || card.dataset.domain === domain) && (!stage || card.dataset.stage === stage);
+				card.hidden = !matches;
+				if (matches) visible++;
+			}
+			for (const button of buttons) {
+				const selected = button.dataset.filter === 'domain' ? domain : stage;
+				button.setAttribute('aria-pressed', String(button.dataset.value === selected));
+			}
+			count.textContent = `${visible} ${visible === 1 ? 'guide' : 'guides'}`;
+			empty.hidden = visible !== 0;
+		};
+
+		for (const button of buttons) {
+			button.addEventListener('click', () => {
+				if (button.dataset.filter === 'domain') domain = button.dataset.value ?? '';
+				if (button.dataset.filter === 'stage') stage = button.dataset.value ?? '';
+				update();
+			});
+		}
+		reset.addEventListener('click', () => {
+			domain = '';
+			stage = '';
+			update();
+		});
+		update();
+		filters.hidden = false;
+	}
+
+	const view = document.querySelector<HTMLElement>('.guide-view');
+	const results = document.querySelector<HTMLElement>('.guide-results');
+	const viewButtons = [...document.querySelectorAll<HTMLButtonElement>('[data-view]')];
+	if (view && results) {
+		for (const button of viewButtons) {
+			button.addEventListener('click', () => {
+				results.classList.toggle('guide-results--list', button.dataset.view === 'list');
+				for (const option of viewButtons) {
+					option.setAttribute('aria-pressed', String(option === button));
+				}
+			});
+		}
+		view.hidden = false;
+	}
+</script>
+
+<style>
+	.guide-filters {
+		display: grid;
+		gap: 1.25rem;
+	}
+
+	.guide-filters[hidden],
+	.guide-view[hidden],
+	.guides-empty[hidden] {
+		display: none;
+	}
+
+	fieldset {
+		margin: 0;
+		padding: 0;
+		border: 0;
+	}
+
+	legend {
+		margin-bottom: 0.5rem;
+		font-weight: 700;
+	}
+
+	.guide-filters__chips {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+	}
+
+	.guide-filters__chips button,
+	.guide-view button {
+		min-height: 44px;
+		padding: 0.5rem 1rem;
+		border: 1px solid var(--color-primary);
+		border-radius: 999px;
+		background: transparent;
+		color: var(--color-primary);
+		font: inherit;
+		font-weight: 650;
+		cursor: pointer;
+	}
+
+	.guide-filters__chips button[aria-pressed="true"],
+	.guide-view button[aria-pressed="true"] {
+		background: var(--color-primary);
+		color: white;
+	}
+
+	.guide-toolbar {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: space-between;
+		gap: 0.75rem;
+		margin: 1.5rem 0 1rem;
+	}
+
+	.guide-count {
+		margin: 0;
+		font-weight: 700;
+	}
+
+	.guide-view {
+		display: flex;
+		gap: 0.5rem;
+	}
+
+	.guide-view button {
+		border-radius: 8px;
+	}
+
+	.guide-results--list :global(.article-grid) {
+		grid-template-columns: 1fr;
+		gap: 0.5rem;
+	}
+
+	.guide-results--list :global(.article-card__link) {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) auto;
+		align-items: center;
+		gap: 1rem;
+		padding: 0.85rem 1rem;
+	}
+
+	.guide-results--list :global(.article-card__image),
+	.guide-results--list :global(.article-card__body p),
+	.guide-results--list :global(.article-card__body time) {
+		display: none;
+	}
+
+	.guide-results--list :global(.article-card__body) {
+		grid-column: 1;
+		grid-row: 1;
+		padding: 0;
+	}
+
+	.guide-results--list :global(.article-card__body h3) {
+		margin: 0;
+		font-size: 1rem;
+		line-height: 1.4;
+	}
+
+	.guide-results--list :global(.article-card__meta) {
+		grid-column: 2;
+		grid-row: 1;
+		padding: 0;
+		background: transparent;
+		text-align: right;
+	}
+
+	.guides-empty {
+		margin-top: 1rem;
+	}
+
+	@media (max-width: 600px) {
+		.guide-results--list :global(.article-card__link) {
+			grid-template-columns: 1fr;
+			gap: 0.3rem;
+		}
+
+		.guide-results--list :global(.article-card__meta) {
+			grid-column: 1;
+			grid-row: 2;
+			text-align: left;
+		}
+	}
+</style>
