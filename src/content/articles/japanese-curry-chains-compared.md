@@ -127,6 +127,9 @@ galleries:
       alt: "Go Go Curry sign saying cabbage refills are available"
       caption: "A sign at the store says cabbage refills are available."
   coco-ichibanya:
+    - src: "./images/coco-ichibanya-storefront.jpg"
+      alt: "CoCo Ichibanya storefront at night, with its yellow sign"
+      caption: "The yellow sign makes a CoCo Ichibanya easy to spot, day or night."
     - src: "./images/coco-ichibanya-menu.jpg"
       alt: "CoCo Ichibanya menu book open at the grand menu, with prices for every base curry"
       caption: "The menu book lists every base curry with its price — a plain pork curry is ¥646, tax included."
