@@ -130,9 +130,6 @@ galleries:
     - src: "./images/coco-ichibanya-storefront.jpg"
       alt: "CoCo Ichibanya storefront at night, with its yellow sign"
       caption: "The yellow sign makes a CoCo Ichibanya easy to spot, day or night."
-    - src: "./images/coco-ichibanya-menu.jpg"
-      alt: "CoCo Ichibanya menu book open at the grand menu, with prices for every base curry"
-      caption: "The menu book lists every base curry with its price — a plain pork curry is ¥646, tax included."
     - src: "./images/coco-ichibanya-pork-curry-toppings.jpg"
       alt: "Pork curry topped with crispy chicken, two fried oysters and spinach"
       caption: "A pork curry built the CoCo Ichi way: crispy chicken, two fried oysters and spinach on top, at spice level 1."
@@ -150,7 +147,7 @@ galleries:
       caption: "Spoons and napkins live in a basket on the table — take what you need."
     - src: "./images/coco-ichibanya-water-pitcher.jpg"
       alt: "A water pitcher and the mobile-order QR code on the table"
-      caption: "A pitcher of water sits on the table, next to the QR code for mobile ordering. The first glass is poured by staff; refills are yours to take."
+      caption: "A pitcher of water sits on the table, next to the QR code for mobile ordering. The first glass is poured by staff; refills are yours to take. The small sign on the right advertises power outlets, so you can charge your phone while you eat."
 faq:
   - question: "Is Japanese curry the same as Indian or Thai curry?"
     answer: "No. Japanese curry is thick, mild, and slightly sweet — closer to a stew served over rice. It arrived via British naval cooking in the Meiji era and became home cooking, so the chains in this article taste more like a family dinner than a spice dish."
