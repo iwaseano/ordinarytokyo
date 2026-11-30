@@ -7,8 +7,8 @@ domain: food
 tags: [curry, chain-restaurants, comparison, coco-ichibanya, kanazawa-curry, first-trip]
 chain: [coco-ichibanya, gogo-curry, my-curry-shokudo, hinoya-curry]
 publishedAt: "2026-11-26"
-updatedAt: "2026-11-29"
-checkedAt: "2026-11-29"
+updatedAt: "2026-11-30"
+checkedAt: "2026-11-30"
 heroImage: "./images/hero.webp"
 heroAlt: "Illustration of Japanese curry and rice on a plate"
 draft: false
@@ -16,7 +16,7 @@ measured:
   - item: "Pork curry (standard, 300g rice, default spice)"
     priceJpy: 646
     place: "CoCo Ichibanya, Tokyo"
-    note: "Official price from ichibanya.co.jp, checked 2026-11-26. Tax included, eat-in, Tokyo price (most other regions are ¥21 less on pork-based curries). Takeout costs more. Replace with the actual price paid at the field check."
+    note: "Official price from ichibanya.co.jp, checked 2026-11-26, and confirmed on the menu of a Tokyo store visited on 2026-11-30. Tax included, eat-in, Tokyo price (most other regions are ¥21 less on pork-based curries). Takeout costs more."
   - item: "Roast Katsu Curry (medium size)"
     priceJpy: 950
     place: "Go Go Curry, Tokyo"
@@ -126,6 +126,28 @@ galleries:
     - src: "./images/gogo-curry-cabbage-refill-sign.jpg"
       alt: "Go Go Curry sign saying cabbage refills are available"
       caption: "A sign at the store says cabbage refills are available."
+  coco-ichibanya:
+    - src: "./images/coco-ichibanya-storefront.jpg"
+      alt: "CoCo Ichibanya storefront at night, with its yellow sign"
+      caption: "The yellow sign makes a CoCo Ichibanya easy to spot, day or night."
+    - src: "./images/coco-ichibanya-pork-curry-toppings.jpg"
+      alt: "Pork curry topped with crispy chicken, two fried oysters and spinach"
+      caption: "A pork curry built the CoCo Ichi way: crispy chicken, two fried oysters and spinach on top, at spice level 1."
+    - src: "./images/coco-ichibanya-receipt.jpg"
+      alt: "Order slip for a customised pork curry at CoCo Ichibanya"
+      caption: "The order slip for the plate above — pork curry with three toppings at spice level 1, ¥1,561 in total. Take it to the register when you pay."
+    - src: "./images/coco-ichibanya-tabletop.jpg"
+      alt: "Tabletop condiments at CoCo Ichibanya: a fukujinzuke pickle pot, the tobikara spice shaker and a bottle of sauce"
+      caption: "On the table: the fukujinzuke pickle pot, the red tobikara spice shaker and a bottle of sauce — all free to use."
+    - src: "./images/coco-ichibanya-spoon.jpg"
+      alt: "A spoon in a paper sleeve, with the CoCo Ichibanya name stamped on the handle"
+      caption: "Your spoon arrives in a paper sleeve, the chain's name stamped on the handle."
+    - src: "./images/coco-ichibanya-spoon-basket.jpg"
+      alt: "A basket of wrapped spoons and napkins on the table"
+      caption: "Spoons and napkins live in a basket on the table — take what you need."
+    - src: "./images/coco-ichibanya-water-pitcher.jpg"
+      alt: "A water pitcher and the mobile-order QR code on the table"
+      caption: "A pitcher of water sits on the table, next to the QR code for mobile ordering. The first glass is poured by staff; refills are yours to take. The small sign on the right advertises power outlets, so you can charge your phone while you eat."
 faq:
   - question: "Is Japanese curry the same as Indian or Thai curry?"
     answer: "No. Japanese curry is thick, mild, and slightly sweet — closer to a stew served over rice. It arrived via British naval cooking in the Meiji era and became home cooking, so the chains in this article taste more like a family dinner than a spice dish."
@@ -172,7 +194,7 @@ A third mood is indecision. Curry accepts almost any topping and any appetite, s
 | | CoCo Ichibanya | Go Go Curry | My Curry Shokudo | Hinoya Curry |
 |---|---|---|---|---|
 | Price range | Mid — a topped curry costs more than a basic one | Mid — set sizes, few extras | Lowest of the four (plain curry ¥550) | Mid — katsu curry is the standard order |
-| How you order | Table or counter; staff take your order, or a tablet/ticket machine at some stores | Counter or ticket machine; fast, minimal steps | Ticket machine first, then sit down (many stores sit inside a Matsuya) | Ticket machine at many stores; counter seats |
+| How you order | Sit down and order from staff, or scan the table's QR code and order on your phone | Counter or ticket machine; fast, minimal steps | Ticket machine first, then sit down (many stores sit inside a Matsuya) | Ticket machine at many stores; counter seats |
 | The roux | Smooth and pourable — flows over the rice | Paste-thick, dark, between solid and liquid — clings to the rice | Middle-weight; a choice of sauces (original, European beef, spicy) | Sweet on the first bite, then the heat chases after it |
 | Spice control | Full control — numbered levels from sweet-mild to challenge-grade, plus rice weight in grams | Almost none — the sauce is fixed; choose size instead | Limited — sauce choice instead of a spice ladder | Fixed — one roux, sweet-then-hot |
 | Signature plate | Pork curry with your choice of toppings | Roast Katsu Curry: thick dark sauce, shredded cabbage, a pork cutlet on top | Roast Katsu Curry (¥780), or the ¥550 original curry | Signature Katsu Curry, cutlet breaded by hand in-store |
@@ -191,7 +213,11 @@ CoCo Ichibanya (everyone just says "CoCo Ichi") treats curry like a build-your-o
 
 The satisfaction here is control. Locals have personal "usual" combinations — a regular order they have refined over years — and the chain is built to remember that feeling even if you are inventing yours on the spot.
 
-**Takeout is a first-class citizen here.** CoCo Ichi is one of the easiest curry chains to take home: takeout is available across the chain, you can order ahead by phone or the official app and skip the wait entirely, and the smooth, pourable sauce travels well — the plate survives the trip home intact. Expect a small takeout surcharge (¥54 including tax on the standard pork curry), and delivery is offered from many stores. For locals, "CoCo Ichi at home" is as normal as eating in: it is the number people call when the family wants curry night without anyone cooking.
+**How a visit flows.** Sit down and the small things are already arranged: your spoon waits at the seat, wrapped in a paper sleeve, with more in the basket on the table. The first glass of water is brought by staff; after that, a pitcher stands on the table and refills are yours to pour, free. You order either from the staff directly or by scanning the table's QR code and ordering on your phone — the mobile ordering works in Japanese, English, Korean, and Chinese. When you are done, take the order slip to the register and pay. There is no return counter: leave the tray and dishes on the table, and staff clear them.
+
+**Takeout is a first-class citizen here.** CoCo Ichi is one of the easiest curry chains to take home: takeout is available across the chain, you can order ahead by phone or the official app and skip the wait entirely, and the smooth, pourable sauce travels well — the plate survives the trip home intact. Expect a small takeout surcharge (¥54 including tax on the standard pork curry), and delivery is offered from many stores. The stores also sell retort pouch curry — the same roux, sealed for the home kitchen — so a visit can end with a few pouches for later. For locals, "CoCo Ichi at home" is as normal as eating in: it is the number people call when the family wants curry night without anyone cooking.
+
+<!-- gallery:coco-ichibanya -->
 
 ## Go Go Curry: Kanazawa style, no decisions wasted
 

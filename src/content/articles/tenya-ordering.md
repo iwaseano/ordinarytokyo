@@ -19,8 +19,8 @@ measured:
     note: "Official menu price (tenya.co.jp menu book, tax included), checked 2026-11-28. Miso soup included. Replace with the price actually paid at the field check."
   - item: "All-Star Tendon (shrimp, chicken, squid, maitake, lotus root, eggplant)"
     priceJpy: 860
-    place: "Tenya, official menu price"
-    note: "Official menu price (tenya.co.jp menu book, tax included), checked 2026-11-28; the chain raised it from ¥830 in June 2026. Miso soup included. Replace with the price actually paid at the field check."
+    place: "Tenya (Tokyo), price actually paid"
+    note: "Price actually paid, receipt-verified 2026-11-29 (¥1,850 in total together with the tare-zuke seafood tendon at ¥990). Matches the official menu price; the chain raised it from ¥830 in June 2026. Miso soup included."
   - item: "Tenya no Jo Tendon (two shrimp, lotus root, pumpkin, green beans)"
     priceJpy: 760
     place: "Tenya, official menu price"
@@ -41,6 +41,29 @@ measured:
     priceJpy: 800
     place: "Tenya, official menu price"
     note: "Official menu price (tenya.co.jp menu book, tax included), checked 2026-11-28. Replace with the price actually paid at the field check."
+galleries:
+  tenya:
+    - src: "./images/tenya-signboard.jpg"
+      alt: "Tenya signboard with the chain's logo and name in hiragana"
+      caption: "The Tenya sign — the hiragana name makes it easy to spot."
+    - src: "./images/tenya-tablet-table.jpg"
+      alt: "A table at Tenya with an ordering tablet and a pot of water"
+      caption: "Every table has its own ordering tablet. The water pot is self-service and free — pour as much as you like."
+    - src: "./images/tenya-tablet-welcome.jpg"
+      alt: "Tenya ordering tablet welcome screen with English subtitle"
+      caption: "The tablet adds an English subtitle: 'Please touch the green button.'"
+    - src: "./images/tenya-tablet-menu.jpg"
+      alt: "Tenya tablet menu showing tendon bowls and prices"
+      caption: "The tablet menu — tendon bowls start at ¥630."
+    - src: "./images/tenya-receipt-seafood-tendon.jpg"
+      alt: "Receipt for a tare-zuke seafood tendon at Tenya, 990 yen"
+      caption: "The receipt for the seafood tendon: ¥990."
+    - src: "./images/tenya-seafood-tendon.jpg"
+      alt: "Tare-zuke seafood tendon with miso soup and pickles on a tray"
+      caption: "The seafood tendon, served with miso soup and pickles."
+    - src: "./images/tenya-allstar-tendon.jpg"
+      alt: "All-Star tendon piled with shrimp, fish and squid tempura"
+      caption: "The All-Star tendon — shrimp, white fish, squid and vegetables in one bowl."
 phrasesAsked:
   - jp: "店内でお召し上がりですか？"
     romaji: "Tennai de omeshiagari desu ka?"
@@ -52,6 +75,16 @@ phrasesAsked:
       - jp: "持ち帰りでお願いします"
         romaji: "Mochikaeri de onegai shimasu"
         en: "Takeout, please."
+  - jp: "お茶はいりますか？"
+    romaji: "Ocha wa irimasu ka?"
+    en: "Would you like some tea? (You may be asked just after you sit down.)"
+    answers:
+      - jp: "はい、お願いします"
+        romaji: "Hai, onegai shimasu"
+        en: "Yes, please."
+      - jp: "大丈夫です"
+        romaji: "Daijoubu desu"
+        en: "No, thank you. (The water pot on the table is enough.)"
   - jp: "ご飯の量はどうされますか？"
     romaji: "Gohan no ryou wa dou saremasu ka?"
     en: "How much rice would you like? (Regular is the default. Large is +¥100, extra-large +¥170, small is ¥50 less.)"
@@ -116,6 +149,10 @@ phrasesSay:
     romaji: "Okaikei o onegai shimasu"
     en: "The bill, please."
     situation: "At most stores you pay at the register on your way out, so this is rarely needed. At ticket-machine stores you have already paid before sitting down."
+  - jp: "お水をください"
+    romaji: "Omizu o kudasai"
+    en: "Water, please."
+    situation: "When the water pot on your table runs empty. Water is self-service and free, so this asks for a refill — nobody will bring a bill for it."
   - jp: "ごちそうさまでした"
     romaji: "Gochisousama deshita"
     en: "Thank you for the meal."
@@ -169,6 +206,8 @@ Tenya has three ordering patterns across its stores, and the one in front of you
 7. **Leave the bowls on the table.** Tenya staff clear the tables — there is no tray to return and no return shelf to find.
 
 **The ticket-machine variant.** Some stores (often busy station locations) put a ticket machine by the door: decide from the board, buy the ticket for your bowl, hand it to the staff, then sit. You have already paid, so step 6 disappears. **The takeout variant.** Many stores have a separate takeout counter or window; the bento versions of the bowls cost exactly the same as eating in, and mobile order pickup exists.
+
+<!-- gallery:tenya -->
 
 ## The system to understand: one lineup, three ways to eat it
 
