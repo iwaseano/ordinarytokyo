@@ -7,7 +7,7 @@ domain: infrastructure
 tags: [phrases, japanese, communication, phrase-cards, first-trip]
 chain: []
 publishedAt: "2026-11-28"
-updatedAt: "2026-11-28"
+updatedAt: 2026-12-01
 checkedAt: "2026-11-28"
 heroImage: "./images/hero.webp"
 heroAlt: "Illustration of a speech bubble surrounded by everyday situations"
@@ -156,7 +156,7 @@ Every guide on this site carries its own phrase cards, tuned to its scene. But u
 
 Japanese service runs on a polite fiction: staff are watching and ready, but the interaction starts when you signal. The signal is one word — **sumimasen** — said at normal volume toward the staff, or shown on the card. It means both "excuse me" and a light "sorry," and it is never wrong: calling a waiter, stopping a station attendant, apologizing for blocking an aisle. In restaurants with a call button on the table, the button replaces the word; everywhere else, this is the doorbell.
 
-Where it happens: every restaurant guide on this site starts here — for example, [ordering at Saizeriya](/saizeriya-ordering/) or calling staff in the [drugstore guide](/drugstore-chains-compared/).
+Where it happens: every restaurant guide on this site starts here — for example, [ordering at Saizeriya](/saizeriya-ordering/) or ordering at the counter in the [gyudon guide](/gyudon-chains-compared/).
 
 ## Scene 2: Ordering by pointing
 
@@ -174,13 +174,13 @@ Where it happens: the [Suica guide](/suica-guide/) is this scene's home ground �
 
 Registers in Japan ask questions (the asked-cards at the top of this page are the big four), and your side of the counter is mostly three phrases: **okaikei o onegai shimasu** ("the bill, please") at table-service restaurants, **kaado de onegai shimasu** ("by card, please") before you pay anywhere, and **fukuro o kudasai** ("a bag, please") when you want the bag that costs a few yen. Point cards deserve one warning: shop staff will ask about them constantly, and the answer for almost every visitor is the motte imasen card above — no form, no fuss, the transaction simply moves on.
 
-Where it happens: the [konbini checkout guide](/konbini-checkout/) walks the whole register conversation in order, questions and answers both.
+Where it happens: the [konbini starter list](/konbini-first-buys/) walks the whole register conversation in order, questions and answers both.
 
 ## Scene 5: Requests, permissions, and things you can't eat
 
 Three small asks cover most of daily travel. **Shashin o totte mo ii desu ka?** ("may I take a photo?") before photographing inside any shop or restaurant — asking first is the custom, and the answer is usually a smiling nod. **Omizu o kudasai** ("water, please") at restaurants, where water is free. And the two food-safety cards: **karai desu ka?** ("is it spicy?") before ordering the unknown, and the "I can't eat X" pattern — **piinattsu wa taberaremasen** — with the food swapped in. For a real allergy, show that card *before* you order; Japanese kitchens take it seriously when they hear it in time.
 
-Where it happens: the wasabi version of the can't-eat card lives in the [kaiten sushi guide](/kaiten-sushi-chains-compared/), and photo manners come up in the [sento and onsen guide](/sento-onsen-first-time/).
+Where it happens: the wasabi version of the can't-eat card lives in the [kaiten sushi guide](/kaiten-sushi-chains-compared/), and photo manners come up in the [train etiquette guide](/tokyo-train-etiquette/).
 
 ## Scene 6: Closing well
 
