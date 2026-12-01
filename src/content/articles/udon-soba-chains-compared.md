@@ -145,6 +145,8 @@ faq:
 
 **About the phrases in this guide:** every phrase below comes as a card. If pronouncing Japanese feels like too much, just open this page and show the card to the staff — you'll be understood. And if you do try saying it out loud, however it comes out, they'll be even happier that you tried.
 
+If you only learn one set of phrases, make it the ones that work in any shop: the [universal phrases for Japan](/universal-phrases/) cover the counter, the register, and the door — including every chain in this guide.
+
 If gyudon is Japan's rice bowl, udon and soba are its noodles — the meal people eat when they want something hot, fast, and cheap without thinking about it. Station platforms, shopping streets, and office districts all have a noodle counter, and the two big formats are opposites in everything except speed: the self-service udon line, where you build your own tray, and the standing soba shop, where you eat at a counter and leave.
 
 This page compares the three chains a first-time visitor is most likely to meet: Marugame Seimen and Hanamaru Udon for self-service udon, and Fuji Soba for standing soba. The real differences are how you order, how much control you get over what lands in your bowl, and how many minutes the whole thing takes.

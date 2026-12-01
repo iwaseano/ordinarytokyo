@@ -155,6 +155,8 @@ faq:
 
 **About the phrases in this guide:** every phrase below comes as a card. If pronouncing Japanese feels like too much, just open this page and show the card to the staff — you'll be understood. And if you do try saying it out loud, however it comes out, they'll be even happier that you tried.
 
+If you only learn one set of phrases, make it the ones that work in any shop: the [universal phrases for Japan](/universal-phrases/) cover the counter, the register, and the door — including every chain in this guide.
+
 Every neighborhood in Tokyo runs on cafe chains, and the chains are not interchangeable. One is where salarymen drink a coffee in eight minutes before a train. One is a brick-walled time capsule where breakfast arrives free with your drink and nobody has hurried since 1968. One is the green logo you already know, doing a slightly different job here than it does at home. And there are more: a second American chain with softer chairs, a premium coffee house that charges for quiet, an Italian-style espresso bar hiding inside the Doutor family, and a cafe that turns into a bar when the sun goes down. This page compares seven chains — Doutor, Komeda, Starbucks, Tully's, Café Renoir, Excelsior Caffé, and Pronto — on the things that actually differ: how you order, what the coffee costs you in time and money, and which mood each one is for.
 
 ## What is Japanese cafe and kissaten culture?

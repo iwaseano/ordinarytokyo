@@ -2,17 +2,17 @@
 import ArticleList from '../components/ArticleList.astro';
 import SiteLayout from '../layouts/SiteLayout.astro';
 import { getSortedArticles } from '../data/articles';
-import { DOMAINS, SITE, STAGES } from '../data/site';
-import type { DomainId } from '../data/site';
+import { DOMAINS, GUIDE_DOMAIN_IDS, SITE, STAGES } from '../data/site';
 
 const articles = await getSortedArticles();
-const domainIds: DomainId[] = ['food', 'infrastructure', 'shopping', 'local-places'];
+const domainIds = GUIDE_DOMAIN_IDS;
 ---
 
 <SiteLayout title={`All guides | ${SITE.name}`} description={SITE.description} canonicalPath="/guides/">
 	<div class="page-shell">
 		<header class="page-intro">
 			<h1>All guides</h1>
+			<p>Every guide here is written from real life in Tokyo. Prices are measured in the actual shops, and each guide comes with phrase cards — open one, show it to the staff, and you'll be understood even if you can't say a word of Japanese. Filter by part of everyday life or by trip stage, and start wherever you like.</p>
 		</header>
 		<div class="guide-filters" hidden>
 			<fieldset>

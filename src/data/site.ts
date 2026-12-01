@@ -71,6 +71,10 @@ export const CHAINS: Record<string, { title: string; description: string; localN
 export type StageId = keyof typeof STAGES;
 export type DomainId = keyof typeof DOMAINS;
 
+// Domains offered in the /guides/ filter and the homepage area grid.
+// 'local-places' stays hidden until its first guide is published (issues #38, #39).
+export const GUIDE_DOMAIN_IDS: DomainId[] = ['food', 'infrastructure', 'shopping'];
+
 export function titleFromSlug(slug: string): string {
 	return slug
 		.split('-')

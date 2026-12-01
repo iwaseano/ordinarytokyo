@@ -133,6 +133,8 @@ faq:
 
 **About the phrases in this guide:** every phrase below comes as a card. If pronouncing Japanese feels like too much, just open this page and show the card to the staff — you'll be understood. And if you do try saying it out loud, however it comes out, they'll be even happier that you tried.
 
+If you only learn one set of phrases, make it the ones that work in any shop: the [universal phrases for Japan](/universal-phrases/) cover the counter, the register, and the door — including every chain in this guide.
+
 Walk into any Japanese town and you will find a Chinese restaurant that has been there for decades: red sign, steam on the windows, a cook working a wok at speed. That neighborhood institution — the *machi-chuka*, the "town Chinese place" — is where Japanese people actually eat Chinese food. The four chains in this article are that culture, scaled up: Gyoza no Ohsho, Osaka Ohsho, Hidakaya, and Bamiyan took the machi-chuka formula of fast, cheap, filling dishes and made it identical from city to city.
 
 One thing to reset first: this is not the Chinese food of China. Japanese *chuka* is its own cuisine, built over a century of adaptation. Gyoza are pan-fried and eaten with rice as a main dish. Ramen is a Japanese invention. Mapo tofu is gentler. Portions assume one person, one tray, fifteen minutes. Judge these chains on those terms and they make complete sense.

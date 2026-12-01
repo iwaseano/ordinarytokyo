@@ -99,6 +99,8 @@ faq:
 
 **About the phrases in this guide:** every phrase below comes as a card. If pronouncing Japanese feels like too much, just open this page and show the card to the staff — you'll be understood. And if you do try saying it out loud, however it comes out, they'll be even happier that you tried.
 
+If you only learn one set of phrases, make it the ones that work in any shop: the [universal phrases for Japan](/universal-phrases/) cover the counter, the register, and the door — including every chain in this guide.
+
 Before a big exam, a job interview, or a match that matters, a lot of people in Japan eat the same thing the night before: katsudon. The reason is a pun — *katsu*, the fried pork cutlet, sounds exactly like *katsu*, "to win." Underneath the wordplay is a very practical meal: a freshly fried cutlet, simmered for a moment in sweet dashi broth with onion and egg, laid over a full bowl of rice. It is fast, it is filling, and it costs about the same as a coffee-shop lunch.
 
 Three chains serve most of the katsudon eaten outside the home. They look similar from the street — bright signs, counter seats, a standard bowl front and center — but they order, price, and season things differently. Here is how they actually compare.
@@ -110,6 +112,8 @@ Katsudon is a *donburi* — a bowl of rice with something hot served on top — 
 Two things surprise first-timers. First, the egg is not an omelette and the cutlet is not meant to stay fully crisp: the edges soften in the broth, and that contrast between the fried coating and the savory egg is the dish. Second, it is a complete meal in one bowl — protein, rice, and sauce together, usually with miso soup and pickles on the side.
 
 The most common variation is **sauce katsudon**, which skips the egg entirely: the freshly fried cutlet is dipped in a sweet-savory sauce and laid over rice, often on a bed of shredded cabbage. It is the standard style in some regions, Fukui most famously, and all three chains below offer a version of it. Beyond that you will see seasonal and regional variations — miso-based, spicy, with cheese — but the egg-bound original is the reference point everything else is measured against. The *katsu* / "to win" pun from the introduction applies to all of them, which is why the bowl shows up before big days of every kind.
+
+Katsudon is one member of the donburi family. For a full walkthrough of another — tendon, tempura over rice, ordered step by step — see [how to order at Tenya](/tenya-ordering/).
 
 ## When locals crave katsudon
 

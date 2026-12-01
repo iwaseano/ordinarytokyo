@@ -127,7 +127,7 @@ faq:
 
 The Shinkansen is not just a faster city train. It is a separate system living inside the same stations: its own gates, its own tickets, its own seat customs, and on the busiest line, its own luggage law. Travelers who breeze through Tokyo's subways still get caught here — by the gate that wants two tickets stacked together, by the train with no non-reserved cars at all, by the suitcase that legally needs a special seat. None of it is difficult once it is explained, and this page explains it in the order you will meet it: which line, which seat, which ticket, which gate.
 
-One boundary, matching our guide to Tokyo's city trains: this page covers only the Shinkansen from Tokyo. City trains — the Yamanote, the subways, the private railways — have their own guide.
+One boundary, matching our guide to Tokyo's city trains: this page covers only the Shinkansen from Tokyo. City trains — the Yamanote, the subways, the private railways — have their own guide: start with [riding Tokyo's city trains](/tokyo-train-etiquette/) if you are new to both.
 
 ## The lines out of Tokyo
 
@@ -185,6 +185,8 @@ Your Suica can open the Shinkansen gates — but only after it has been introduc
 - **Shinkansen e-ticket (JR East lines).** Book on Eki-net / JR-EAST Train Reservation, choose the e-ticket, and link one IC card to each seat — one card per person, no exceptions. At the gate you tap your card and walk through; there is no paper at all. The reserved-seat express charge is ¥200 less than the paper ticket. The catch: an e-ticket covers travel between Shinkansen stations only, so local trains before and after are charged separately.
 - **Touch de Go! Shinkansen (JR East lines).** The spontaneous option: register your IC card once (at a station ticket machine; Welcome Suica Mobile needs no registration), then simply tap in and out and ride in a **non-reserved** car, with the fare deducted from your card balance at the exit gate. It cannot be used on the all-reserved trains, and not for trips that pass through Morioka toward Shin-Aomori or Akita — for those, book a seat.
 - **Smart EX with IC or QR (Tokaido side).** A Smart EX booking boards the same two ways: hold the QR code over the gate scanner, or register your IC card to the booking and tap. Either way, a small "seat information" slip pops out at the gate — it is a reminder of your seat number, not a ticket; keep it, and do not insert it when you exit.
+
+If you would rather board with an IC card than a paper ticket, [getting and charging a Suica](/suica-guide/) covers the card itself, including where the deposit goes.
 
 ## Column: what to watch from the platform
 

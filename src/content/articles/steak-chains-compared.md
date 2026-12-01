@@ -150,6 +150,8 @@ faq:
 
 **About the phrases in this guide:** every phrase below comes as a card. If pronouncing Japanese feels like too much, just open this page and show the card to the staff — you'll be understood. And if you do try saying it out loud, however it comes out, they'll be even happier that you tried.
 
+If you only learn one set of phrases, make it the ones that work in any shop: the [universal phrases for Japan](/universal-phrases/) cover the counter, the register, and the door — including every chain in this guide.
+
 Steak in Japan is not a white-tablecloth category. It is an everyday celebration: thick beef on a screaming-hot iron plate, rice instead of fries, sauce you pour yourself while it sizzles. And like most Japanese food categories, it has split into personalities. One chain turned steak into fast food, with standing counters and beef sold by the gram. One Tokyo-born house serves frontier-size plates in a saloon straight out of the American West. And one Akihabara institution has been selling meat since 1949, and treats wagyu the way a family butcher would — because that is what it started as.
 
 This page compares the three the way locals actually choose between them: by appetite, by budget, and by how much ceremony the day calls for.

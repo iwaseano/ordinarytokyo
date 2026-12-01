@@ -111,6 +111,8 @@ faq:
 
 **About the phrases in this guide:** every phrase below comes as a card. If pronouncing Japanese feels like too much, just open this page and show the card to the staff — you'll be understood. And if you do try saying it out loud, however it comes out, they'll be even happier that you tried.
 
+If you only learn one set of phrases, make it the ones that work in any shop: the [universal phrases for Japan](/universal-phrases/) cover the counter, the register, and the door — including every chain in this guide.
+
 For most Japanese people, sushi is not a special-occasion food with a chef in a white coat. It is Tuesday. It is the place you take the kids after a sports day, the easy answer when nobody can decide what to eat, the birthday treat that does not require a reservation or a loan. That everyday sushi lives in the conveyor-belt chains — kaiten sushi — and three of them cover the country: Sushiro, Kura Sushi, and Hama Sushi.
 
 All three work on the same basic idea, and all three have quietly become high-tech restaurants where you may not speak to a human until you pay. What differs is the ordering system, how the bill is counted, and the small pieces of theatre each chain adds. This page compares them on those points, with the phrases and manners that make a first visit smooth.

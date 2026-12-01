@@ -165,6 +165,8 @@ The gate line in a Tokyo station moves like a conveyor belt, and the etiquette e
 - **Tap with your card buried in a thick wallet full of other cards.** Other IC cards and transit passes interfere with the reader. Keep Suica on its own, or use your phone.
 - **Try to pay a train fare shortfall in coins at the gate.** Shortfalls are settled at the fare adjustment machine or the staffed gate — the automatic gate cannot take your money.
 
+The card gets you through the gate; what happens on the platform and in the carriage follows its own etiquette — [train manners that surprise visitors](/tokyo-train-etiquette/) is the companion read.
+
 ## How locals actually use it
 
 For Tokyo residents, Suica is not a train card — it is the default small wallet. The morning coffee, the convenience store lunch, the vending machine drink on the platform, the locker at the station: all of it is one touch, and the physical card increasingly lives in a phone. It reaches further than visitors expect, too: some game centers take it — Taito Station arcades accept Suica on many of their machines, and other chains have followed in places. Look for the e-money reader on the cabinet; where there is none, coins are still king. Residents keep a few thousand yen on it at all times, charge it at the konbini with their lunch, and barely think about it. That invisibility is the point — the system is trusted because it works the same way, everywhere, every time.
