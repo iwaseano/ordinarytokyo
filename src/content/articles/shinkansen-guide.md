@@ -109,7 +109,7 @@ phrasesSay:
     romaji: "Noriokurete shimaimashita"
     en: "I missed my train."
     situation: "Show this at the gate or the window. Your reserved seat is gone, but staff will point you to the non-reserved cars of a later train the same day."
-affiliateLinks: []
+affiliateLinks: ["amazon-japans-amazing-bullet-trains","amazon-japan-by-rail-5th-edition","amazon-plarail-s08-e2-shinkansen"]
 faq:
   - question: "Can I just tap my Suica at the Shinkansen gate, like a local train?"
     answer: "Not with a plain tap. The tap only works when it is set up in advance: a Shinkansen e-ticket linked to your card (JR East lines), a Touch de Go! registration (JR East non-reserved seats), or a Smart EX booking tied to your card or a QR code (Tokaido side). Without one of those, you need a ticket — paper or QR — at the gate."

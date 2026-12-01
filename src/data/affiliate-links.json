@@ -12,19 +12,39 @@
     "url": "https://link.amazon/B0bVDP85N"
   },
   "amazon-itoen-oi-ocha": {
-  "label": "Ito En Oi Ocha unsweetened green tea, pack of 12 (Amazon)",
-  "url": "https://link.amazon/B07Fnz7Sx"
+    "label": "Ito En Oi Ocha unsweetened green tea, pack of 12 (Amazon)",
+    "url": "https://link.amazon/B07Fnz7Sx"
   },
   "rakuten-ichiran-ramen-3box": {
-  "label": "Ichiran ramen, 5 meals x 3 boxes (Rakuten)",
-  "url": "https://hb.afl.rakuten.co.jp/ichiba/5a176e27.2a5fa17c.5a176e28.bb13761b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fh-momo%2F4562214820936set%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+    "label": "Ichiran ramen, 5 meals x 3 boxes (Rakuten)",
+    "url": "https://hb.afl.rakuten.co.jp/ichiba/5a176e27.2a5fa17c.5a176e28.bb13761b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fh-momo%2F4562214820936set%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
   },
-"rakuten-ichiran-ramen-assortment": {
-  "label": "Ichiran ramen two-flavor assortment, 5 meals (Rakuten)",
-  "url": "https://hb.afl.rakuten.co.jp/ichiba/5a176a7e.87f4d4fe.5a176a7f.2edb159b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcleanwarehouse%2F251106-01%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+  "rakuten-ichiran-ramen-assortment": {
+    "label": "Ichiran ramen two-flavor assortment, 5 meals (Rakuten)",
+    "url": "https://hb.afl.rakuten.co.jp/ichiba/5a176a7e.87f4d4fe.5a176a7f.2edb159b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcleanwarehouse%2F251106-01%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
   },
-"amazon-ichiran-ramen-kit": {
-  "label": "Ichiran take-home tonkotsu ramen kit (Amazon)",
-  "url": "https://link.amazon/B09oZcYZA"
+  "amazon-ichiran-ramen-kit": {
+    "label": "Ichiran take-home tonkotsu ramen kit (Amazon)",
+    "url": "https://link.amazon/B09oZcYZA"
+  },
+  "amazon-japans-amazing-bullet-trains": {
+    "label": "Tuttle Japan's Amazing Bullet Trains Hardcover Book (1 book) (Amazon)",
+    "url": "https://link.amazon/B0dLg5jQY"
+  },
+  "amazon-japan-by-rail-5th-edition": {
+    "label": "Trailblazer Japan by Rail Guide Book, 5th Edition, Paperback (1 book) (Amazon)",
+    "url": "https://link.amazon/B0gB9VuIT"
+  },
+  "amazon-plarail-s08-e2-shinkansen": {
+    "label": "TOMY Plarail S-08 E2 Series Shinkansen Toy Train (Amazon)",
+    "url": "https://link.amazon/B0h8xHMx6"
+  },
+  "amazon-mishima-demi-glace-sauce-8oz": {
+    "label": "Mishima Japanese Style Demi-Glace Sauce, 8 oz (Amazon)",
+    "url": "https://link.amazon/B00B1FBGZ"
+  },
+  "amazon-kikkoman-tonkatsu-steak-sauce-2-1kg": {
+    "label": "Kikkoman Tonkatsu Japanese Steak and Cutlet Sauce, 2.1 kg (Amazon)",
+    "url": "https://link.amazon/B0iFPCU7p"
   }
 }
