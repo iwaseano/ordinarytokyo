@@ -90,7 +90,7 @@ phrasesSay:
     romaji: Oishikatta desu
     en: "It was delicious."
     situation: "The compliment to show or say as you pay or leave, ideally paired with gochisousama. Staff hear it as genuine praise, and it costs nothing."
-affiliateLinks: ["amazon-ichiran-ramen-kit","rakuten-ichiran-ramen-assortment","rakuten-ichiran-ramen-3box"]
+affiliateLinks: ["amazon-ichiran-ramen-kit"]
 faq:
   - question: "Is slurping really okay in Japan?"
     answer: "Yes — for noodles it is normal and expected, and it is a tasting technique, not just manners: slurping draws air in with the noodles, which spreads the aroma and changes how the bowl tastes, while cooling the noodles on the way in. The same applies to soba and udon. Nobody at a ramen counter will be offended by the sound; a silent bowl is the unusual one."
