@@ -21,10 +21,6 @@ export async function GET() {
 		'/contact/',
 		...Object.keys(STAGES).map((stage) => `/stage/${stage}/`),
 		...Object.keys(DOMAINS).map((domain) => `/domain/${domain}/`),
-		...Array.from(
-			new Set(articles.flatMap((article) => article.data.chain)),
-			(chain) => `/chains/${chain}/`,
-		),
 		...articles.map((article) => `/${article.data.slug}/`),
 	];
 	const urls = [...new Set(staticPaths)]
