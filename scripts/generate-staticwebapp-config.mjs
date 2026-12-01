@@ -28,8 +28,18 @@ const routes = Object.entries(affiliateLinks).map(([id, link]) => {
 	};
 });
 
+// Legacy /domain/ listing pages were consolidated into the filtered
+// /guides/ index (issue #32). Keep the permanent redirects here so every
+// build regenerates them alongside the affiliate /go/ routes.
+const domainRedirects = ['food', 'infrastructure', 'shopping', 'local-places'].flatMap(
+	(domain) => [
+		{ route: `/domain/${domain}`, redirect: `/guides/?domain=${domain}`, statusCode: 301 },
+		{ route: `/domain/${domain}/`, redirect: `/guides/?domain=${domain}`, statusCode: 301 },
+	],
+);
+
 const config = {
-	routes,
+	routes: [...domainRedirects, ...routes],
 	globalHeaders: {
 		'X-Content-Type-Options': 'nosniff',
 		'Referrer-Policy': 'strict-origin-when-cross-origin',
