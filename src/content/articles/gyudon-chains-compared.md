@@ -139,6 +139,8 @@ faq:
 
 **About the phrases in this guide:** every phrase below comes as a card. If pronouncing Japanese feels like too much, just open this page and show the card to the staff — you'll be understood. And if you do try saying it out loud, however it comes out, they'll be even happier that you tried.
 
+If you only learn one set of phrases, make it the ones that work in any shop: the [universal phrases for Japan](/universal-phrases/) cover the counter, the register, and the door — including every chain in this guide.
+
 Ask a Tokyo office worker where they eat lunch and a beef bowl chain will come up within the first three answers. Gyudon — thin-sliced beef and onion simmered in a sweet soy broth, served over a bowl of rice — is Japan's original fast food: ordered in seconds, eaten in minutes, and priced so a full meal costs about the same as a coffee in most Western capitals.
 
 Three chains dominate, and locals do not treat them as interchangeable. People have a chain the way they have a football team. This page compares Yoshinoya, Matsuya, and Sukiya — plus Nakau, the fourth name that quietly covers oyakodon and udon — on the things that actually differ: how you order, what you get for the base price, and which one fits which moment.

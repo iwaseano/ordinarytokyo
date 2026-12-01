@@ -109,6 +109,8 @@ faq:
 
 **About the phrases in this guide:** every phrase below comes as a card. If pronouncing Japanese feels like too much, just open this page and show the card to the staff — you'll be understood. And if you do try saying it out loud, however it comes out, they'll be even happier that you tried.
 
+If you only learn one set of phrases, make it the ones that work in any shop: the [universal phrases for Japan](/universal-phrases/) cover the counter, the register, and the door — including every chain in this guide.
+
 Order a "hamburger" in Japan expecting a bun and you may be surprised. What arrives instead is **hamburg steak** (ハンバーグ, *hanbaagu*): a thick, seasoned ground-meat patty sizzling on an iron plate, covered in sauce, with rice on the side. It is one of Japan's defining home dishes — the thing many people grew up eating at their family table — and like a lot of home cooking here, it became a restaurant category of its own.
 
 That is why two very different chains can both be "the hamburg place" to a local. One serves it as a complete meal on a wooden plate the size of a tray. The other hands you a half-raw patty and a tabletop grill, and lets you finish it yourself next to an all-you-can-eat salad bar. This page compares them the way locals actually choose between them.

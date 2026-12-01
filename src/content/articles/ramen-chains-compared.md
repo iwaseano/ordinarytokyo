@@ -102,6 +102,8 @@ faq:
 
 **About the phrases in this guide:** every phrase below comes as a card. If pronouncing Japanese feels like too much, just open this page and show the card to the staff — you'll be understood. And if you do try saying it out loud, however it comes out, they'll be even happier that you tried.
 
+If you only learn one set of phrases, make it the ones that work in any shop: the [universal phrases for Japan](/universal-phrases/) cover the counter, the register, and the door — including every chain in this guide.
+
 Ramen is the Japanese food most visitors arrive already dreaming about — and the one where the ordering systems differ the most from shop to shop. Japan's big ramen chains have each turned ordering into a small ceremony of their own: a ticket machine and a written order sheet at one, a relaxed restaurant menu at another, a single thick broth with a cult following at the third.
 
 This page compares the three chains a first-time visitor is most likely to meet in Tokyo — Ichiran, Ippudo, and Tenkaippin — on how you order, what the signature bowl actually is, and which one fits which moment.

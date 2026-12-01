@@ -163,6 +163,8 @@ faq:
 
 **About the phrases in this guide:** every phrase below comes as a card. If pronouncing Japanese feels like too much, just open this page and show the card to the staff — you'll be understood. And if you do try saying it out loud, however it comes out, they'll be even happier that you tried.
 
+If you only learn one set of phrases, make it the ones that work in any shop: the [universal phrases for Japan](/universal-phrases/) cover the counter, the register, and the door — including every chain in this guide.
+
 Japanese curry is not a special-occasion food. It is what families cook on weeknights, what school cafeterias serve, and what office workers eat standing between meetings. The roux is thick and glossy, the spice is gentle unless you ask otherwise, and the plate always comes with rice and a small pile of bright red pickles. Because the dish started as home cooking, the chains that serve it compete on everyday things — price, speed, and how precisely you can tune the plate to your mood — rather than on ceremony.
 
 This page compares four curry chains a first-time visitor is most likely to walk into in Tokyo: **CoCo Ichibanya**, the customisation specialist; **Go Go Curry**, the Kanazawa-style heavyweight; **My Curry Shokudo**, the curry specialty shop run by the Matsuya group; and **Hinoya Curry**, the old-school champion from Kanda, Tokyo's curry battleground.

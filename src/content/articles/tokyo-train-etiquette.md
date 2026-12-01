@@ -111,6 +111,8 @@ Tokyo's trains carry millions of people a day and still feel calm. That calm is 
 6. **Listen for your station — and watch the displays.** Station names are announced and shown in Japanese and English on the in-car screens, with a diagram of which side the doors open.
 7. **Tap out at your destination.** If the fare needs adjusting or your card errors at the gate, use the manned gate at the side and show the card to the attendant — that is a normal, everyday event, not a problem.
 
+Fares are taken by distance when you tap out — [how Suica fares and refunds work](/suica-guide/) explains the money side, including the ¥220 refund fee.
+
 ## Manners and what not to do
 
 ### Line up on the platform — always
