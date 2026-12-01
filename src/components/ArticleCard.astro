@@ -45,9 +45,10 @@ if (imagePath && !image) {
 		<div class="article-card__body">
 			<h3>{article.data.title}</h3>
 			<p>{article.data.description}</p>
-			<time datetime={article.data.publishedAt.toISOString()}>
-				{formatDate(article.data.publishedAt)}
-			</time>
+			<div class="article-card__dates">
+				<span>Published <time datetime={article.data.publishedAt.toISOString()}>{formatDate(article.data.publishedAt)}</time></span>
+				<span>Updated <time datetime={article.data.updatedAt.toISOString()}>{formatDate(article.data.updatedAt)}</time></span>
+			</div>
 		</div>
 	</a>
 </article>

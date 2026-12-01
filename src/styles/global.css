@@ -297,7 +297,10 @@ img {
 	font-size: 0.94rem;
 }
 
-.article-card__body time {
+.article-card__dates {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.15rem 0.9rem;
 	margin-top: auto;
 	color: #5b626b;
 	font-size: 0.84rem;
