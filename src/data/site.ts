@@ -8,7 +8,7 @@ export const SITE = {
 		usdJpyRate: 150,
 		checkedAt: '2026-11-26',
 	},
-	popularSlugs: ['konbini-checkout', 'saizeriya-ordering'],
+	popularSlugs: ['konbini-first-buys', 'saizeriya-ordering'],
 } as const;
 
 export const STAGES = {
