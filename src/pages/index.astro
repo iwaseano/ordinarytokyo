@@ -3,7 +3,7 @@ import AdSlot from '../components/AdSlot.astro';
 import ArticleList from '../components/ArticleList.astro';
 import SiteLayout from '../layouts/SiteLayout.astro';
 import { getArticlePath, getSortedArticles } from '../data/articles';
-import { DOMAINS, SITE, STAGES } from '../data/site';
+import { DOMAINS, GUIDE_DOMAIN_IDS, SITE, STAGES } from '../data/site';
 
 const articles = await getSortedArticles();
 const popular = SITE.popularSlugs
@@ -114,7 +114,7 @@ const recent = articles.slice(0, 6);
 				</div>
 			</div>
 			<div class="domain-grid">
-				{Object.entries(DOMAINS).map(([id, domain]) => (
+				{Object.entries(DOMAINS).filter(([id]) => (GUIDE_DOMAIN_IDS as readonly string[]).includes(id)).map(([id, domain]) => (
 					<a class="entry-card" href={`/guides/?domain=${id}`}>
 						<h3>{domain.title}</h3>
 						<p>{domain.description}</p>
