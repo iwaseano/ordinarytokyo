@@ -134,7 +134,7 @@ phrasesSay:
     romaji: Oishikatta desu
     en: "It was delicious."
     situation: "The compliment to show or say as you pay or leave, ideally paired with gochisousama. Staff hear it as genuine praise, and it costs nothing."
-affiliateLinks: []
+affiliateLinks: ["amazon-mishima-demi-glace-sauce-8oz","amazon-kikkoman-tonkatsu-steak-sauce-2-1kg"]
 faq:
   - question: "How do I say how I want my steak cooked?"
     answer: "Japanese doneness words are borrowed from English, so they are easy: rare (レア, rea), medium rare (ミディアムレア), medium (ミディアム), medium well (ミディアムウェル), well done (ウェルダン). Remember that steak here arrives on a very hot iron plate and keeps cooking while you eat, so ordering one step rarer than usual is common. Ikinari Steak recommends rare."
