@@ -28,8 +28,21 @@ const routes = Object.entries(affiliateLinks).map(([id, link]) => {
 	};
 });
 
+// Legacy /domain/ listing pages were consolidated into the filtered
+// /guides/ index (issue #32). Keep the permanent redirects here so every
+// build regenerates them alongside the affiliate /go/ routes.
+// NOTE: one route per domain. Azure SWA treats "/domain/food" and
+// "/domain/food/" as the same route, and duplicate routes fail the deploy.
+const domainRedirects = ['food', 'infrastructure', 'shopping', 'local-places'].map(
+	(domain) => ({
+		route: `/domain/${domain}/`,
+		redirect: `/guides/?domain=${domain}`,
+		statusCode: 301,
+	}),
+);
+
 const config = {
-	routes,
+	routes: [...domainRedirects, ...routes],
 	globalHeaders: {
 		'X-Content-Type-Options': 'nosniff',
 		'Referrer-Policy': 'strict-origin-when-cross-origin',

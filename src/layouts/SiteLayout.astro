@@ -7,6 +7,7 @@ interface Props {
 	description: string;
 	canonicalPath?: string;
 	ogImage?: string;
+	noindex?: boolean;
 }
 
 const {
@@ -14,6 +15,7 @@ const {
 	description,
 	canonicalPath = Astro.url.pathname,
 	ogImage = '/og-default.svg',
+	noindex = false,
 } = Astro.props;
 const canonicalUrl = new URL(canonicalPath, SITE.url).toString();
 const gaId = import.meta.env.PUBLIC_GA_MEASUREMENT_ID;
@@ -43,6 +45,7 @@ const cmpScriptAttributes = { nowprocket: true, 'seraph-accel-crit': '1' };
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="generator" content={Astro.generator} />
 		<meta name="description" content={description} />
+		{noindex && <meta name="robots" content="noindex, follow" />}
 		<meta name="theme-color" content="#FAFAF7" />
 		<link rel="canonical" href={canonicalUrl} />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />

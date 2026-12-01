@@ -1,5 +1,5 @@
 import { getVisibleArticles } from '../data/articles';
-import { DOMAINS, SITE, STAGES } from '../data/site';
+import { SITE, STAGES } from '../data/site';
 
 function escapeXml(value: string): string {
 	return value
@@ -20,11 +20,6 @@ export async function GET() {
 		'/affiliate-disclosure/',
 		'/contact/',
 		...Object.keys(STAGES).map((stage) => `/stage/${stage}/`),
-		...Object.keys(DOMAINS).map((domain) => `/domain/${domain}/`),
-		...Array.from(
-			new Set(articles.flatMap((article) => article.data.chain)),
-			(chain) => `/chains/${chain}/`,
-		),
 		...articles.map((article) => `/${article.data.slug}/`),
 	];
 	const urls = [...new Set(staticPaths)]
