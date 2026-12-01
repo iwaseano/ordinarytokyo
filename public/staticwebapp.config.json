@@ -1,18 +1,8 @@
 {
   "routes": [
     {
-      "route": "/domain/food",
-      "redirect": "/guides/?domain=food",
-      "statusCode": 301
-    },
-    {
       "route": "/domain/food/",
       "redirect": "/guides/?domain=food",
-      "statusCode": 301
-    },
-    {
-      "route": "/domain/infrastructure",
-      "redirect": "/guides/?domain=infrastructure",
       "statusCode": 301
     },
     {
@@ -21,18 +11,8 @@
       "statusCode": 301
     },
     {
-      "route": "/domain/shopping",
-      "redirect": "/guides/?domain=shopping",
-      "statusCode": 301
-    },
-    {
       "route": "/domain/shopping/",
       "redirect": "/guides/?domain=shopping",
-      "statusCode": 301
-    },
-    {
-      "route": "/domain/local-places",
-      "redirect": "/guides/?domain=local-places",
       "statusCode": 301
     },
     {
