@@ -109,7 +109,7 @@ phrasesSay:
     romaji: "Kimochi yokatta desu. Arigatou gozaimashita"
     en: "That felt wonderful. Thank you."
     situation: "Said on your way out. It is the standard, warm way locals close a bath visit."
-affiliateLinks: []
+affiliateLinks: ["amazon-yunohana-okuhida-bath-salts-250g","amazon-mykirei-kao-onsen-therapy-bath-soak-5ct"]
 faq:
   - question: "Can I wear a swimsuit or keep a towel wrapped around me in the bath?"
     answer: "No. Bathing is nude, and towels stay out of the water and off your body while you soak. This is the same at sento, super sento, and onsen. A small face towel is carried for washing and modesty while walking, then left on the side of the tub or folded on your head while you soak."
