@@ -7,7 +7,7 @@ domain: food
 tags: [cafe, coffee, doutor, komeda, starbucks, tullys, renoir, excelsior, pronto, morning-service, chain-restaurants, first-trip]
 chain: [doutor, komeda, starbucks, tullys, renoir, excelsior, pronto]
 publishedAt: "2026-11-26"
-updatedAt: "2026-11-26"
+updatedAt: "2026-12-02"
 checkedAt: "2026-11-26"
 heroImage: "./images/hero.webp"
 heroAlt: "Illustration of a coffee cup surrounded by cafe items"
@@ -52,7 +52,7 @@ measured:
 phrasesAsked:
   - jp: "店内でお召し上がりですか？"
     romaji: "Tennai de omeshiagari desu ka?"
-    en: "Will you be having that here? (Eat-in is taxed at 10%, takeout at 8%, so cafes confirm before they charge you. Some chains — Doutor, Tully's, Excelsior — charge one price either way, but they still ask, because the tax split has to be recorded.)"
+    en: "Will you be having that here? (Eat-in is taxed at 10%, takeout at 8%, so cafes confirm before they charge you. Some chains (Doutor, Tully's, Excelsior) charge one price either way, but they still ask, because the tax split has to be recorded.)"
     answers:
       - jp: "店内でお願いします"
         romaji: "Tennai de onegai shimasu"
@@ -62,7 +62,7 @@ phrasesAsked:
         en: "To go, please."
   - jp: "サイズはいかがですか？"
     romaji: "Saizu wa ikaga desu ka?"
-    en: "What size would you like? (Every chain names sizes differently. Doutor uses S, M, L. Starbucks and Tully's use Short, Tall, Grande — the same words as at home, in that order. Excelsior uses R and L, Pronto uses Regular and Large.)"
+    en: "What size would you like? (Every chain names sizes differently. Doutor uses S, M, L. Starbucks and Tully's use Short, Tall, Grande: the same words as at home, in that order. Excelsior uses R and L, Pronto uses Regular and Large.)"
     answers:
       - jp: "Mサイズでお願いします"
         romaji: "Emu saizu de onegai shimasu"
@@ -88,7 +88,7 @@ phrasesSay:
   - jp: これをください
     romaji: Kore o kudasai
     en: "This one, please."
-    situation: "Point at the menu, the shelf, or the item while you say it. The universal order when names are too hard to say — pointing plus this phrase always works."
+    situation: "Point at the menu, the shelf, or the item while you say it. The universal order when names are too hard to say; pointing plus this phrase always works."
   - jp: もう一度お願いします
     romaji: Mou ichido onegai shimasu
     en: "Once more, please."
@@ -100,23 +100,23 @@ phrasesSay:
   - jp: ありがとうございます
     romaji: Arigatou gozaimasu
     en: "Thank you."
-    situation: "The universal thank-you, for any shop, station, or street. When the help is already finished — a meal eaten, a question answered — the past form, arigatou gozaimashita, is the polished version."
+    situation: "The universal thank-you, for any shop, station, or street. When the help is already finished, a meal eaten, a question answered, the past form, arigatou gozaimashita, is the polished version."
   - jp: "ブレンドコーヒーをください"
     romaji: "Burendo koohii o kudasai"
     en: "A blend coffee, please."
-    situation: "The safe first order at Doutor, Komeda, and Excelsior. 'Blend' is the house drip coffee at Japanese cafes — it is the default, not a specialty item."
+    situation: "The safe first order at Doutor, Komeda, and Excelsior. 'Blend' is the house drip coffee at Japanese cafes: it is the default, not a specialty item."
   - jp: "ミラノサンドをください"
     romaji: "Mirano sando o kudasai"
     en: "The Milano Sandwich, please."
-    situation: "Doutor's signature sandwich, ordered at the counter. There are lettered versions (A, B, C) with different fillings — point at the photo if the letter confuses you."
+    situation: "Doutor's signature sandwich, ordered at the counter. There are lettered versions (A, B, C) with different fillings: point at the photo if the letter confuses you."
   - jp: "シロノワールをください"
     romaji: "Shironowaaru o kudasai"
     en: "The Shiro-Noir, please."
-    situation: "Komeda's signature dessert: a warm danish pastry topped with soft-serve ice cream. It is bigger than the menu photo suggests — consider the mini size or share one."
+    situation: "Komeda's signature dessert: a warm danish pastry topped with soft-serve ice cream. It is bigger than the menu photo suggests: consider the mini size or share one."
   - jp: "本日のコーヒーをください"
     romaji: "Honjitsu no koohii o kudasai"
     en: "Today's Coffee, please."
-    situation: "Tully's house drip. The beans rotate daily, chosen from a rotating stock — asking for this is the normal first order, and the board by the counter names today's bean."
+    situation: "Tully's house drip. The beans rotate daily, chosen from a rotating stock: asking for this is the normal first order, and the board by the counter names today's bean."
   - jp: "バータイムは何時からですか？"
     romaji: "Baa taimu wa nanji kara desu ka?"
     en: "What time does bar time start?"
@@ -144,41 +144,41 @@ faq:
   - question: "What exactly is Komeda's morning service?"
     answer: "Order a drink during morning hours (until 11:00) and toast with an egg or a spread comes with it at no extra charge. It is a Nagoya coffee-house tradition: the drink is the product, and breakfast rides along free. Komeda sets prices per store, so the drink itself costs different amounts in different neighborhoods."
   - question: "Is Starbucks in Japan different from Starbucks at home?"
-    answer: "The ordering flow and sizes are familiar, but the role is different. In Japan, Starbucks sits at the premium, design-conscious end of the cafe market — a place to work, study, or meet, rather than the default everyday coffee. Everyday default coffee is more often Doutor. Japan-only seasonal drinks and food are a steady feature. Note that Starbucks Japan also prices by location, so the same drink can cost more at a flagship-area store."
+    answer: "The ordering flow and sizes are familiar, but the role is different. In Japan, Starbucks sits at the premium, design-conscious end of the cafe market: a place to work, study, or meet, rather than the default everyday coffee. Everyday default coffee is more often Doutor. Japan-only seasonal drinks and food are a steady feature. Note that Starbucks Japan also prices by location, so the same drink can cost more at a flagship-area store."
   - question: "Why is Café Renoir so much more expensive than Doutor?"
-    answer: "At Renoir you are mostly buying the room: wide, well-spaced seats, table service, quiet, and no pressure to leave. It is the chain closest to the classic kissaten, and it prices like one — roughly two to three times a Doutor coffee, with the exact price set by each store. Business meetings and long, calm stays are the intended use."
+    answer: "At Renoir you are mostly buying the room: wide, well-spaced seats, table service, quiet, and no pressure to leave. It is the chain closest to the classic kissaten, and it prices like one: roughly two to three times a Doutor coffee, with the exact price set by each store. Business meetings and long, calm stays are the intended use."
   - question: "What is Pronto's Kissakaba?"
-    answer: "Pronto runs as an Italian-style cafe by day — coffee, pasta, morning sets — and many stores switch to a bar at night under the name Kissakaba (a kissaten-bar hybrid): alcohol, highballs, and small plates, in the same seat you drank coffee in that morning. The switch time varies by store, and not every Pronto has a bar time."
+    answer: "Pronto runs as an Italian-style cafe by day (coffee, pasta, morning sets), and many stores switch to a bar at night under the name Kissakaba (a kissaten-bar hybrid): alcohol, highballs, and small plates, in the same seat you drank coffee in that morning. The switch time varies by store, and not every Pronto has a bar time."
   - question: "Can I work on a laptop in Japanese cafes?"
-    answer: "At Starbucks and Tully's, generally yes — it is part of the expected use, within reason. At Doutor and Excelsior, seats are built for shorter stays, and many stores have few or no outlets. At Komeda and Renoir, the big comfortable seats invite lingering, but peak lunch hours are not the time for a three-hour session. Everywhere, one drink buys a seat for a while, not for the day."
+    answer: "At Starbucks and Tully's, generally yes: it is part of the expected use, within reason. At Doutor and Excelsior, seats are built for shorter stays, and many stores have few or no outlets. At Komeda and Renoir, the big comfortable seats invite lingering, but peak lunch hours are not the time for a three-hour session. Everywhere, one drink buys a seat for a while, not for the day."
 ---
 
-**About the phrases in this guide:** every phrase below comes as a card. If pronouncing Japanese feels like too much, just open this page and show the card to the staff — you'll be understood. And if you do try saying it out loud, however it comes out, they'll be even happier that you tried.
+**About the phrases in this guide:** every phrase below comes as a card. If pronouncing Japanese feels like too much, just open this page and show the card to the staff; you'll be understood. And if you do try saying it out loud, however it comes out, they'll be even happier that you tried.
 
-If you only learn one set of phrases, make it the ones that work in any shop: the [universal phrases for Japan](/universal-phrases/) cover the counter, the register, and the door — including every chain in this guide.
+If you only learn one set of phrases, make it the ones that work in any shop: the [universal phrases for Japan](/universal-phrases/) cover the counter, the register, and the door, including every chain in this guide.
 
-Every neighborhood in Tokyo runs on cafe chains, and the chains are not interchangeable. One is where salarymen drink a coffee in eight minutes before a train. One is a brick-walled time capsule where breakfast arrives free with your drink and nobody has hurried since 1968. One is the green logo you already know, doing a slightly different job here than it does at home. And there are more: a second American chain with softer chairs, a premium coffee house that charges for quiet, an Italian-style espresso bar hiding inside the Doutor family, and a cafe that turns into a bar when the sun goes down. This page compares seven chains — Doutor, Komeda, Starbucks, Tully's, Café Renoir, Excelsior Caffé, and Pronto — on the things that actually differ: how you order, what the coffee costs you in time and money, and which mood each one is for.
+Every neighborhood in Tokyo runs on cafe chains, and the chains are not interchangeable. One is where salarymen drink a coffee in eight minutes before a train. One is a brick-walled time capsule where breakfast arrives free with your drink and nobody has hurried since 1968. One is the green logo you already know, doing a slightly different job here than it does at home. And there are more: a second American chain with softer chairs, a premium coffee house that charges for quiet, an Italian-style espresso bar hiding inside the Doutor family, and a cafe that turns into a bar when the sun goes down. This page compares seven chains (Doutor, Komeda, Starbucks, Tully's, Café Renoir, Excelsior Caffé, and Pronto) on the things that actually differ: how you order, what the coffee costs you in time and money, and which mood each one is for.
 
 ## What is Japanese cafe and kissaten culture?
 
-Japan has two cafe traditions stacked on top of each other. The older one is the **kissaten** — the classic Japanese coffee house. Kissaten spread from the early 20th century and peaked in the postwar decades: dark wood, low light, velvet or brick, a siphon or a careful pour-over, coffee served in a real cup, and a room that treats staying a while as the entire point. The master often runs the shop alone. Nothing is fast and nothing is supposed to be.
+Japan has two cafe traditions stacked on top of each other. The older one is the **kissaten**: the classic Japanese coffee house. Kissaten spread from the early 20th century and peaked in the postwar decades: dark wood, low light, velvet or brick, a siphon or a careful pour-over, coffee served in a real cup, and a room that treats staying a while as the entire point. The master often runs the shop alone. Nothing is fast and nothing is supposed to be.
 
-The kissaten gave Japan two lasting customs. The first is coffee as a crafted, slightly formal drink — not fuel, an occasion. The second is the **morning service** (モーニング), born in Aichi, around Nagoya: order a coffee in the morning and toast, a boiled egg, and salad arrive with it at no extra charge. In Nagoya this was not a promotion. It was simply what a coffee house owed you.
+The kissaten gave Japan two lasting customs. The first is coffee as a crafted, slightly formal drink: not fuel, an occasion. The second is the **morning service** (モーニング), born in Aichi, around Nagoya: order a coffee in the morning and toast, a boiled egg, and salad arrive with it at no extra charge. In Nagoya this was not a promotion. It was simply what a coffee house owed you.
 
-The chains divided the inheritance between them. Doutor, founded in 1980, took the kissaten's coffee and rebuilt it for the station front: counter ordering, small prices, fast turnover — European cafe-bar speed with Japanese tidiness. Komeda, founded in Nagoya in 1968, kept the kissaten itself: brick walls, wooden beams, big soft seats, table service, and the morning service carried proudly into the chain era. Café Renoir kept the kissaten too, but aimed it at the city center: spacious seats, formal service, and prices that buy you an undisturbed hour. Starbucks, arriving in 1996, imported the third-place idea and landed at the premium end — less a coffee purchase than a seat, a desk, and a view, rented by the cup. Tully's followed from Seattle a year later and took the same idea at a slightly softer, more relaxed pitch. Excelsior Caffé is Doutor's Italian-style sibling: espresso drinks, ceramic cups, and a room one step calmer than Doutor's. Pronto took the Italian bar itself as the model — a cafe in the daytime that becomes an actual bar at night.
+The chains divided the inheritance between them. Doutor, founded in 1980, took the kissaten's coffee and rebuilt it for the station front: counter ordering, small prices, fast turnover: European cafe-bar speed with Japanese tidiness. Komeda, founded in Nagoya in 1968, kept the kissaten itself: brick walls, wooden beams, big soft seats, table service, and the morning service carried proudly into the chain era. Café Renoir kept the kissaten too, but aimed it at the city center: spacious seats, formal service, and prices that buy you an undisturbed hour. Starbucks, arriving in 1996, imported the third-place idea and landed at the premium end: less a coffee purchase than a seat, a desk, and a view, rented by the cup. Tully's followed from Seattle a year later and took the same idea at a slightly softer, more relaxed pitch. Excelsior Caffé is Doutor's Italian-style sibling: espresso drinks, ceramic cups, and a room one step calmer than Doutor's. Pronto took the Italian bar itself as the model: a cafe in the daytime that becomes an actual bar at night.
 
 Independent kissaten still exist and are worth seeking out on a second trip. But for a first trip, these chains are where Japan actually drinks its daily coffee, and each one answers a different moment of the day.
 
 ## When locals reach for each one
 
-- **"I have ten minutes and a train to catch"** — Doutor. It is deliberately placed at station fronts and business districts, and the whole system is tuned to get you in, caffeinated, and out.
-- **"Slow morning, nowhere to be, feed me"** — Komeda. The morning service turns one coffee into breakfast, and the seats are built like your grandfather's armchair. Weekends fill with families doing exactly this.
-- **"I need to sit with a laptop for two hours"** — Starbucks, or Tully's when the Starbucks is full. You are paying partly for permission to stay, and everyone in the room understands the arrangement.
-- **"Somewhere quiet to talk, and nobody should rush us"** — Café Renoir. Wide seats, low voices, table service. This is where business meetings and long conversations go when a kissaten is wanted.
-- **"Espresso, and a room slightly nicer than the station rush"** — Excelsior Caffé. Doutor's sibling: counter speed, but ceramic cups and a calmer floor.
-- **"Coffee this afternoon, a drink tonight, same neighborhood"** — Pronto. Cafe by day; at stores with a Kissakaba bar time, the same room pours highballs after dark.
-- **"A sandwich, not a snack"** — Doutor's Milano Sandwich at lunch, or Komeda when the group wants volume and nobody agrees on one dish.
-- **"Coffee as a treat, not a routine"** — Komeda's Shiro-Noir, or a Japan-only seasonal drink at Starbucks or Tully's.
+- **"I have ten minutes and a train to catch"**: Doutor. It is deliberately placed at station fronts and business districts, and the whole system is tuned to get you in, caffeinated, and out.
+- **"Slow morning, nowhere to be, feed me"**: Komeda. The morning service turns one coffee into breakfast, and the seats are built like your grandfather's armchair. Weekends fill with families doing exactly this.
+- **"I need to sit with a laptop for two hours"**: Starbucks, or Tully's when the Starbucks is full. You are paying partly for permission to stay, and everyone in the room understands the arrangement.
+- **"Somewhere quiet to talk, and nobody should rush us"**: Café Renoir. Wide seats, low voices, table service. This is where business meetings and long conversations go when a kissaten is wanted.
+- **"Espresso, and a room slightly nicer than the station rush"**: Excelsior Caffé. Doutor's sibling: counter speed, but ceramic cups and a calmer floor.
+- **"Coffee this afternoon, a drink tonight, same neighborhood"**: Pronto. Cafe by day; at stores with a Kissakaba bar time, the same room pours highballs after dark.
+- **"A sandwich, not a snack"**: Doutor's Milano Sandwich at lunch, or Komeda when the group wants volume and nobody agrees on one dish.
+- **"Coffee as a treat, not a routine"**: Komeda's Shiro-Noir, or a Japan-only seasonal drink at Starbucks or Tully's.
 
 If your mood is "just coffee, quickly, like a local on a weekday," you are in a Doutor mood. The rest of this page is for the other moods.
 
@@ -196,77 +196,77 @@ If your mood is "just coffee, quickly, like a local on a weekday," you are in a 
 
 ## Doutor: the station-front sprinter
 
-Doutor is the everyday default for working Japan, and its design admits it: stores cluster at station fronts and office districts, counters run in a straight line, and a blend coffee (¥300 for S) costs about what a canned coffee plus a little more would. The coffee is straightforward and consistent — this is not where Tokyo comes for a tasting experience, and it does not pretend otherwise.
+Doutor is the everyday default for working Japan, and its design admits it: stores cluster at station fronts and office districts, counters run in a straight line, and a blend coffee (¥300 for S) costs about what a canned coffee plus a little more would. The coffee is straightforward and consistent: this is not where Tokyo comes for a tasting experience, and it does not pretend otherwise.
 
 **The flow.** Order and pay at the counter. Hot drinks and sandwiches are handed over or called quickly; sandwiches like the Milano are assembled to order but fast. Take your tray, sit, eat, and return the tray to the return shelf on your way out. The whole visit can be eight minutes, and at morning peak, that is clearly the intended use.
 
-**What to know.** The Milano Sandwich — ham, salami, and vegetables in a soft roll, in lettered variations (A is the classic, at ¥520) — is the signature, and at lunch it outsells the coffee's supporting role entirely. Seating is compact; spreading out with luggage and a laptop marks you as someone who has mistaken Doutor for Starbucks, and the room will quietly judge the fit.
+**What to know.** The Milano Sandwich (ham, salami, and vegetables in a soft roll, in lettered variations (A is the classic, at ¥520)) is the signature, and at lunch it outsells the coffee's supporting role entirely. Seating is compact; spreading out with luggage and a laptop marks you as someone who has mistaken Doutor for Starbucks, and the room will quietly judge the fit.
 
 ## Komeda: the kissaten that became a chain
 
 Komeda Coffee, from Nagoya, is what happens when a classic coffee house refuses to modernize its soul and wins anyway. Brick exterior, warm wood inside, red velvet-style seats with high backs that give every table a semi-private feel. Staff bring the menu to you. Time moves differently here, on purpose.
 
-**The flow.** Sit first. Order at the table — a server takes it, and the food comes to you. Pay at the register near the door when you leave. In the morning, order any drink and the **morning service** attaches itself: toast (a thick-cut yamashoku loaf or a round robe pan) with butter or jam and an egg or a spread, at no extra charge, until 11:00. Locals plan around this; a Komeda breakfast is a recognized weekend institution for families and retirees alike.
+**The flow.** Sit first. Order at the table: a server takes it, and the food comes to you. Pay at the register near the door when you leave. In the morning, order any drink and the **morning service** attaches itself: toast (a thick-cut yamashoku loaf or a round robe pan) with butter or jam and an egg or a spread, at no extra charge, until 11:00. Locals plan around this; a Komeda breakfast is a recognized weekend institution for families and retirees alike.
 
-**What to know.** Komeda sets its prices store by store — the official menu itself lists the Komeda Blend as a range, ¥460–¥700 — so the same coffee costs noticeably different amounts in different neighborhoods. Portion sizes are the running national joke, in your favor: dishes arrive visibly larger than their menu photos, the famous "reverse fraud." The **Shiro-Noir** — a warm, soft danish pastry crowned with soft-serve ice cream and syrup — is the signature dessert, and the regular size is a two-person decision even if the photo looks solo. There is a mini size; first-timers should take it seriously. Komeda is also the chain where groups linger longest, and the room is built to allow it — outside peak hours.
+**What to know.** Komeda sets its prices store by store (the official menu itself lists the Komeda Blend as a range, ¥460–¥700), so the same coffee costs noticeably different amounts in different neighborhoods. Portion sizes are the running national joke, in your favor: dishes arrive visibly larger than their menu photos, the famous "reverse fraud." The **Shiro-Noir** (a warm, soft danish pastry crowned with soft-serve ice cream and syrup) is the signature dessert, and the regular size is a two-person decision even if the photo looks solo. There is a mini size; first-timers should take it seriously. Komeda is also the chain where groups linger longest, and the room is built to allow it, outside peak hours.
 
 ## Starbucks: the familiar logo, a different job
 
-You know how Starbucks works, and in Japan the mechanics will not surprise you: counter order, your name or a mobile order, the same size ladder, reliable Wi-Fi. What differs is its position. In Japan, Starbucks is not the default daily coffee — Doutor holds that job at half the price. Starbucks is the premium room: architecturally distinctive stores, window seats designed for lingering, and an unspoken, widely honored license to work or study at your table.
+You know how Starbucks works, and in Japan the mechanics will not surprise you: counter order, your name or a mobile order, the same size ladder, reliable Wi-Fi. What differs is its position. In Japan, Starbucks is not the default daily coffee. Doutor holds that job at half the price. Starbucks is the premium room: architecturally distinctive stores, window seats designed for lingering, and an unspoken, widely honored license to work or study at your table.
 
-**The flow.** Order and pay at the counter (mobile order is common and skips the line), pick up when called, and clear your cup to the return station when you leave. Many stores have outlets along the window counter — those seats go first, and regulars know it.
+**The flow.** Order and pay at the counter (mobile order is common and skips the line), pick up when called, and clear your cup to the return station when you leave. Many stores have outlets along the window counter: those seats go first, and regulars know it.
 
-**What to know.** Japan-only seasonal drinks and food rotate constantly and are a genuine local enthusiasm, not just tourist bait; limited items sell out at popular stores. One quiet difference from home: Starbucks Japan prices by location, so a Brewed Coffee Short is listed "from ¥415" and can cost more in high-rent districts. Reserve Roastery-level flagships aside, an ordinary neighborhood Starbucks in Tokyo is best understood as a pleasant, predictable workspace with good coffee — priced accordingly.
+**What to know.** Japan-only seasonal drinks and food rotate constantly and are a genuine local enthusiasm, not just tourist bait; limited items sell out at popular stores. One quiet difference from home: Starbucks Japan prices by location, so a Brewed Coffee Short is listed "from ¥415" and can cost more in high-rent districts. Reserve Roastery-level flagships aside, an ordinary neighborhood Starbucks in Tokyo is best understood as a pleasant, predictable workspace with good coffee, priced accordingly.
 
 ## Tully's: the softer American
 
-Tully's arrived from Seattle a year after Starbucks and took a neighboring job: the same counter-order, work-friendly cafe idea, pitched a little warmer and a little less intense. Sofas and armchairs appear more often, the lighting sits lower, and the room generally asks less of you. For travelers it is the natural overflow plan — when the Starbucks across the street has a line out the door, the Tully's two minutes away often has a seat and the same Wi-Fi logic.
+Tully's arrived from Seattle a year after Starbucks and took a neighboring job: the same counter-order, work-friendly cafe idea, pitched a little warmer and a little less intense. Sofas and armchairs appear more often, the lighting sits lower, and the room generally asks less of you. For travelers it is the natural overflow plan: when the Starbucks across the street has a line out the door, the Tully's two minutes away often has a seat and the same Wi-Fi logic.
 
-**The flow.** Order and pay at the counter, pick up at the counter — the Starbucks rhythm, unchanged. Sizes run Short, Tall, Grande.
+**The flow.** Order and pay at the counter, pick up at the counter: the Starbucks rhythm, unchanged. Sizes run Short, Tall, Grande.
 
-**What to know.** The house drip is **Today's Coffee** (¥390 for Short): the beans rotate daily from a stock of around ten, and the counter board names today's pick, which makes Tully's the chain where a daily coffee can still surprise you. Prices sit between Doutor and Starbucks, and like Doutor, eat-in and takeout cost the same. Honey and whipped-cream customizations are a house habit — the Honey Milk Latte is the regulars' order.
+**What to know.** The house drip is **Today's Coffee** (¥390 for Short): the beans rotate daily from a stock of around ten, and the counter board names today's pick, which makes Tully's the chain where a daily coffee can still surprise you. Prices sit between Doutor and Starbucks, and like Doutor, eat-in and takeout cost the same. Honey and whipped-cream customizations are a house habit: the Honey Milk Latte is the regulars' order.
 
 ## Café Renoir: the kissaten, kept premium
 
-Café Renoir (喫茶室ルノアール) is the chain that kept the classic coffee house almost exactly as it was — and charges for the keeping. Wide seats with real space between tables, calm lighting, staff who take your order at the table and bring everything to you. In central Tokyo it doubles as the city's meeting room: salespeople hold quiet business talks here, readers stay for hours, and nobody is ever hurried toward the door.
+Café Renoir (喫茶室ルノアール) is the chain that kept the classic coffee house almost exactly as it was, and charges for the keeping. Wide seats with real space between tables, calm lighting, staff who take your order at the table and bring everything to you. In central Tokyo it doubles as the city's meeting room: salespeople hold quiet business talks here, readers stay for hours, and nobody is ever hurried toward the door.
 
-**The flow.** Sit first, order at the table, pay at the register when you leave — the Komeda rhythm, in a more formal register.
+**The flow.** Sit first, order at the table, pay at the register when you leave: the Komeda rhythm, in a more formal register.
 
-**What to know.** The price is the thing to understand before you sit down: a Renoir Blend runs roughly two to three times a Doutor coffee, and Renoir sets prices store by store, with no single national price — recent Tokyo menus put the blend around ¥740–¥860 depending on the store. What the money buys is time and quiet, and locals pay it deliberately. If you want one chain that shows you what the kissaten felt like at its most polished, this is the one — budget for it as an experience, not as a coffee run.
+**What to know.** The price is the thing to understand before you sit down: a Renoir Blend runs roughly two to three times a Doutor coffee, and Renoir sets prices store by store, with no single national price: recent Tokyo menus put the blend around ¥740–¥860 depending on the store. What the money buys is time and quiet, and locals pay it deliberately. If you want one chain that shows you what the kissaten felt like at its most polished, this is the one: budget for it as an experience, not as a coffee run.
 
 ## Excelsior Caffé: Doutor's Italian sibling
 
 Excelsior Caffé is run by Doutor, and reading it as "Doutor, one step up" will not lead you wrong. The model is the Italian espresso bar: espresso-based drinks at the center, hot drinks served in Mino-ware ceramic cups instead of paper, cakes and light meals (the chain calls its food plates "Excé gohan") carrying more weight than at Doutor, and a floor that runs calmer and slightly more spacious.
 
-**The flow.** Order and pay at the counter, pick up at the counter — the Doutor rhythm. Sizes are R and L.
+**The flow.** Order and pay at the counter, pick up at the counter: the Doutor rhythm. Sizes are R and L.
 
-**What to know.** The Blend Coffee (¥390 for R) is priced a step above Doutor's ¥300, and the gap is the room and the cup. Stores concentrate in station buildings and office districts in the Tokyo area, so Excelsior works as the upgrade option exactly where Doutor also appears: same errand, nicer pause. If Doutor is a coffee you drink, Excelsior is a coffee you sit with — briefly, but properly.
+**What to know.** The Blend Coffee (¥390 for R) is priced a step above Doutor's ¥300, and the gap is the room and the cup. Stores concentrate in station buildings and office districts in the Tokyo area, so Excelsior works as the upgrade option exactly where Doutor also appears: same errand, nicer pause. If Doutor is a coffee you drink, Excelsior is a coffee you sit with, briefly, but properly.
 
 ## Pronto: the cafe that turns into a bar
 
-Pronto is built on the Italian bar — the original all-day format, where the same counter serves espresso in the morning and alcohol at night. In Japan that becomes: cafe time from opening (morning sets with toast, then pasta lunches and coffee through the afternoon), and at many stores, **bar time** from early evening under the name **Kissakaba** — highballs, wine, and small plates, served in the same room, at the same tables.
+Pronto is built on the Italian bar: the original all-day format, where the same counter serves espresso in the morning and alcohol at night. In Japan that becomes: cafe time from opening (morning sets with toast, then pasta lunches and coffee through the afternoon), and at many stores, **bar time** from early evening under the name **Kissakaba**: highballs, wine, and small plates, served in the same room, at the same tables.
 
 **The flow.** Order and pay at the counter in both modes. Sizes run Regular and Large; a Hot Coffee starts from ¥396.
 
-**What to know.** The two-in-one format is the thing visitors do not expect: a place can be a quiet laptop-friendly cafe at 3 p.m. and a standing-bar mood at 7 p.m., and regulars use it as the easy first drink of an evening out — cheaper and less formal than a bar, with no cover charge logic to decode. Not every Pronto runs a bar time, and the switch hour varies by store; the store page and the sign outside say which mode you are walking into.
+**What to know.** The two-in-one format is the thing visitors do not expect: a place can be a quiet laptop-friendly cafe at 3 p.m. and a standing-bar mood at 7 p.m., and regulars use it as the easy first drink of an evening out: cheaper and less formal than a bar, with no cover charge logic to decode. Not every Pronto runs a bar time, and the switch hour varies by store; the store page and the sign outside say which mode you are walking into.
 
 ## Also on the map: bakery and donut cafes
 
-Three more chains double as cafes and are worth knowing by name. **Saint Marc Café** pairs coffee with a full bakery counter — its chocolate croissant is the famous order — and seats you like a cafe. **Vie de France** is a French-style bakery chain where most stores keep a cafe corner for eating in. **Mister Donut** serves coffee (with free refills on hot coffee at many stores) beside the donut case, and locals treat it as a cafe as much as a donut shop. Their main event is the bread and the donuts rather than the coffee, so they get their own page in this series — the bakery and donut chains, compared on what comes out of the oven.
+Three more chains double as cafes and are worth knowing by name. **Saint Marc Café** pairs coffee with a full bakery counter (its chocolate croissant is the famous order) and seats you like a cafe. **Vie de France** is a French-style bakery chain where most stores keep a cafe corner for eating in. **Mister Donut** serves coffee (with free refills on hot coffee at many stores) beside the donut case, and locals treat it as a cafe as much as a donut shop. Their main event is the bread and the donuts rather than the coffee, so they get their own page in this series: the bakery and donut chains, compared on what comes out of the oven.
 
 ## Manners and what not to do
 
-- **A seat follows a purchase, and one purchase has a time value.** Ordering before sitting is the rule at counter-style chains; at Komeda and Renoir, sit and order promptly. Everywhere, a single drink honestly buys you a while — it does not buy you the whole afternoon at peak time.
+- **A seat follows a purchase, and one purchase has a time value.** Ordering before sitting is the rule at counter-style chains; at Komeda and Renoir, sit and order promptly. Everywhere, a single drink honestly buys you a while: it does not buy you the whole afternoon at peak time.
 - **Do not claim seats with luggage before ordering.** At the counter chains, leaving bags on a table while you queue reads as seat-hoarding and draws real resentment in crowded stores. Order first, then sit. In a group, one person ordering while another waits *after* paying is the accepted version.
-- **Outlets and Wi-Fi are a feature, not a promise.** Some Doutor stores have neither, and seats with outlets are a minority everywhere. If power matters, check or ask before you order — and a fully occupied outlet seat with a finished cup, at lunch peak, is the same faux pas as an empty bowl in a ramen shop.
+- **Outlets and Wi-Fi are a feature, not a promise.** Some Doutor stores have neither, and seats with outlets are a minority everywhere. If power matters, check or ask before you order. A fully occupied outlet seat with a finished cup, at lunch peak, is the same faux pas as an empty bowl in a ramen shop.
 - **No tipping, here as everywhere in Japan.** Cafe staff cannot accept it. The exact price and a "gochisousama deshita" or a simple thank-you completes the transaction.
-- **Match your volume and duration to the room.** Kissaten-style spaces like Komeda and Renoir are calm; calls belong outside, and at Renoir the table next to you may be a business meeting. Doutor at 8 a.m. is a flow, not a lounge — eat, drink, and free the seat. Starbucks and Tully's tolerate the longest work sessions, but a table of four held by one sleeping person is noticed everywhere in the world, including here.
-- **Evening Pronto is a bar.** Once Kissakaba time starts, alcohol is being served and the room's mood changes with it. Cafe behavior — spreading out work across a table for hours over one coffee — stops fitting; order like a bar customer.
-- **Return your tray and cup.** Doutor, Excelsior, and Starbucks have return shelves or stations. Komeda and Renoir are the exceptions — leave the table as it is, staff clear it.
+- **Match your volume and duration to the room.** Kissaten-style spaces like Komeda and Renoir are calm; calls belong outside, and at Renoir the table next to you may be a business meeting. Doutor at 8 a.m. is a flow, not a lounge: eat, drink, and free the seat. Starbucks and Tully's tolerate the longest work sessions, but a table of four held by one sleeping person is noticed everywhere in the world, including here.
+- **Evening Pronto is a bar.** Once Kissakaba time starts, alcohol is being served and the room's mood changes with it. Cafe behavior (spreading out work across a table for hours over one coffee) stops fitting; order like a bar customer.
+- **Return your tray and cup.** Doutor, Excelsior, and Starbucks have return shelves or stations. Komeda and Renoir are the exceptions: leave the table as it is, staff clear it.
 
 ## How locals actually choose
 
-Most people are not comparing cafes daily; they have a Doutor by their station, a Komeda near home, and a Starbucks they use as a meeting landmark. Beyond habit, the split is functional: Doutor is bought with the commute — speed and price, no decision required. Komeda is bought with time off — mornings, family breakfasts, long talks, and the specific pleasure of a room that refuses to hurry you. Renoir is bought with an occasion — a meeting that matters, a quiet hour worth paying for. Starbucks and Tully's are bought with a purpose — work to finish, a person to meet, a reliable seat in an unfamiliar neighborhood. Excelsior is bought as a small upgrade on an ordinary errand. Pronto is bought twice in one day by the same person — coffee at noon, a highball at seven. The same person uses several of these in the same week without feeling any contradiction, because in Japan they are not really competitors. They are shifts in the same day.
+Most people are not comparing cafes daily; they have a Doutor by their station, a Komeda near home, and a Starbucks they use as a meeting landmark. Beyond habit, the split is functional: Doutor is bought with the commute: speed and price, no decision required. Komeda is bought with time off: mornings, family breakfasts, long talks, and the specific pleasure of a room that refuses to hurry you. Renoir is bought with an occasion: a meeting that matters, a quiet hour worth paying for. Starbucks and Tully's are bought with a purpose: work to finish, a person to meet, a reliable seat in an unfamiliar neighborhood. Excelsior is bought as a small upgrade on an ordinary errand. Pronto is bought twice in one day by the same person: coffee at noon, a highball at seven. The same person uses several of these in the same week without feeling any contradiction, because in Japan they are not really competitors. They are shifts in the same day.
 
 ## Official links
 
@@ -280,7 +280,7 @@ Most people are not comparing cafes daily; they have a Doutor by their station, 
 
 ## What was checked for this page
 
-Ordering flows and store formats follow the chains' standard formats in Tokyo. Prices: Doutor, Tully's, Excelsior, Starbucks, and Pronto prices above are the chains' official published prices, checked on their official sites on 2026-11-26, and are replaced with the actual amount paid when each item is measured in-store. Komeda and Café Renoir set prices store by store and publish ranges or no unified price, so their entries stay open until the field check records what a Tokyo store actually charges. Anything that could not be confirmed — such as the exact bar-time switch hour at a given Pronto — is labeled as varying by store rather than stated as a fact.
+Ordering flows and store formats follow the chains' standard formats in Tokyo. Prices: Doutor, Tully's, Excelsior, Starbucks, and Pronto prices above are the chains' official published prices, checked on their official sites on 2026-11-26, and are replaced with the actual amount paid when each item is measured in-store. Komeda and Café Renoir set prices store by store and publish ranges or no unified price, so their entries stay open until the field check records what a Tokyo store actually charges. Anything that could not be confirmed (such as the exact bar-time switch hour at a given Pronto) is labeled as varying by store rather than stated as a fact.
 
 <!-- FIELD CHECK TODO (delete before publishing):
 Doutor:
