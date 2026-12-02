@@ -34,16 +34,6 @@ measured:
     place: "To be measured"
     note: "PLACEHOLDER — replace with the actual price, chain, and store area from the field check before publishing."
 phrasesAsked:
-  - jp: "店内でお召し上がりですか？"
-    romaji: "Tennai de omeshiagari desu ka?"
-    en: "Will you eat here in the store? (Eat-in is taxed at 10%; takeaway is 8%.)"
-    answers:
-      - jp: "持ち帰ります"
-        romaji: "Mochikaerimasu"
-        en: "Takeaway, please."
-      - jp: "店内で食べます"
-        romaji: "Tennai de tabemasu"
-        en: "I'll eat here."
   - jp: "温めますか？"
     romaji: "Atatamemasu ka?"
     en: "Shall I warm this up? (Asked for bento, pasta, and other hot-case or chilled meals.)"
@@ -64,6 +54,26 @@ phrasesAsked:
       - jp: "いりません"
         romaji: "Irimasen"
         en: "I don't need any."
+  - jp: "袋はご利用ですか？"
+    romaji: "Fukuro wa goriyou desu ka?"
+    en: "Will you use a bag? (Bags are paid, ¥3 for most sizes, so staff ask before adding one.)"
+    answers:
+      - jp: "はい、お願いします"
+        romaji: "Hai, onegai shimasu"
+        en: "Yes, please."
+      - jp: "いりません"
+        romaji: "Irimasen"
+        en: "No bag, thanks."
+  - jp: "温かいものと冷たいものは、袋をお分けしますか？"
+    romaji: "Atatakai mono to tsumetai mono wa, fukuro wo owake shimasu ka?"
+    en: "Shall I put the warm and cold items in separate bags? (Each bag is charged.)"
+    answers:
+      - jp: "お願いします"
+        romaji: "Onegai shimasu"
+        en: "Yes, please split them."
+      - jp: "一緒で大丈夫です"
+        romaji: "Issho de daijoubu desu"
+        en: "Together is fine."
 phrasesSay:
   - jp: すみません
     romaji: Sumimasen
@@ -89,14 +99,22 @@ phrasesSay:
     romaji: "Osusume wa dore desu ka?"
     en: "Which one do you recommend?"
     situation: "Useful in front of the onigiri or sandwich shelf when several seasonal items look the same. Staff usually point to the newest or best-selling one."
-  - jp: "これと同じものをもう一つください"
-    romaji: "Kore to onaji mono o mou hitotsu kudasai"
-    en: "One more of the same, please."
-    situation: "Show the item in your hand when you want a second one — for example, a second onigiri of the same flavour."
   - jp: "袋はいりません"
     romaji: "Fukuro wa irimasen"
     en: "I don't need a bag."
     situation: "Show this if you have your own bag or only bought one or two items."
+  - jp: "袋を分けてください"
+    romaji: "Fukuro wo wakete kudasai"
+    en: "Separate bags, please."
+    situation: "When you buy warm and cold items together and want them apart: a hot bento and an ice cream, for example."
+  - jp: "一緒で大丈夫です"
+    romaji: "Issho de daijoubu desu"
+    en: "Together is fine."
+    situation: "The answer when staff ask whether to split warm and cold items into separate bags, and one bag is enough."
+  - jp: "店内で食べます"
+    romaji: "Tennai de tabemasu"
+    en: "I'll eat in the store."
+    situation: "Say this at the register if you plan to use the eat-in corner: food eaten in-store is taxed at 10% instead of the 8% takeaway rate, and staff rarely ask."
   - jp: ごちそうさまでした
     romaji: Gochisousama deshita
     en: "Thank you for the meal."
@@ -108,7 +126,7 @@ phrasesSay:
 affiliateLinks: []
 faq:
   - question: "Can I eat what I bought inside the store?"
-    answer: "Yes, many stores have a small eat-in corner with seats. Tell staff you will eat inside — the price includes 10% tax instead of the 8% takeaway rate. Return trays and rubbish to the bins in the eat-in area when you finish."
+    answer: "Yes, many stores have a small eat-in corner with seats. If you eat there, the food is taxed at 10% instead of the 8% takeaway rate, so tell the staff at the register; they rarely ask. Return trays and rubbish to the bins in the eat-in area when you finish."
   - question: "Are prices the same at every convenience store chain?"
     answer: "No. The same kind of item can cost a few dozen yen more or less between chains, and each chain has its own best sellers. The price table on this page is measured at named stores so you can compare like with like."
   - question: "Do popular items sell out?"
@@ -142,9 +160,15 @@ Checkout itself is covered in the companion page, [How to Pay at a Japanese Conv
 - **Seasonal labels mean limited.** A small flag or a different-coloured pack usually marks a seasonal or limited item. When it is gone, it is gone.
 - **The hot-snack case is ordered, not taken.** Fried chicken and croquettes sit behind glass by the register. Point and say "kore o kudasai" — staff put it in a paper sleeve for you.
 
-## Eat-in or takeaway: one question changes the price
+## Eat-in or takeaway: the tax rate changes
 
-If you eat inside the store, staff ask "tennai de omeshiagari desu ka?" — will you eat here? Eat-in food is taxed at 10%, takeaway at 8%, so the same onigiri costs slightly more if you eat it at the store's seats. Say "mochikaerimasu" for takeaway. If you do eat in, use the seats provided, and return trays and rubbish to the bins in that area when you finish.
+If the store has an eat-in corner and you eat there, the food is taxed at 10% instead of the 8% takeaway rate, so the same onigiri costs slightly more eaten at the store's seats. Staff rarely ask which you are doing, so declaring it is up to you: say "tennai de tabemasu" (I'll eat here) at the register if you plan to sit down. If you do eat in, use the seats provided, and return trays and rubbish to the bins in that area when you finish.
+
+## Bags are not free
+
+Plastic bags have cost money everywhere in Japan since 2020. At a konbini, most sizes are ¥3, and the biggest bags run ¥5 to ¥7 at some chains. There are small, medium and large sizes, plus a wide, flat-bottomed bag shaped for bento boxes. Staff choose the size that fits your items, and because the bag is a purchase, they ask first: "fukuro wa goriyou desu ka?" (will you use a bag?). For a single small item, staff may skip the bag and put a small piece of tape on the item as proof of purchase instead.
+
+Warm and cold items bought together bring one more question. If you buy a hot bento and an ice cream, staff often ask whether to split them into two bags, so the heat does not melt the cold item. Each bag is charged, which is why they check first. Say "fukuro wo wakete kudasai" (separate bags, please) if you want them apart, or "issho de daijoubu desu" (together is fine) if one bag is enough.
 
 ## Manners and things not to do
 
@@ -169,5 +193,5 @@ Prices on this page are checked in Tokyo stores and dated above. The item prices
 <!-- FIELD CHECK TODO (delete before publishing):
 - Measure: salmon onigiri, egg sandwich, bottled green tea 500 ml, fried chicken, pocket tissues — price at Seven-Eleven / FamilyMart / Lawson, with store area
 - Photos: onigiri shelf, sandwich shelf, drinks wall, hot-snack case, daily-goods shelf (purchased items only, or with permission)
-- Confirm: eat-in tax wording at the register (10% vs 8%), current seasonal/limited items at each chain
+- Confirm: how the eat-in declaration is handled at the register (signage, self-declaration), current seasonal/limited items at each chain, current bag price per size at each chain
 -->
