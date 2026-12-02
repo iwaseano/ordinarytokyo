@@ -7,7 +7,7 @@ domain: shopping
 tags: [convenience-store, food, shopping, first-trip]
 chain: [seven-eleven, familymart, lawson]
 publishedAt: "2026-11-26"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-02"
 checkedAt: "2026-11-28"
 heroImage: "./images/hero.webp"
 heroAlt: "Illustration of a shopping basket surrounded by convenience store items"
@@ -48,7 +48,7 @@ measured:
 phrasesAsked:
   - jp: "温めますか？"
     romaji: "Atatamemasu ka?"
-    en: "Shall I warm this up? (Asked for bento and some sandwiches — not for onigiri, which are eaten as they are.)"
+    en: "Shall I warm this up? (Asked for bento and some sandwiches, not for onigiri, which are eaten as they are.)"
     answers:
       - jp: "はい、お願いします"
         romaji: "Hai, onegai shimasu"
@@ -82,7 +82,7 @@ phrasesSay:
   - jp: ありがとうございます
     romaji: Arigatou gozaimasu
     en: "Thank you."
-    situation: "The universal thank-you, for any shop, station, or street. When the help is already finished — a meal eaten, a question answered — the past form, arigatou gozaimashita, is the polished version."
+    situation: "The universal thank-you, for any shop, station, or street. When the help is already finished, a meal eaten, a question answered, the past form, arigatou gozaimashita, is the polished version."
   - jp: "おにぎりはどこですか？"
     romaji: "Onigiri wa doko desu ka?"
     en: "Where are the onigiri (rice balls)?"
@@ -94,7 +94,7 @@ phrasesSay:
   - jp: "これをください"
     romaji: "Kore o kudasai"
     en: "This one, please."
-    situation: "For hot snacks in the glass case next to the register — fried chicken and similar items are ordered verbally, not picked up yourself."
+    situation: "For hot snacks in the glass case next to the register: fried chicken and similar items are ordered verbally, not picked up yourself."
   - jp: "コーヒーのホット、Mサイズをください"
     romaji: "Koohii no hotto, emu saizu o kudasai"
     en: "A hot coffee, medium size, please."
@@ -102,7 +102,7 @@ phrasesSay:
   - jp: "ごちそうさまでした"
     romaji: "Gochisousama deshita"
     en: "Thank you for the meal."
-    situation: "The standard closing phrase of every meal in Japan. At a konbini it fits when you have eaten in the eat-in corner — say it at the register or to staff as you leave."
+    situation: "The standard closing phrase of every meal in Japan. At a konbini it fits when you have eaten in the eat-in corner; say it at the register or to staff as you leave."
   - jp: "おいしかったです"
     romaji: "Oishikatta desu"
     en: "It was delicious."
@@ -114,100 +114,100 @@ faq:
   - question: "Are the three big chains basically the same?"
     answer: "The system is the same, but each chain has its own strengths and its own fans. 7-Eleven is known for overall food quality, FamilyMart for its fried chicken (Famichiki) and desserts, Lawson for sweets (its Uchi Café line) and healthier options at Natural Lawson. Locals genuinely argue about this."
   - question: "Can I eat inside the store?"
-    answer: "Some stores have a small eat-in corner. If you eat there, tell the staff at the register — food eaten in-store is taxed at 10% instead of the 8% takeout rate, and the staff will ask. The eat-in corner is for eating what you bought in that store, not a general rest lounge."
+    answer: "Some stores have a small eat-in corner. If you eat there, tell the staff at the register: food eaten in-store is taxed at 10% instead of the 8% takeout rate, and the staff will ask. The eat-in corner is for eating what you bought in that store, not a general rest lounge."
 ---
 
-**About the phrases in this guide:** every phrase below comes as a card. If pronouncing Japanese feels like too much, just open this page and show the card to the staff — you'll be understood. And if you do try saying it out loud, however it comes out, they'll be even happier that you tried.
+**About the phrases in this guide:** every phrase below comes as a card. If pronouncing Japanese feels like too much, just open this page and show the card to the staff; you'll be understood. And if you do try saying it out loud, however it comes out, they'll be even happier that you tried.
 
-The first time you walk into a Japanese convenience store, the problem is not finding something to buy. It is that everything looks worth buying: shelves of rice balls wrapped like small puzzles, sandwiches cut into perfect triangles, desserts in cups, fried chicken glowing in a glass case by the register. Japanese convenience stores — konbini — stock around 3,000 items in a space smaller than many hotel lobbies, and the selection turns over constantly.
+The first time you walk into a Japanese convenience store, the problem is not finding something to buy. It is that everything looks worth buying: shelves of rice balls wrapped like small puzzles, sandwiches cut into perfect triangles, desserts in cups, fried chicken glowing in a glass case by the register. Japanese convenience stores (konbini) stock around 3,000 items in a space smaller than many hotel lobbies, and the selection turns over constantly.
 
 This page is the starter list: one or two representative items from each category locals actually buy, so your first visit has a shape. Each category then gets its own detailed guide, linked as they are published.
 
 ## Start with the triangle: onigiri
 
-Onigiri (rice balls) are the soul of the konbini. Salmon, tuna with mayonnaise, pickled plum, and kelp are the permanent lineup; seasonal and regional fillings rotate in and out. The wrapper is a small engineering trick — the seaweed is separated from the rice by a film so it stays crisp until you pull the tabs in the numbered order printed on the package (1, 2, 3). Pull them in order once, and you will never struggle again.
+Onigiri (rice balls) are the soul of the konbini. Salmon, tuna with mayonnaise, pickled plum, and kelp are the permanent lineup; seasonal and regional fillings rotate in and out. The wrapper is a small engineering trick: the seaweed is separated from the rice by a film so it stays crisp until you pull the tabs in the numbered order printed on the package (1, 2, 3). Pull them in order once, and you will never struggle again.
 
 → Detailed guide: Onigiri — every filling explained (coming soon)
 
 ## The sandwich that ruins other sandwiches: tamago sando
 
-The egg sandwich — soft white bread, no crusts, filled with finely chopped egg salad — is the item foreign visitors most often write home about. It costs very little and tastes like it should cost more. Every chain makes one, and comparing them is a legitimate local pastime. Sandwiches sit in the chilled case near the onigiri, next to wraps and burgers.
+The egg sandwich (soft white bread, no crusts, filled with finely chopped egg salad) is the item foreign visitors most often write home about. It costs very little and tastes like it should cost more. Every chain makes one, and comparing them is a legitimate local pastime. Sandwiches sit in the chilled case near the onigiri, next to wraps and burgers.
 
 → Detailed guide: Konbini sandwiches (coming soon)
 
 ## Bread: the shelf that evolved on its own
 
-Japanese bread did not develop as a copy of European bread — it evolved along its own island path, and the konbini bread shelf is where the results line up. The direction is soft, sweet, and filled: buns stuffed with sweet bean paste, curry, custard, chocolate, and things no European baker would put inside bread. Four to meet first:
+Japanese bread did not develop as a copy of European bread. It evolved along its own island path, and the konbini bread shelf is where the results line up. The direction is soft, sweet, and filled: buns stuffed with sweet bean paste, curry, custard, chocolate, and things no European baker would put inside bread. Four to meet first:
 
-**Anpan** — a soft round bun filled with sweet red bean paste (anko). Invented in Tokyo in 1874, it is arguably the first original Japanese bread, and the small bump in the center marks where the filling sits. Sweet beans in bread sounds wrong to many visitors, and converts most of them.
+**Anpan**: a soft round bun filled with sweet red bean paste (anko). Invented in Tokyo in 1874, it is arguably the first original Japanese bread, and the small bump in the center marks where the filling sits. Sweet beans in bread sounds wrong to many visitors, and converts most of them.
 
-**Melonpan** — a bun wearing a crisp cookie crust scored in a melon-like grid. Here is the surprise: despite the name, a standard melonpan contains no melon at all — the name is the pattern. (Melon-cream versions exist, as the exception.) The crust is the point, so eat it the day you buy it.
+**Melonpan**: a bun wearing a crisp cookie crust scored in a melon-like grid. Here is the surprise: despite the name, a standard melonpan contains no melon at all: the name is the pattern. (Melon-cream versions exist, as the exception.) The crust is the point, so eat it the day you buy it.
 
-**Pizza pan** — *pan* is the Japanese word for bread, and pizza bread is exactly what it sounds like: a small flat bread topped with tomato sauce, cheese, and sausage or peppers, baked like a hand-sized pizza that never met Italy. It is a savory lunch bread, sold wrapped, eaten as it is or warmed at the register.
+**Pizza pan**: *pan* is the Japanese word for bread, and pizza bread is exactly what it sounds like: a small flat bread topped with tomato sauce, cheese, and sausage or peppers, baked like a hand-sized pizza that never met Italy. It is a savory lunch bread, sold wrapped, eaten as it is or warmed at the register.
 
-**Yakisoba pan** — stir-fried noodles packed into a hot-dog roll, often with pickled red ginger and a stripe of mayonnaise. Carbs inside carbs, and a beloved school-lunch classic. If you want one photograph that explains Japanese bread evolution to people back home, this is it.
+**Yakisoba pan**: stir-fried noodles packed into a hot-dog roll, often with pickled red ginger and a stripe of mayonnaise. Carbs inside carbs, and a beloved school-lunch classic. If you want one photograph that explains Japanese bread evolution to people back home, this is it.
 
 → Detailed guide: Konbini bread (coming soon)
 
 ## Drinks: unsweetened is the default
 
-The drinks wall is where visitors make their first mistake: in Japan, bottled teas are **unsweetened** unless the label says otherwise. Green tea, barley tea, and black oolong are everyday drinks, not health products. Coffee comes hot in small cans or bottles (look for the red "hot" markers on the shelf) and iced in cups you fill at the machine by the register. Each category — canned coffee, tea, juice, and the rotating cast of limited drinks — rewards a closer look.
+The drinks wall is where visitors make their first mistake: in Japan, bottled teas are **unsweetened** unless the label says otherwise. Green tea, barley tea, and black oolong are everyday drinks, not health products. Coffee comes hot in small cans or bottles (look for the red "hot" markers on the shelf) and iced in cups you fill at the machine by the register. Each category (canned coffee, tea, juice, and the rotating cast of limited drinks) rewards a closer look.
 
 → Detailed guide: Konbini drinks (coming soon)
 
 ## Hot snacks: order at the register
 
-The glass case next to the register holds fried chicken, croquettes, and steamed buns. You do not serve yourself: you tell the staff what you want ("kore o kudasai" — this one, please). FamilyMart's Famichiki fried chicken is the most famous single item in this category. One winter resident of this corner is deliberately *not* on the starter list — the steaming oden pot. It gets its own preview below.
+The glass case next to the register holds fried chicken, croquettes, and steamed buns. You do not serve yourself: you tell the staff what you want ("kore o kudasai" — this one, please). FamilyMart's Famichiki fried chicken is the most famous single item in this category. One winter resident of this corner is deliberately *not* on the starter list: the steaming oden pot. It gets its own preview below.
 
 → Detailed guide: Konbini snacks and hot food (coming soon)
 
 ## Konbini sweets: the dessert shelf is a serious department
 
-Do not mistake the chilled dessert shelf for an afterthought. Konbini sweets are a national obsession with their own TV segments: each chain runs a dessert line — Lawson's is **Uchi Café**, famous for its Premium Roll Cake — and the case holds roll cakes, cream puffs, puddings, parfaits, and seasonal limited desserts that rotate every few weeks. The shock is the quality: these are patisserie-adjacent desserts at a few hundred yen, sold at 3 a.m. The local rule is simple — if a dessert carries a "limited" sticker and looks good, buy it now. It will not be there on your last day.
+Do not mistake the chilled dessert shelf for an afterthought. Konbini sweets are a national obsession with their own TV segments: each chain runs a dessert line (Lawson's is **Uchi Café**, famous for its Premium Roll Cake), and the case holds roll cakes, cream puffs, puddings, parfaits, and seasonal limited desserts that rotate every few weeks. The shock is the quality: these are patisserie-adjacent desserts at a few hundred yen, sold at 3 a.m. The local rule is simple: if a dessert carries a "limited" sticker and looks good, buy it now. It will not be there on your last day.
 
 → Detailed guide: Konbini sweets (coming soon)
 
 ## Dagashi: the 10-yen sweets shelf
 
-Dagashi are traditional cheap sweets and snacks, priced for a child's allowance — some still cost around 10 to 30 yen. The Umaibo, a puffed corn stick in flavors from takoyaki to cheese, is the icon. You will find dagashi in a small section of the snacks aisle, and they make the lightest, cheapest, most conversation-starting souvenirs you can carry home.
+Dagashi are traditional cheap sweets and snacks, priced for a child's allowance: some still cost around 10 to 30 yen. The Umaibo, a puffed corn stick in flavors from takoyaki to cheese, is the icon. You will find dagashi in a small section of the snacks aisle, and they make the lightest, cheapest, most conversation-starting souvenirs you can carry home.
 
 → Detailed guide: Dagashi — Japan's penny candies (coming soon)
 
 ## Seasonal: ice cream in summer, oden in winter
 
-**Summer — the freezer case.** Konbini ice cream is a category of its own: premium cups (Häagen-Dazs minis are a konbini staple), chocolate-covered bars, and the icon — **Garigari-kun**, a soda-flavored ice candy on a stick that costs under 100 yen and is practically the official taste of Japanese summer. Limited flavors appear and vanish all season, and locals track them the way they track the desserts.
+**Summer: the freezer case.** Konbini ice cream is a category of its own: premium cups (Häagen-Dazs minis are a konbini staple), chocolate-covered bars, and the icon, **Garigari-kun** (a soda-flavored ice candy on a stick that costs under 100 yen and is practically the official taste of Japanese summer). Limited flavors appear and vanish all season, and locals track them the way they track the desserts.
 
-**Winter — oden, and a deliberate preview.** From autumn into winter, a steaming case appears next to the register: **oden**, a simmering pot of daikon radish, boiled eggs, fish cakes, and konnyaku in dashi. It smells wonderful and locals love it — but it is *not* a first-timer item. Oden is self-service: you take a container, choose your own pieces with tongs, ask for broth over them, and keep count for the register. That is a second-trip skill, so this page only points at it. When you see the steam rising by the register in winter, you will know what it is — the full ritual is waiting in the Second Trip guide.
+**Winter: oden, and a deliberate preview.** From autumn into winter, a steaming case appears next to the register: **oden**, a simmering pot of daikon radish, boiled eggs, fish cakes, and konnyaku in dashi. It smells wonderful and locals love it, but it is *not* a first-timer item. Oden is self-service: you take a container, choose your own pieces with tongs, ask for broth over them, and keep count for the register. That is a second-trip skill, so this page only points at it. When you see the steam rising by the register in winter, you will know what it is: the full ritual is waiting in the Second Trip guide.
 
 → Detailed guide: Oden, the advanced class (Second Trip guide, coming soon)
 
 ## Beyond food: daily essentials and disaster goods
 
-Two aisles surprise visitors most. The daily goods section stocks socks, underwear, shirts, umbrellas, phone chargers, and basic toiletries of genuinely usable quality — the store assumes you might need to rebuild a day from zero. And many stores carry a small disaster-preparedness corner: long-life food, water, emergency lights. Japan prepares for earthquakes the way other countries prepare for winter, and even that preparation is sold at the corner store.
+Two aisles surprise visitors most. The daily goods section stocks socks, underwear, shirts, umbrellas, phone chargers, and basic toiletries of genuinely usable quality: the store assumes you might need to rebuild a day from zero. And many stores carry a small disaster-preparedness corner: long-life food, water, emergency lights. Japan prepares for earthquakes the way other countries prepare for winter, and even that preparation is sold at the corner store.
 
 → Detailed guides: Daily essentials (coming soon) / Disaster goods (coming soon)
 
 ## Made by a machine in the store: coffee and smoothies
 
-Some of the best things in a Japanese convenience store are not on a shelf at all — you finish making them yourself, at a machine, after you pay.
+Some of the best things in a Japanese convenience store are not on a shelf at all: you finish making them yourself, at a machine, after you pay.
 
-**Register coffee** (all three big chains have it) works backwards from what most visitors expect. You pay at the register first and receive an empty cup in your size. Then you take the cup to the coffee machine yourself, set it under the spout, and press the button that matches your order — the buttons are usually split by hot/iced and size, with pictures. Lids, straws, sugar, and milk portions sit next to the machine. A cup costs roughly the same as a canned coffee, but it is freshly brewed, which is exactly why so many locals start their commute with one.
+**Register coffee** (all three big chains have it) works backwards from what most visitors expect. You pay at the register first and receive an empty cup in your size. Then you take the cup to the coffee machine yourself, set it under the spout, and press the button that matches your order: the buttons are usually split by hot/iced and size, with pictures. Lids, straws, sugar, and milk portions sit next to the machine. A cup costs roughly the same as a canned coffee, but it is freshly brewed, which is exactly why so many locals start their commute with one.
 
-**Smoothies** (7-Eleven is the chain known for them) are a small ritual. In the freezer case you will find cups of frozen fruit and vegetables with a barcode. You buy the cup at the register like anything else, then peel the film, set the cup in the smoothie machine near the register, scan the barcode on the cup, and press start. The machine blends for about a minute. Nothing about it is obvious the first time — watch one local do it and the whole sequence makes sense.
+**Smoothies** (7-Eleven is the chain known for them) are a small ritual. In the freezer case you will find cups of frozen fruit and vegetables with a barcode. You buy the cup at the register like anything else, then peel the film, set the cup in the smoothie machine near the register, scan the barcode on the cup, and press start. The machine blends for about a minute. Nothing about it is obvious the first time: watch one local do it and the whole sequence makes sense.
 
-Two things to get right with both machines: **pay first, always** (the cup is the product; the machine is just how you finish it), and **do not park yourself in front of the machine during the morning rush** — these sit in the busiest corner of the store, so make your drink, add your lid at the side counter, and move on.
+Two things to get right with both machines: **pay first, always** (the cup is the product; the machine is just how you finish it), and **do not park yourself in front of the machine during the morning rush**: these sit in the busiest corner of the store, so make your drink, add your lid at the side counter, and move on.
 
 ## Manners and what not to do
 
-- **Do not eat while walking.** Eating on the move (aruki-gui) is one of the most visible manners gaps in Japan. Locals eat standing still — outside the store by the wall, at a park bench, or back at the hotel. The food tastes the same; the impression is completely different.
+- **Do not eat while walking.** Eating on the move (aruki-gui) is one of the most visible manners gaps in Japan. Locals eat standing still: outside the store by the wall, at a park bench, or back at the hotel. The food tastes the same; the impression is completely different.
 - **Never open anything before paying.** Not a drink on a hot day, not a snack for a tired child. Everything is paid for first, every time.
 - **The eat-in corner is not a lounge.** If the store has one, it is for eating food bought in that store. Do not bring in food from elsewhere, spread out luggage, charge every device, or settle in to work. Eat, tidy your tray and wrappers into the store's sorted bins, and free the seat.
 - **Tell the staff if you are eating in.** The tax rate differs (10% eat-in vs 8% takeout for food), and staff will ask. Answering honestly is part of the system working.
-- **Do not tip** (see the checkout guide) and **do not leave trash on the eat-in table** — bins are right there, sorted by type.
+- **Do not tip** (see the checkout guide) and **do not leave trash on the eat-in table**: bins are right there, sorted by type.
 
 ## Why locals are satisfied with a corner store
 
-None of these items is luxurious. The satisfaction is reliability: the onigiri at 7 a.m. in Tokyo tastes the same as the one at midnight, the egg sandwich is always soft, the seasonal dessert you loved will be gone in three weeks and replaced by another one. Tokyo locals do not think of konbini as shops of last resort — they are small, trusted kitchens and pantries that happen to also sell socks and light bulbs. Your first three items will show you why.
+None of these items is luxurious. The satisfaction is reliability: the onigiri at 7 a.m. in Tokyo tastes the same as the one at midnight, the egg sandwich is always soft, the seasonal dessert you loved will be gone in three weeks and replaced by another one. Tokyo locals do not think of konbini as shops of last resort. They are small, trusted kitchens and pantries that happen to also sell socks and light bulbs. Your first three items will show you why.
 
 ## What was checked for this page
 
