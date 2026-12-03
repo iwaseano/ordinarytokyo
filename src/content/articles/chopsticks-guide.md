@@ -77,6 +77,7 @@ phrasesSay:
     romaji: Oishikatta desu
     en: "It was delicious."
     situation: "A compliment to pair with gochisousama as you pay or leave. It lands as genuine praise and costs nothing."
+affiliateLinks: ["amazon-lyart-training-chopsticks-5-pairs","amazon-japanbargain-bamboo-chopsticks-5-pairs","amazon-kenpal-chopsticks-panda-holders-2","amazon-craspire-ceramic-chopstick-rests-5"]
 faq:
   - question: "What if I still cannot manage chopsticks?"
     answer: "Ask for a fork. Restaurants keep them, nobody minds, and many also have trainer chopsticks joined at the top, the kind children learn with, if you ask. Struggling silently through a whole meal helps nobody: the four practice steps on this page take a few minutes at the table before the food arrives, and the fork covers the rest."
