@@ -168,7 +168,7 @@ Jump straight to your situation:
 
 **Onsen and sento rules.** Wash before you get in, keep the towel out of the water, and check the tattoo policy of the specific bath before you go, because it varies by facility.
 
-**There is nowhere to throw anything away.** Public bins are rare in Tokyo, and the local habit is to carry your trash until you find one. Bins cluster inside stations, next to vending machines, and in konbini, where they are meant for what that shop sold you. A small plastic bag in your daypack is the standard equipment.
+**There is nowhere to throw anything away.** Start from this: in Japan, your trash travels with you. Public bins are rare in Tokyo, and the local habit is to carry your rubbish back to where you are staying and sort it there, because Japan sorts trash strictly, into burnable, bottles, cans, PET bottles, and more. The few bins you do find in town follow the same rule. Each bin, or each slot in a bin, takes one kind of trash only, marked with a label and a picture, so use a bin only for exactly what it says, and never put anything else in it. Bins cluster inside stations, next to vending machines, where they are for the bottles and cans those machines sell, and in konbini, where they are meant for what that shop sold you. A small plastic bag in your daypack is the standard equipment.
 
 **Photography manners.** Ask before photographing people, watch for no-photo signs in shops and shrines, and never photograph other passengers on trains. The train guide in the section above covers the train part; the rest is mostly sign-reading.
 
