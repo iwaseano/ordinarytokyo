@@ -9,9 +9,9 @@ chain: []
 publishedAt: "2026-12-04"
 updatedAt: "2026-12-04"
 checkedAt: "2026-12-04"
-heroImage: "./images/hero.svg"
-heroAlt: "A question mark above a Tokyo street corner, with speech bubbles around it"
-draft: true
+heroImage: "./images/hero.webp"
+heroAlt: "A large speech bubble with a question mark, with a map pin, a train, a phone, and a chat bubble in the corners"
+draft: false
 measured:
   - item: "This hub page"
     priceJpy: 0
@@ -223,17 +223,7 @@ Tokyo runs a lost property system that actually works, and the recovery rates ar
 
 For a cold, a stomach bug, or travel exhaustion, start with rest and a drugstore: Japanese pharmacies stock effective over-the-counter medicine, and the pharmacist can advise within limits. When you need an actual doctor, there is a phone line for exactly your situation. In Tokyo, the number is 03-5285-8181, the metropolitan medical information service for foreign patients, every day from 9:00 to 20:00, in English, Chinese, Korean, Thai, and Spanish. They will point you to a hospital or clinic that can work in your language, and they can explain how medical care and medical costs work in Japan, including what to expect if you have no Japanese health insurance. That number is for Tokyo only: other regions run the same kind of call center under different numbers, and the Ministry of Health, Labour and Welfare keeps the full list, linked below. For a problem that is not medical but still needs an official answer in your language, the Tokyo Multilingual Consultation Navi (0120-142-142, weekdays 10:00 to 16:00) covers daily life in fourteen languages. And when it is a real emergency, none of the above applies: call 119. The ambulance ride itself is free, but the treatment at the hospital is charged like any other medical care, and without Japanese insurance you pay the full amount there and claim it back from your travel insurance later, so keep every receipt.
 
-- <a href="https://www.mhlw.go.jp/stf/newpage_33178.html" target="_blank" rel="noopener noreferrer">Ministry of Health, Labour and Welfare: Information on Local Call Centers (When you are outside Tokyo and need your region's medical call center) (external site)</a>
+- <a href="https://www.mhlw.go.jp/stf/newpage_33178.html" target="_blank" rel="noopener noreferrer">Ministry of Health, Labour and Welfare: Information on Local Call Centers (When you are outside Tokyo and need your region's medical call center) [external site]</a>
 
 This page grows. As new guides are published, the entries above gain links, and the situations without a guide get one. If you are standing on that street corner right now: koban first, phrase cards second, and the deep breath is free.
 
-<!-- FIELD CHECK TODO (delete before publishing):
-- Links live in a bullet list at the end of each section, never inline (user rule, 2026-12-04). Link text states the situation ("When ..."). When adding a link for a newly published draft, follow the same form
-- The jump list under the intro links to the H2 heading ids. If a section heading is renamed, update its anchor in the jump list too
-- No ATM link: konbini-first-buys does not cover ATMs, so the cash entry carries no link (user, 2026-12-04). The Seven Bank prose stays as general advice
-- Links to add when these drafts publish: konbini-checkout and konbini-products (konbini entry), where-to-stay-in-japan (where to stay entry), izakaya-chains-compared (nightlife entry), drugstore-chains-compared and hundred-yen-shops-compared (shopping entry), ticket-machine-ramen (restaurant entry)
-- Hero image: generated at review OK, pictogram style
-- No prices to measure: hub page. Emergency numbers 110/119 and the Seven Bank ATM note were written from general knowledge; re-verify at review if anything feels off
-- Medical phone line (03-5285-8181) and TMC Navi (0120-142-142): verified 2026-12-04 against the MHLW directory of local call centers and the linked Tokyo Metropolitan / TMC pages. #7119 was NOT on the MHLW page and is deliberately not mentioned
-- External links in the body: the markdown pipeline adds no target automatically, so an external link that must open in a new tab is written as inline HTML with target="_blank" rel="noopener noreferrer", and its text names the destination site and notes "(external site)" (user rule, 2026-12-04)
--->
