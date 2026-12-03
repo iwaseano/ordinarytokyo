@@ -9,7 +9,7 @@ chain: []
 publishedAt: "2026-12-03"
 updatedAt: "2026-12-03"
 checkedAt: "2026-12-03"
-heroImage: "./images/hero.svg"
+heroImage: "./images/hero.webp"
 heroAlt: "A pair of chopsticks held in one hand over a bowl of rice, with a small ceramic chopstick rest beside the bowl"
 draft: false
 measured:
