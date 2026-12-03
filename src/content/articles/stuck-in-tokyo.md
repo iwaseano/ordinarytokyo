@@ -104,6 +104,16 @@ Most of the fixes on this site come with phrase cards. The cards are made to be 
 
 The order below is not a ranking of how often things go wrong. It is the order of how much this site can do about them, starting with the language barrier itself, because half the other troubles on the list get smaller once that one is handled.
 
+Jump straight to your situation:
+
+- [When the words will not come](#when-the-words-will-not-come)
+- [When food goes wrong](#when-food-goes-wrong)
+- [When getting around goes wrong](#when-getting-around-goes-wrong)
+- [When everyday Japan goes wrong](#when-everyday-japan-goes-wrong)
+- [When money, shopping, or signal goes wrong](#when-money-shopping-or-signal-goes-wrong)
+- [When plans go wrong](#when-plans-go-wrong)
+- [When something has really gone wrong](#when-something-has-really-gone-wrong)
+
 ## When the words will not come
 
 **The language barrier comes first.** Everyday shops, stations, and restaurants in Japan run in Japanese. Staff are usually willing, the systems are usually logical, and the missing piece is often just one sentence. One page on this site collects the sentences that work anywhere, organized by scene: at the register, at a restaurant entrance, at a station counter. Start there, and keep it open in a tab for the whole trip.
@@ -179,8 +189,6 @@ The order below is not a ranking of how often things go wrong. It is the order o
 
 **eSIM, pocket WiFi, or a SIM card.** This decision is best made before you land, or at the airport on arrival. There is no dedicated guide on this site yet; the short version is that an eSIM suits most modern phones, and a pocket WiFi suits a group sharing one connection.
 
-- [When an ATM refuses your overseas card](/konbini-first-buys/)
-
 ## When plans go wrong
 
 **Where to stay in Tokyo.** Choose by station, not by ward name: the right base is the station your days will start from. A full area-by-area guide is in preparation on this site.
@@ -213,12 +221,16 @@ Tokyo runs a lost property system that actually works, and the recovery rates ar
 
 ### When you feel sick
 
-For a cold, a stomach bug, or travel exhaustion, start with rest and a drugstore: Japanese pharmacies stock effective over-the-counter medicine, and the pharmacist can advise within limits. When you need an actual doctor, Tokyo runs a phone line for exactly your situation: the metropolitan medical information service for foreign patients, on 03-5285-8181, every day from 9:00 to 20:00, in English, Chinese, Korean, Thai, and Spanish. They will point you to a hospital or clinic that can work in your language, and they can explain how medical care and medical costs work in Japan, including what to expect if you have no Japanese health insurance. The Ministry of Health, Labour and Welfare lists this line in its directory of local call centers for foreign residents and visitors. For a problem that is not medical but still needs an official answer in your language, the Tokyo Multilingual Consultation Navi (0120-142-142, weekdays 10:00 to 16:00) covers daily life in fourteen languages. And when it is a real emergency, none of the above applies: call 119. The ambulance ride itself is free, but the treatment at the hospital is charged like any other medical care, and without Japanese insurance you pay the full amount there and claim it back from your travel insurance later, so keep every receipt.
+For a cold, a stomach bug, or travel exhaustion, start with rest and a drugstore: Japanese pharmacies stock effective over-the-counter medicine, and the pharmacist can advise within limits. When you need an actual doctor, there is a phone line for exactly your situation. In Tokyo, the number is 03-5285-8181, the metropolitan medical information service for foreign patients, every day from 9:00 to 20:00, in English, Chinese, Korean, Thai, and Spanish. They will point you to a hospital or clinic that can work in your language, and they can explain how medical care and medical costs work in Japan, including what to expect if you have no Japanese health insurance. That number is for Tokyo only: other regions run the same kind of call center under different numbers, and the Ministry of Health, Labour and Welfare keeps the full list, linked below. For a problem that is not medical but still needs an official answer in your language, the Tokyo Multilingual Consultation Navi (0120-142-142, weekdays 10:00 to 16:00) covers daily life in fourteen languages. And when it is a real emergency, none of the above applies: call 119. The ambulance ride itself is free, but the treatment at the hospital is charged like any other medical care, and without Japanese insurance you pay the full amount there and claim it back from your travel insurance later, so keep every receipt.
+
+- [When you are outside Tokyo and need your region's medical call center](https://www.mhlw.go.jp/stf/newpage_33178.html)
 
 This page grows. As new guides are published, the entries above gain links, and the situations without a guide get one. If you are standing on that street corner right now: koban first, phrase cards second, and the deep breath is free.
 
 <!-- FIELD CHECK TODO (delete before publishing):
 - Links live in a bullet list at the end of each section, never inline (user rule, 2026-12-04). Link text states the situation ("When ..."). When adding a link for a newly published draft, follow the same form
+- The jump list under the intro links to the H2 heading ids. If a section heading is renamed, update its anchor in the jump list too
+- No ATM link: konbini-first-buys does not cover ATMs, so the cash entry carries no link (user, 2026-12-04). The Seven Bank prose stays as general advice
 - Links to add when these drafts publish: konbini-checkout and konbini-products (konbini entry), where-to-stay-in-japan (where to stay entry), izakaya-chains-compared (nightlife entry), drugstore-chains-compared and hundred-yen-shops-compared (shopping entry), ticket-machine-ramen (restaurant entry)
 - Hero image: generated at review OK, pictogram style
 - No prices to measure: hub page. Emergency numbers 110/119 and the Seven Bank ATM note were written from general knowledge; re-verify at review if anything feels off
