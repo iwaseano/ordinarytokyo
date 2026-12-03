@@ -86,7 +86,7 @@ faq:
     answer: "That is what they are built for. Open the card, show the screen to the staff member, and the Japanese on the card does the talking. Saying the phrase out loud is a bonus, never a requirement."
 ---
 
-Something has gone slightly wrong, and you are standing on a Tokyo street corner with your phone in your hand. This page is the index for that moment. It is organized by the trouble, not by the place: find your situation below, and each entry gives you the short version of the fix and the guide that covers it in full.
+Something has gone slightly wrong, and you are standing on a Tokyo street corner with your phone in your hand. This page is the index for that moment. It is organized by the trouble, not by the place: find your situation below, read the short version of the fix, and open the guide that matches. The guides are listed at the end of each section, and each link says what it is for.
 
 Most of the fixes on this site come with phrase cards. The cards are made to be shown to staff, not studied: open one, show the screen, and you will be understood even if you cannot pronounce a word of it. Try saying the phrase too if you like. It will be appreciated, but it is never required.
 
@@ -94,39 +94,61 @@ The order below is not a ranking of how often things go wrong. It is the order o
 
 ## When the words will not come
 
-**The language barrier comes first.** Everyday shops, stations, and restaurants in Japan run in Japanese. Staff are usually willing, the systems are usually logical, and the missing piece is often just one sentence. The [universal phrases](/universal-phrases/) page collects the sentences that work anywhere, organized by scene: at the register, at a restaurant entrance, at a station counter. Start there, and keep it open in a tab for the whole trip.
+**The language barrier comes first.** Everyday shops, stations, and restaurants in Japan run in Japanese. Staff are usually willing, the systems are usually logical, and the missing piece is often just one sentence. One page on this site collects the sentences that work anywhere, organized by scene: at the register, at a restaurant entrance, at a station counter. Start there, and keep it open in a tab for the whole trip.
+
+- [When the words will not come](/universal-phrases/)
 
 ## When food goes wrong
 
-**Getting into a restaurant and ordering.** The door is the hard part: a ticket machine, a queue, a menu with no pictures. The chain guides walk through each type of place in order, from the door to the bill. [Saizeriya](/saizeriya-ordering/) and [Tenya](/tenya-ordering/) are single-chain walkthroughs, and the comparisons cover [gyudon](/gyudon-chains-compared/), [curry](/japanese-curry-chains-compared/), [katsudon](/katsudon-chains-compared/), [Chinese chains](/chinese-chains-compared/), [udon and soba](/udon-soba-chains-compared/), [conveyor-belt sushi](/kaiten-sushi-chains-compared/), [cafes](/cafe-chains-compared/), [ramen](/ramen-chains-compared/), [hamburg steak](/hamburg-steak-chains-compared/), and [steak](/steak-chains-compared/). If the chopsticks themselves are the problem, the [chopsticks guide](/chopsticks-guide/) teaches the grip in four steps and lists the table manners that matter.
+**Getting into a restaurant and ordering.** The door is the hard part: a ticket machine, a queue, a menu with no pictures. The chain guides walk through each type of place in order, from the door to the bill, and two of them follow a single chain through a whole meal. If the chopsticks themselves are the problem, there is a guide for the grip as well, in four steps, with the table manners that matter.
 
-**What a konbini can do for you.** A Japanese convenience store is a small service counter disguised as a shop: meals, ATMs that take overseas cards, bill payment, ticket pickup, and a register routine that is always the same. [First buys at a konbini](/konbini-first-buys/) covers what to pick up and what happens at the register.
+**What a konbini can do for you.** A Japanese convenience store is a small service counter disguised as a shop: meals, ATMs that take overseas cards, bill payment, ticket pickup, and a register routine that is always the same.
 
 **Tipping.** There is no tipping in Japan, at restaurants, in taxis, or at hotels. Leaving cash on the table can start a small chase, as staff try to return the money you forgot. The guides note the few traditional exceptions where they come up.
 
 **Dietary limits.** No dedicated guide yet. The working fix is to say it before you order, not after the food arrives: the restaurant guides carry the manners and the basic phrases, and a set of show-to-staff cards for allergies and dietary limits is the planned next step for this section.
 
+- [When you want one restaurant explained from the door to the bill: Saizeriya](/saizeriya-ordering/)
+- [When you want one restaurant explained from the door to the bill: Tenya](/tenya-ordering/)
+- [When beef bowls are the plan](/gyudon-chains-compared/)
+- [When curry is the plan](/japanese-curry-chains-compared/)
+- [When a katsudon is the plan](/katsudon-chains-compared/)
+- [When Japanese Chinese food is the plan](/chinese-chains-compared/)
+- [When noodles are the plan: udon and soba](/udon-soba-chains-compared/)
+- [When conveyor-belt sushi is the plan](/kaiten-sushi-chains-compared/)
+- [When a cafe break is the plan](/cafe-chains-compared/)
+- [When ramen is the plan](/ramen-chains-compared/)
+- [When a hamburg steak is the plan](/hamburg-steak-chains-compared/)
+- [When a steak is the plan](/steak-chains-compared/)
+- [When the chopsticks themselves are the problem](/chopsticks-guide/)
+- [When you are standing in a konbini wondering what it can do](/konbini-first-buys/)
+
 ## When getting around goes wrong
 
-**IC cards: Suica and friends.** One card runs the trains, the buses, and half the registers in the city, and the setup questions are always the same ones. The [Suica guide](/suica-guide/) covers getting the card, charging it, and what to do when it stops working.
+**IC cards: Suica and friends.** One card runs the trains, the buses, and half the registers in the city, and the setup questions are always the same ones: getting the card, charging it, and what to do when it stops working.
 
-**Riding trains without the anxiety.** Which side of the escalator, how transfers work, what the last train means for your evening. The [train etiquette guide](/tokyo-train-etiquette/) covers the ride itself, including the rule that matters for photos: no photographing other passengers.
+**Riding trains without the anxiety.** Which side of the escalator, how transfers work, what the last train means for your evening.
 
-**Big luggage and forwarding.** Oversized suitcases on the Shinkansen need a reserved luggage area, and hotel-to-hotel forwarding services exist so the suitcase does not have to travel with you. The [Shinkansen guide](/shinkansen-guide/) covers the train side of both.
+**Big luggage and forwarding.** Oversized suitcases on the Shinkansen need a reserved luggage area, and hotel-to-hotel forwarding services exist so the suitcase does not have to travel with you.
 
 **Airport to city.** Haneda is the close airport, roughly half an hour from central Tokyo by train. Narita is the far one, an hour or more. Both have trains, highway buses, and taxis, and the right choice depends on where you are staying. A dedicated airport access guide is planned; until then, decide by your hotel's nearest station, not by the airport.
 
-**Is the JR Pass worth it?** Sometimes, and the break-even point is a simple sum: what your long-distance trips would cost one by one, against the pass price. The [Shinkansen guide](/shinkansen-guide/) works through the maths with real fares.
+**Is the JR Pass worth it?** Sometimes, and the break-even point is a simple sum: what your long-distance trips would cost one by one, against the pass price. One guide on this site works through the maths with real fares.
 
 **Coin lockers.** Every large station has them, many take IC cards, and the big lockers that fit a suitcase fill up first, often by mid-morning at the busiest stations. If the station lockers are full, the station office can point you to a staffed baggage counter.
 
+- [When you need an IC card, or yours stops working](/suica-guide/)
+- [When you are not sure how to ride the trains](/tokyo-train-etiquette/)
+- [When your suitcase is too big for the train](/shinkansen-guide/)
+- [When you are adding up whether the JR Pass pays off](/shinkansen-guide/)
+
 ## When everyday Japan goes wrong
 
-**Onsen and sento rules.** Wash before you get in, keep the towel out of the water, and check the tattoo policy of the specific bath before you go, because it varies by facility. The [sento and onsen guide](/sento-onsen-first-time/) walks through a first visit in order.
+**Onsen and sento rules.** Wash before you get in, keep the towel out of the water, and check the tattoo policy of the specific bath before you go, because it varies by facility.
 
 **There is nowhere to throw anything away.** Public bins are rare in Tokyo, and the local habit is to carry your trash until you find one. Bins cluster inside stations, next to vending machines, and in konbini, where they are meant for what that shop sold you. A small plastic bag in your daypack is the standard equipment.
 
-**Photography manners.** Ask before photographing people, watch for no-photo signs in shops and shrines, and never photograph other passengers on trains. The [train etiquette guide](/tokyo-train-etiquette/) covers the train part; the rest is mostly sign-reading.
+**Photography manners.** Ask before photographing people, watch for no-photo signs in shops and shrines, and never photograph other passengers on trains. The train guide in the section above covers the train part; the rest is mostly sign-reading.
 
 **Smoking.** In much of central Tokyo, smoking on the street outside a designated area is banned and can be fined. Look for the marked smoking areas near stations, and assume restaurants and cafes are no-smoking unless there is a separate smoking room.
 
@@ -134,13 +156,18 @@ The order below is not a ranking of how often things go wrong. It is the order o
 
 **Plugs and charging.** Japan uses Type A plugs at 100 volts. North American plugs fit the sockets as they are, and most phone and laptop chargers handle the voltage without a converter. European and British plugs need an adapter.
 
+- [When you are heading to a public bath or an onsen](/sento-onsen-first-time/)
+- [When you want to take photos on a train](/tokyo-train-etiquette/)
+
 ## When money, shopping, or signal goes wrong
 
-**Cash and ATMs.** Cards work widely, but small restaurants, shrines, and ticket machines still run on cash. When an overseas card is refused by a bank ATM, try the Seven Bank machines inside 7-Eleven: they are the reliable ones for foreign cards, and the [konbini guide](/konbini-first-buys/) covers what else the store can do.
+**Cash and ATMs.** Cards work widely, but small restaurants, shrines, and ticket machines still run on cash. When an overseas card is refused by a bank ATM, try the Seven Bank machines inside 7-Eleven: they are the reliable ones for foreign cards.
 
-**Shopping and souvenirs.** The everyday version of souvenir shopping is the konbini shelf, the drugstore, and the hundred-yen shop, and the [konbini guide](/konbini-first-buys/) is the starting point on this site. Dedicated drugstore and hundred-yen shop guides are in preparation.
+**Shopping and souvenirs.** The everyday version of souvenir shopping is the konbini shelf, the drugstore, and the hundred-yen shop. Dedicated drugstore and hundred-yen shop guides are in preparation; the konbini guide below is the starting point that exists today.
 
 **eSIM, pocket WiFi, or a SIM card.** This decision is best made before you land, or at the airport on arrival. There is no dedicated guide on this site yet; the short version is that an eSIM suits most modern phones, and a pocket WiFi suits a group sharing one connection.
+
+- [When an ATM refuses your overseas card](/konbini-first-buys/)
 
 ## When plans go wrong
 
@@ -150,11 +177,13 @@ The order below is not a ranking of how often things go wrong. It is the order o
 
 **Day trips.** Kamakura, Nikko, and Hakone are the classic three, each about an hour to two hours away and each a full day once you are there. Pick one per free day; combining two is where itineraries break.
 
-**Itinerary checks.** If your plan feels too full, it is. The [First Trip guides](/stage/first-trip/) are the gentler version of Tokyo: the everyday essentials, in the order a first visit needs them.
+**Itinerary checks.** If your plan feels too full, it is. The First Trip shelf on this site is the gentler version of Tokyo: the everyday essentials, in the order a first visit needs them.
 
 **Weather and clothes.** Tokyo summers are hot and wet, winters are cold and dry, and the rainy season sits in June and early July. The forecast for your exact dates beats any monthly average; pack for the week you are actually coming.
 
 **Travelling with children.** Trains are free for children under six, stations have elevators even when they are hard to find, and department stores have nursing rooms. No dedicated guide yet; the train and konbini guides cover the transport and food basics.
+
+- [When the whole itinerary feels like too much](/stage/first-trip/)
 
 ## When something has really gone wrong
 
@@ -169,6 +198,7 @@ The order below is not a ranking of how often things go wrong. It is the order o
 This page grows. As new guides are published, the entries above gain links, and the situations without a guide get one. If you are standing on that street corner right now: koban first, phrase cards second, and the deep breath is free.
 
 <!-- FIELD CHECK TODO (delete before publishing):
+- Links live in a bullet list at the end of each section, never inline (user rule, 2026-12-04). Link text states the situation ("When ..."). When adding a link for a newly published draft, follow the same form
 - Links to add when these drafts publish: konbini-checkout and konbini-products (konbini entry), where-to-stay-in-japan (where to stay entry), izakaya-chains-compared (nightlife entry), drugstore-chains-compared and hundred-yen-shops-compared (shopping entry), ticket-machine-ramen (restaurant entry)
 - Hero image: generated at review OK, pictogram style
 - No prices to measure: hub page. Emergency numbers 110/119 and the Seven Bank ATM note were written from general knowledge; re-verify at review if anything feels off
