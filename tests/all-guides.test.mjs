@@ -65,6 +65,55 @@ test('表示切替は絞り込みや件数を変えず、リセット後も表�
 	assert.deepEqual(cards.map((card) => card.hidden), [false, false]);
 });
 
+test('Any Trip は各ステージと一致し、ドメインとは AND 条件で絞り込む', async () => {
+	const source = await readFile('src/pages/guides.astro', 'utf8');
+	const script = source.match(/<script>([\s\S]*?)<\/script>/)?.[1];
+	assert.ok(script);
+	const element = (dataset = {}) => ({
+		dataset, hidden: true, textContent: '', attributes: {},
+		addEventListener(type, handler) { this[type] = handler; },
+		setAttribute(name, value) { this.attributes[name] = value; },
+	});
+	const cards = [
+		element({ domain: 'essentials', stage: 'any-trip' }),
+		element({ domain: 'food', stage: 'first-trip' }),
+		element({ domain: 'food', stage: 'repeat' }),
+		element({ domain: 'food', stage: 'live-like-local' }),
+	];
+	const buttons = [
+		...['', 'essentials', 'food'].map((value) => element({ filter: 'domain', value })),
+		...['', 'first-trip', 'repeat', 'live-like-local'].map((value) => element({ filter: 'stage', value })),
+	];
+	const count = element();
+	const singles = {
+		'.guide-filters': element(), '.guide-count': count, '.guides-empty': element(),
+		'[data-reset-filters]': element(), '.guide-view': null, '.guide-results': null,
+	};
+	vm.runInNewContext(ts.transpile(script), {
+		document: {
+			querySelector: (selector) => singles[selector],
+			querySelectorAll: (selector) => ({
+				'.article-card': cards, '[data-filter]': buttons, '[data-view]': [],
+			})[selector],
+		},
+		window: { location: { search: '?domain=essentials&stage=repeat' } },
+		URLSearchParams,
+	});
+	assert.deepEqual(cards.map((card) => card.hidden), [false, true, true, true]);
+	assert.equal(count.textContent, '1 guide');
+	buttons[0].click();
+	for (const [stage, expected] of [
+		['first-trip', [false, false, true, true]],
+		['repeat', [false, true, false, true]],
+		['live-like-local', [false, true, true, false]],
+		['', [false, false, false, false]],
+	]) {
+		buttons.find((button) => button.dataset.filter === 'stage' && button.dataset.value === stage).click();
+		assert.deepEqual(cards.map((card) => card.hidden), expected);
+		assert.equal(count.textContent, `${expected.filter((hidden) => !hidden).length} guides`);
+	}
+});
+
 test('一覧に公開記事だけを新着順で表示し、サムネイルとフォールバックを生成する', async () => {
 	const root = process.cwd();
 	const project = await mkdtemp(path.join(os.tmpdir(), 'ordinary-tokyo-guides-'));
@@ -80,6 +129,7 @@ test('一覧に公開記事だけを新着順で表示し、サムネイルと�
 		const fixture = original
 			.replace('slug: saizeriya-ordering', 'slug: thumbnail-fixture')
 			.replace('heroImage: "./images/hero.webp"\n', '')
+			.replace(/^galleries:\n[\s\S]*?(?=^phrasesAsked:)/m, '')
 			.replace(/publishedAt: "[^"]+"/, 'publishedAt: "2099-01-01"');
 		await writeFile(path.join(project, 'src/content/articles/thumbnail-fixture.md'), fixture);
 		await writeFile(
@@ -96,9 +146,8 @@ test('一覧に公開記事だけを新着順で表示し、サムネイルと�
 		const guides = await readFile(path.join(project, 'dist/guides/index.html'), 'utf8');
 		const home = await readFile(path.join(project, 'dist/index.html'), 'utf8');
 		const stage = await readFile(path.join(project, 'dist/stage/first-trip/index.html'), 'utf8');
-		const domain = await readFile(path.join(project, 'dist/domain/food/index.html'), 'utf8');
 		const related = await readFile(path.join(project, 'dist/saizeriya-ordering/index.html'), 'utf8');
-		for (const html of [guides, home, stage, domain, related]) {
+		for (const html of [guides, home, stage, related]) {
 			assert.doesNotMatch(html, /href="\/draft-fixture\/"/);
 		}
 		assert.ok(guides.indexOf('href="/thumbnail-fixture/"') < guides.indexOf('href="/saizeriya-ordering/"'));
@@ -110,6 +159,21 @@ test('一覧に公開記事だけを新着順で表示し、サムネイルと�
 		assert.equal(metadata.width, 640);
 		assert.equal(metadata.height, 360);
 		assert.match(guides, /class="guide-filters" hidden/);
+		assert.match(guides, /data-filter="domain" data-value="essentials"[^>]*>Essentials<\/button>/);
+		assert.match(home, /href="\/guides\/\?domain=essentials"/);
+		assert.doesNotMatch(guides, /data-filter="stage" data-value="any-trip"/);
+		for (const html of [home, guides]) {
+			assert.doesNotMatch(html, /href="\/(?:stage\/any-trip\/|guides\/\?stage=any-trip)"/);
+		}
+		for (const slug of ['chopsticks-guide', 'universal-phrases']) {
+			assert.match(guides, new RegExp(`<article class="article-card" data-domain="essentials" data-stage="any-trip"><a class="article-card__link" href="/${slug}/"`));
+			for (const stageId of ['first-trip', 'repeat', 'live-like-local', 'any-trip']) {
+				const page = await readFile(path.join(project, `dist/stage/${stageId}/index.html`), 'utf8');
+				assert.match(page, new RegExp(`href="/${slug}/"`));
+			}
+		}
+		const anyTrip = await readFile(path.join(project, 'dist/stage/any-trip/index.html'), 'utf8');
+		assert.doesNotMatch(anyTrip, /href="\/saizeriya-ordering\/"[^>]*><img/);
 		assert.match(guides, /https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=ca-pub-test/);
 		assert.deepEqual(await readFile(path.join(project, 'dist/ads.txt')), await readFile(path.join(project, 'public/ads.txt')));
 		assert.match(await readFile(path.join(project, 'dist/sitemap.xml'), 'utf8'), /https:\/\/ordinarytokyo\.com\/guides\//);

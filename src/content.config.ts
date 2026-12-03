@@ -14,7 +14,7 @@ const articleSchema = z.object({
 	title: z.string().min(1),
 	slug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
 	description: z.string().min(120).max(160),
-	stage: z.enum(['first-trip', 'repeat', 'live-like-local']),
+	stage: z.enum(['first-trip', 'repeat', 'live-like-local', 'any-trip']),
 	domain: z
 		.string()
 		.regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/)
