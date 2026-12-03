@@ -21,6 +21,10 @@ measured:
     priceJpy: 0
     place: "To be measured"
     note: "PLACEHOLDER — replace with measured price before publishing"
+  - item: "Fruit sandwich (fruit sando)"
+    priceJpy: 0
+    place: "To be measured"
+    note: "PLACEHOLDER — replace with measured price before publishing"
   - item: "Bottled green tea (unsweetened, 600ml class)"
     priceJpy: 0
     place: "To be measured"
@@ -56,16 +60,16 @@ phrasesAsked:
       - jp: "そのままで大丈夫です"
         romaji: "Sonomama de daijoubu desu"
         en: "No, it's fine as it is."
-  - jp: "店内でお召し上がりですか？"
-    romaji: "Tennai de omeshiagari desu ka?"
-    en: "Will you eat this in the store? (At stores with an eat-in corner. Your answer changes the tax rate: eating in is 10%, taking out is 8% for food.)"
+  - jp: "お箸やスプーンはお付けしますか？"
+    romaji: "Ohashi ya supuun wa otsuke shimasu ka?"
+    en: "Would you like chopsticks or a spoon? (Cutlery is not automatic, so staff ask. Depending on what you bought, it may be a fork or a straw instead.)"
     answers:
-      - jp: "持ち帰りでお願いします"
-        romaji: "Mochikaeri de onegai shimasu"
-        en: "To take out, please."
-      - jp: "店内で食べます"
-        romaji: "Tennai de tabemasu"
-        en: "I'll eat in the store."
+      - jp: "はい、お願いします"
+        romaji: "Hai, onegai shimasu"
+        en: "Yes, please."
+      - jp: "いりません"
+        romaji: "Irimasen"
+        en: "I don't need any."
 phrasesSay:
   - jp: すみません
     romaji: Sumimasen
@@ -99,6 +103,10 @@ phrasesSay:
     romaji: "Koohii no hotto, emu saizu o kudasai"
     en: "A hot coffee, medium size, please."
     situation: "Said at the register when you buy machine coffee. You receive an empty cup, then brew it yourself at the coffee machine. Say 'aisu' instead of 'hotto' for iced coffee."
+  - jp: "店内で食べます"
+    romaji: "Tennai de tabemasu"
+    en: "I'll eat in the store."
+    situation: "Say this at the register if you plan to use the eat-in corner: food eaten in-store is taxed at 10% instead of the 8% takeout rate, and staff rarely ask."
   - jp: "ごちそうさまでした"
     romaji: "Gochisousama deshita"
     en: "Thank you for the meal."
@@ -114,7 +122,7 @@ faq:
   - question: "Are the three big chains basically the same?"
     answer: "The system is the same, but each chain has its own strengths and its own fans. 7-Eleven is known for overall food quality, FamilyMart for its fried chicken (Famichiki) and desserts, Lawson for sweets (its Uchi Café line) and healthier options at Natural Lawson. Locals genuinely argue about this."
   - question: "Can I eat inside the store?"
-    answer: "Some stores have a small eat-in corner. If you eat there, tell the staff at the register: food eaten in-store is taxed at 10% instead of the 8% takeout rate, and the staff will ask. The eat-in corner is for eating what you bought in that store, not a general rest lounge."
+    answer: "Some stores have a small eat-in corner. If you eat there, tell the staff at the register: food eaten in-store is taxed at 10% instead of the 8% takeout rate. Staff rarely ask, so declaring it is up to you. The eat-in corner is for eating what you bought in that store, not a general rest lounge."
 ---
 
 **About the phrases in this guide:** every phrase below comes as a card. If pronouncing Japanese feels like too much, just open this page and show the card to the staff; you'll be understood. And if you do try saying it out loud, however it comes out, they'll be even happier that you tried.
@@ -125,13 +133,15 @@ This page is the starter list: one or two representative items from each categor
 
 ## Start with the triangle: onigiri
 
-Onigiri (rice balls) are the soul of the konbini. Salmon, tuna with mayonnaise, pickled plum, and kelp are the permanent lineup; seasonal and regional fillings rotate in and out. The wrapper is a small engineering trick: the seaweed is separated from the rice by a film so it stays crisp until you pull the tabs in the numbered order printed on the package (1, 2, 3). Pull them in order once, and you will never struggle again.
+**Onigiri** (rice balls) are the soul of the konbini. Salmon, tuna with mayonnaise, pickled plum, and kelp are the permanent lineup; seasonal and regional fillings rotate in and out. The wrapper is a small engineering trick: the seaweed is separated from the rice by a film so it stays crisp until you pull the tabs in the numbered order printed on the package (1, 2, 3). Pull them in order once, and you will never struggle again.
 
 → Detailed guide: Onigiri — every filling explained (coming soon)
 
 ## The sandwich that ruins other sandwiches: tamago sando
 
-The egg sandwich (soft white bread, no crusts, filled with finely chopped egg salad) is the item foreign visitors most often write home about. It costs very little and tastes like it should cost more. Every chain makes one, and comparing them is a legitimate local pastime. Sandwiches sit in the chilled case near the onigiri, next to wraps and burgers.
+**The egg sandwich** (soft white bread, no crusts, filled with finely chopped egg salad) is the item foreign visitors most often write home about. It costs very little and tastes like it should cost more. Every chain makes one, and comparing them is a legitimate local pastime. Sandwiches sit in the chilled case near the onigiri, next to wraps and burgers.
+
+**The fruit sando** (the same crustless white bread, filled with whipped cream and fresh fruit) is the sweet branch of the sandwich family, and it sits in the same case. It is a dessert wearing a sandwich's clothes, and locals treat it that way, as a small reward rather than lunch. The cut face is the point: the fruit is arranged so the cross-section looks like a shop window, and popular ones can sell out by the afternoon. Strawberry is the classic, and the one I recommend most: if you try only one, make it the strawberry. Kiwi, orange and mixed fruit rotate with the season.
 
 → Detailed guide: Konbini sandwiches (coming soon)
 
@@ -157,19 +167,19 @@ The drinks wall is where visitors make their first mistake: in Japan, bottled te
 
 ## Hot snacks: order at the register
 
-The glass case next to the register holds fried chicken, croquettes, and steamed buns. You do not serve yourself: you tell the staff what you want ("kore o kudasai" — this one, please). FamilyMart's Famichiki fried chicken is the most famous single item in this category. One winter resident of this corner is deliberately *not* on the starter list: the steaming oden pot. It gets its own preview below.
+The glass case next to the register holds fried chicken, croquettes, and steamed buns. You do not serve yourself: you tell the staff what you want ("kore o kudasai" — this one, please). FamilyMart's **Famichiki** fried chicken is the most famous single item in this category. One winter resident of this corner is deliberately *not* on the starter list: the steaming oden pot. It gets its own preview below.
 
 → Detailed guide: Konbini snacks and hot food (coming soon)
 
 ## Konbini sweets: the dessert shelf is a serious department
 
-Do not mistake the chilled dessert shelf for an afterthought. Konbini sweets are a national obsession with their own TV segments: each chain runs a dessert line (Lawson's is **Uchi Café**, famous for its Premium Roll Cake), and the case holds roll cakes, cream puffs, puddings, parfaits, and seasonal limited desserts that rotate every few weeks. The shock is the quality: these are patisserie-adjacent desserts at a few hundred yen, sold at 3 a.m. The local rule is simple: if a dessert carries a "limited" sticker and looks good, buy it now. It will not be there on your last day.
+Do not mistake the chilled dessert shelf for an afterthought. Konbini sweets are a national obsession with their own TV segments: each chain runs a dessert line (Lawson's is **Uchi Café**, famous for its **Premium Roll Cake**), and the case holds roll cakes, cream puffs, puddings, parfaits, and seasonal limited desserts that rotate every few weeks. The shock is the quality: these are patisserie-adjacent desserts at a few hundred yen, sold at 3 a.m. The local rule is simple: if a dessert carries a "limited" sticker and looks good, buy it now. It will not be there on your last day.
 
 → Detailed guide: Konbini sweets (coming soon)
 
 ## Dagashi: the 10-yen sweets shelf
 
-Dagashi are traditional cheap sweets and snacks, priced for a child's allowance: some still cost around 10 to 30 yen. The Umaibo, a puffed corn stick in flavors from takoyaki to cheese, is the icon. You will find dagashi in a small section of the snacks aisle, and they make the lightest, cheapest, most conversation-starting souvenirs you can carry home.
+Dagashi are traditional cheap sweets and snacks, priced for a child's allowance: some still cost around 10 to 30 yen. The **Umaibo**, a puffed corn stick in flavors from takoyaki to cheese, is the icon. You will find dagashi in a small section of the snacks aisle, and they make the lightest, cheapest, most conversation-starting souvenirs you can carry home.
 
 → Detailed guide: Dagashi — Japan's penny candies (coming soon)
 
@@ -202,7 +212,7 @@ Two things to get right with both machines: **pay first, always** (the cup is th
 - **Do not eat while walking.** Eating on the move (aruki-gui) is one of the most visible manners gaps in Japan. Locals eat standing still: outside the store by the wall, at a park bench, or back at the hotel. The food tastes the same; the impression is completely different.
 - **Never open anything before paying.** Not a drink on a hot day, not a snack for a tired child. Everything is paid for first, every time.
 - **The eat-in corner is not a lounge.** If the store has one, it is for eating food bought in that store. Do not bring in food from elsewhere, spread out luggage, charge every device, or settle in to work. Eat, tidy your tray and wrappers into the store's sorted bins, and free the seat.
-- **Tell the staff if you are eating in.** The tax rate differs (10% eat-in vs 8% takeout for food), and staff will ask. Answering honestly is part of the system working.
+- **Tell the staff if you are eating in.** Food eaten in-store is taxed at 10% instead of the 8% takeout rate, and staff rarely ask, so the declaration is yours to make. Answering honestly is part of the system working.
 - **Do not tip** (see the checkout guide) and **do not leave trash on the eat-in table**: bins are right there, sorted by type.
 
 ## Why locals are satisfied with a corner store
@@ -222,6 +232,6 @@ Item categories and store practices on this page reflect the three major chains 
 - Buy: anpan, melonpan, pizza bread, yakisoba pan; record prices; photograph the bread shelf
 - Winter only: photograph the oden case by the register (for the Second Trip oden guide, not this page)
 - Photograph: onigiri shelf, drinks wall, hot-snack case, daily goods aisle, disaster goods corner (store exteriors/shelves only where permitted; otherwise purchased items at home)
-- Confirm: which nearby stores have eat-in corners and their current tax-rate question wording
+- Confirm: which nearby stores have eat-in corners and how the eat-in declaration is handled (register signage, self-declaration)
 - Links: point each category section to its detailed guide once published
 -->
