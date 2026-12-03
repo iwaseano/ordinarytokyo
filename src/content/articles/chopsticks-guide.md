@@ -10,7 +10,7 @@ publishedAt: "2026-12-03"
 updatedAt: "2026-12-03"
 checkedAt: "2026-12-03"
 heroImage: "./images/hero.webp"
-heroAlt: "A pair of chopsticks held in one hand over a bowl of rice, with a small ceramic chopstick rest beside the bowl"
+heroAlt: "A pair of chopsticks pinching a piece of karaage fried chicken above a bowl of rice"
 draft: false
 measured:
   - item: "Trainer chopsticks (practice chopsticks with finger guides)"
@@ -65,6 +65,10 @@ phrasesSay:
     romaji: "Fooku wo kudasai"
     en: "A fork, please."
     situation: "The graceful fallback. No restaurant minds being asked, and a fork beats going hungry."
+  - jp: いただきます
+    romaji: Itadakimasu
+    en: "The word said before the meal, giving thanks for the food and everyone behind it."
+    situation: "Right before your first bite, palms together if you like. It opens the meal the way gochisousama closes it."
   - jp: ごちそうさまでした
     romaji: Gochisousama deshita
     en: "Thank you for the meal."
