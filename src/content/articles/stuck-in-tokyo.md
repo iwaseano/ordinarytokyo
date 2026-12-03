@@ -74,12 +74,24 @@ phrasesSay:
   - jp: "病院はどこですか？"
     romaji: "Byouin wa doko desu ka?"
     en: "Where is a hospital?"
-    situation: "For illness or injury that is not an emergency. For an emergency, call 119: the ambulance is free."
+    situation: "For illness or injury that is not an emergency. For an emergency, call 119: the ambulance ride is free, though the treatment at the hospital is not."
+  - jp: "バッグをなくしました"
+    romaji: "Baggu wo nakushimashita"
+    en: "I lost my bag."
+    situation: "Show this at a koban or a station office, with a description or a photo of the bag on your phone. The wallet and passport versions are the next two cards."
+  - jp: "財布をなくしました"
+    romaji: "Saifu wo nakushimashita"
+    en: "I lost my wallet."
+    situation: "Block your cards first if you can. Then show this card at the station office or koban: wallets handed in are logged and kept, and cash included is recorded too."
+  - jp: "パスポートをなくしました"
+    romaji: "Pasupōto wo nakushimashita"
+    en: "I lost my passport."
+    situation: "A lost passport starts at the koban: file the lost property report there, because your embassy and your insurer will both ask for it. Then contact your embassy about a replacement."
 faq:
   - question: "My problem is not on this page. What now?"
-    answer: "Go to the nearest koban, the small police box found near most stations. Helping lost visitors is a core part of the job, officers hold maps and lost property, and there is no charge and no formality. For anything lost on a train, ask at the station office instead: items handed in are logged and kept, and recovery rates in Tokyo are famously high."
+    answer: "Go to the nearest koban, the small police box found near most stations. Helping lost visitors is a core part of the job, officers hold maps and local knowledge, and there is no charge and no formality. If you have lost something rather than run into a problem, that has its own part in the emergencies section of this page."
   - question: "Which number do I call in an emergency?"
-    answer: "110 for the police, 119 for fire or an ambulance. The ambulance is free. Operators may not speak English, so if you can, ask a Japanese speaker nearby to call for you, or go to a koban for anything that is not urgent."
+    answer: "110 for the police, 119 for fire or an ambulance. The ambulance ride is free, but treatment at the hospital is charged like any medical care, so expect a bill and keep your travel insurance details handy. Operators may not speak English, so if you can, ask a Japanese speaker nearby to call for you, or go to a koban for anything that is not urgent."
   - question: "Do these guides and phrase cards work outside Tokyo?"
     answer: "Mostly yes. Konbini, chain restaurants, trains, and the phrase cards work the same way across Japan, because the chains and the systems are national. Prices and a few local rules were checked in Tokyo, so treat exact yen figures as Tokyo figures."
   - question: "Can I use the phrase cards without speaking Japanese?"
@@ -195,6 +207,14 @@ The order below is not a ranking of how often things go wrong. It is the order o
 
 **Nightlife safety.** Tokyo is a safe city at night, and the one standing warning is about touts in nightlife districts: do not follow anyone who is steering you to a bar. The bar a tout leads you to sets its own prices, and they are not the prices on any menu you saw outside.
 
+### When you have lost something
+
+Tokyo runs a lost property system that actually works, and the recovery rates are famously high. Where you go depends on where you lost the item. On a train, a bus, or in a taxi, go to the operator: the station office for trains, the bus or taxi company for the others. Items handed in are logged and kept, cash included, and the sooner you ask the better, because unclaimed items are passed to the police after a short period. You will need ID to claim anything back. Lost on the street or left in a shop, the front desk is the koban instead: shops hold what they find for a short time, then hand it to the police as well. A lost phone or wallet follows the same route, after you block the cards. A lost passport starts at the koban too: file the lost property report there first, because your embassy and your travel insurer will both ask for it, then contact the embassy about a replacement. The three phrase cards at the bottom of this page cover the bag, the wallet, and the passport versions of the sentence.
+
+### When you feel sick
+
+For a cold, a stomach bug, or travel exhaustion, start with rest and a drugstore: Japanese pharmacies stock effective over-the-counter medicine, and the pharmacist can advise within limits. When you need an actual doctor, Tokyo runs a phone line for exactly your situation: the metropolitan medical information service for foreign patients, on 03-5285-8181, every day from 9:00 to 20:00, in English, Chinese, Korean, Thai, and Spanish. They will point you to a hospital or clinic that can work in your language, and they can explain how medical care and medical costs work in Japan, including what to expect if you have no Japanese health insurance. The Ministry of Health, Labour and Welfare lists this line in its directory of local call centers for foreign residents and visitors. For a problem that is not medical but still needs an official answer in your language, the Tokyo Multilingual Consultation Navi (0120-142-142, weekdays 10:00 to 16:00) covers daily life in fourteen languages. And when it is a real emergency, none of the above applies: call 119. The ambulance ride itself is free, but the treatment at the hospital is charged like any other medical care, and without Japanese insurance you pay the full amount there and claim it back from your travel insurance later, so keep every receipt.
+
 This page grows. As new guides are published, the entries above gain links, and the situations without a guide get one. If you are standing on that street corner right now: koban first, phrase cards second, and the deep breath is free.
 
 <!-- FIELD CHECK TODO (delete before publishing):
@@ -202,4 +222,5 @@ This page grows. As new guides are published, the entries above gain links, and 
 - Links to add when these drafts publish: konbini-checkout and konbini-products (konbini entry), where-to-stay-in-japan (where to stay entry), izakaya-chains-compared (nightlife entry), drugstore-chains-compared and hundred-yen-shops-compared (shopping entry), ticket-machine-ramen (restaurant entry)
 - Hero image: generated at review OK, pictogram style
 - No prices to measure: hub page. Emergency numbers 110/119 and the Seven Bank ATM note were written from general knowledge; re-verify at review if anything feels off
+- Medical phone line (03-5285-8181) and TMC Navi (0120-142-142): verified 2026-12-04 against the MHLW directory of local call centers and the linked Tokyo Metropolitan / TMC pages. #7119 was NOT on the MHLW page and is deliberately not mentioned
 -->
