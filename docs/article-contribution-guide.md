@@ -104,8 +104,8 @@ galleries:
 
 `draft: true`の記事は、開発・下書きプレビューを含めてカードや全記事一覧、件数には表示されません。開発サーバーまたは下書きプレビューでは記事URLを直接開いて確認します。
 
-- `stage`は`first-trip`、`repeat`、`live-like-local`から選びます。
-- `domain`は`food`、`shopping`、`infrastructure`、`local-places`から選びます。新しいdomainが必要なら、記事を追加する前に担当者へ相談してください。
+- `stage`は`first-trip`、`repeat`、`live-like-local`、`any-trip`から選びます。`any-trip`の記事は、すべての旅行ステージの一覧と絞り込みに表示され、単独の絞り込み選択肢は表示されません。
+- `domain`は`food`、`shopping`、`infrastructure`、`local-places`、`essentials`から選びます。旅行回数を問わず役立つ知識・フレーズ・対処法は`essentials`に分類します。新しいdomainが必要なら、記事を追加する前に担当者へ相談してください。
 - `chain`は[サイト設定](../src/data/site.ts)にあるIDを使います。新しいチェーンの追加も担当者と調整してください。
 - `affiliateLinks`にはURLを直接書かず、[リンクID一覧](../src/data/affiliate-links.json)に登録済みのIDだけを指定します。提携リンクがなければ`[]`のままにします。
 

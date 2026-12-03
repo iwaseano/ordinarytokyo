@@ -2,7 +2,7 @@
 import ArticleList from '../components/ArticleList.astro';
 import SiteLayout from '../layouts/SiteLayout.astro';
 import { getSortedArticles } from '../data/articles';
-import { DOMAINS, GUIDE_DOMAIN_IDS, SITE, STAGES } from '../data/site';
+import { DOMAINS, GUIDE_DOMAIN_IDS, JOURNEY_STAGES, SITE } from '../data/site';
 
 const articles = await getSortedArticles();
 const domainIds = GUIDE_DOMAIN_IDS;
@@ -28,7 +28,7 @@ const domainIds = GUIDE_DOMAIN_IDS;
 				<legend>Journey stage</legend>
 				<div class="guide-filters__chips">
 					<button type="button" data-filter="stage" data-value="" aria-pressed="true">All</button>
-					{Object.entries(STAGES).map(([id, stage]) => (
+					{JOURNEY_STAGES.map(([id, stage]) => (
 						<button type="button" data-filter="stage" data-value={id} aria-pressed="false">{stage.title}</button>
 					))}
 				</div>
@@ -72,7 +72,8 @@ const domainIds = GUIDE_DOMAIN_IDS;
 		const update = () => {
 			let visible = 0;
 			for (const card of cards) {
-				const matches = (!domain || card.dataset.domain === domain) && (!stage || card.dataset.stage === stage);
+				const matches = (!domain || card.dataset.domain === domain) &&
+					(!stage || card.dataset.stage === stage || card.dataset.stage === 'any-trip');
 				card.hidden = !matches;
 				if (matches) visible++;
 			}

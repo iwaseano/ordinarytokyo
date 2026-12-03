@@ -2,8 +2,8 @@
 title: "Universal Phrases for Japan: Show the Card and Be Understood"
 slug: universal-phrases
 description: "The Japanese phrases that work in any shop, station, or restaurant in Japan — each one a card to show staff, organized by the scene where you will need it."
-stage: first-trip
-domain: infrastructure
+stage: any-trip
+domain: essentials
 tags: [phrases, japanese, communication, phrase-cards, first-trip]
 chain: []
 publishedAt: "2026-11-28"

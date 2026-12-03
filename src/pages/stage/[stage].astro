@@ -11,7 +11,7 @@ export async function getStaticPaths() {
 		params: { stage: id },
 		props: {
 			stage,
-			articles: articles.filter((article) => article.data.stage === id),
+			articles: articles.filter((article) => article.data.stage === id || article.data.stage === 'any-trip'),
 		},
 	}));
 }

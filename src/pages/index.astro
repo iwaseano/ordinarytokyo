@@ -3,7 +3,7 @@ import AdSlot from '../components/AdSlot.astro';
 import ArticleList from '../components/ArticleList.astro';
 import SiteLayout from '../layouts/SiteLayout.astro';
 import { getArticlePath, getSortedArticles } from '../data/articles';
-import { DOMAINS, GUIDE_DOMAIN_IDS, SITE, STAGES } from '../data/site';
+import { DOMAINS, GUIDE_DOMAIN_IDS, JOURNEY_STAGES, SITE } from '../data/site';
 
 const articles = await getSortedArticles();
 const popular = SITE.popularSlugs
@@ -93,7 +93,7 @@ const recent = articles.slice(0, 6);
 				</div>
 			</div>
 			<div class="stage-grid">
-				{Object.entries(STAGES).map(([id, stage]) => (
+				{JOURNEY_STAGES.map(([id, stage]) => (
 					<a class="entry-card" href={`/guides/?stage=${id}`}>
 						<h3>{stage.title}</h3>
 						<p>{stage.description}</p>

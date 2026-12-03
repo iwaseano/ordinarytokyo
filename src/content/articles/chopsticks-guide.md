@@ -2,8 +2,8 @@
 title: "How to Use Chopsticks in Japan: The Four-Step Grip and the Manners"
 slug: chopsticks-guide
 description: "Two chopsticks, one moving part. A four-step practice for the right grip, the rest to park them on, and the moves, like passing food in the air, to avoid."
-stage: first-trip
-domain: food
+stage: any-trip
+domain: essentials
 tags: [chopsticks, manners, how-to, first-trip]
 chain: []
 publishedAt: "2026-12-03"

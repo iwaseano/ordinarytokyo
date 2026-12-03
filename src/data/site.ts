@@ -24,7 +24,13 @@ export const STAGES = {
 		title: 'Live Like a Local',
 		description: 'Practical guides for longer stays and a more everyday rhythm in Tokyo.',
 	},
+	'any-trip': {
+		title: 'Any Trip',
+		description: 'Guides that help on any trip to Japan, first or fifth.',
+	},
 } as const;
+
+export const JOURNEY_STAGES = Object.entries(STAGES).filter(([id]) => id !== 'any-trip');
 
 export const DOMAINS = {
 	food: {
@@ -42,6 +48,10 @@ export const DOMAINS = {
 	'local-places': {
 		title: 'Local Places',
 		description: 'Neighborhood places and everyday routines beyond the usual sightseeing route.',
+	},
+	essentials: {
+		title: 'Essentials',
+		description: 'Skills, phrases and fixes that help anywhere in Japan, on any trip.',
 	},
 } as const;
 
@@ -71,9 +81,8 @@ export const CHAINS: Record<string, { title: string; description: string; localN
 export type StageId = keyof typeof STAGES;
 export type DomainId = keyof typeof DOMAINS;
 
-// Domains offered in the /guides/ filter and the homepage area grid.
-// 'local-places' joined the list when its first guide was published (issues #38, #39).
-export const GUIDE_DOMAIN_IDS: DomainId[] = ['food', 'infrastructure', 'shopping', 'local-places'];
+// /guides/ のフィルタとトップページに表示する領域。
+export const GUIDE_DOMAIN_IDS: DomainId[] = ['food', 'infrastructure', 'shopping', 'local-places', 'essentials'];
 
 export function titleFromSlug(slug: string): string {
 	return slug
