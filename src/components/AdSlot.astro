@@ -9,10 +9,10 @@ const slotId = import.meta.env[`PUBLIC_AD_SLOT_${position.toUpperCase()}`];
 const ready = Boolean(clientId && slotId);
 ---
 
-<aside class="ad-slot" aria-label="Advertisement">
-	<span class="ad-label">Advertisement</span>
-	{
-		ready ? (
+{
+	ready && (
+		<aside class="ad-slot" aria-label="Advertisement">
+			<span class="ad-label">Advertisement</span>
 			<ins
 				class="adsbygoogle"
 				style="display:block"
@@ -21,8 +21,6 @@ const ready = Boolean(clientId && slotId);
 				data-ad-format="auto"
 				data-full-width-responsive="true"
 			/>
-		) : (
-			<div class="ad-placeholder">Ad space</div>
-		)
-	}
-</aside>
+		</aside>
+	)
+}
