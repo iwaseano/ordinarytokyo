@@ -22,13 +22,13 @@ measured:
     place: "Doutor Coffee, Tokyo"
     note: "Official price from doutor.co.jp (checked 2026-11-26; price revised 2026-07-23). Tax included. Replace with the actual price paid at the field check."
   - item: "Morning set (Komeda Blend with toast and egg, morning hours)"
-    priceJpy: 0
-    place: "Komeda Coffee, Tokyo"
-    note: "PLACEHOLDER — Komeda sets prices per store, and the official menu lists the Komeda Blend as a range (¥460–¥700, checked 2026-11-26). The morning set adds toast and an egg or spread at no extra charge, so the set costs the drink price. Replace with the actual drink price paid at the field check."
+    priceJpy: 460
+    place: "Komeda Coffee, official website price"
+    note: "Komeda sets prices per store, and the official menu lists the Komeda Blend as a range (¥460–¥700, checked 2026-12-04). The morning set adds toast and an egg or spread at no extra charge, so the set costs the drink price; the figure here is the bottom of the official range. Replace with the actual drink price paid at the field check."
   - item: "Shiro-Noir (regular size)"
-    priceJpy: 0
-    place: "Komeda Coffee, Tokyo"
-    note: "PLACEHOLDER — prices vary by store; the official menu range is ¥740–¥800 (checked 2026-11-26). Replace with the actual price paid at the field check."
+    priceJpy: 740
+    place: "Komeda Coffee, official website price"
+    note: "Prices vary by store; the official menu range is ¥740–¥800 (checked 2026-12-04), and the figure here is the bottom of the range. Replace with the price actually paid at the field check."
   - item: "Brewed Coffee (Short size)"
     priceJpy: 415
     place: "Starbucks, Tokyo"
@@ -37,10 +37,6 @@ measured:
     priceJpy: 390
     place: "Tully's Coffee, Tokyo"
     note: "Official price from tullys.co.jp (checked 2026-11-26). Tax included; eat-in and takeout are the same price. Replace with the actual price paid at the field check."
-  - item: "Renoir Blend"
-    priceJpy: 0
-    place: "Café Renoir, Tokyo"
-    note: "PLACEHOLDER — Café Renoir sets prices per store and publishes no single national price; recent Tokyo examples run roughly ¥740–¥860. Replace with the actual price paid at the field check."
   - item: "Blend Coffee (R size)"
     priceJpy: 390
     place: "Excelsior Caffé, Tokyo"
@@ -282,29 +278,3 @@ Most people are not comparing cafes daily; they have a Doutor by their station, 
 
 Ordering flows and store formats follow the chains' standard formats in Tokyo. Prices: Doutor, Tully's, Excelsior, Starbucks, and Pronto prices above are the chains' official published prices, checked on their official sites on 2026-11-26, and are replaced with the actual amount paid when each item is measured in-store. Komeda and Café Renoir set prices store by store and publish ranges or no unified price, so their entries stay open until the field check records what a Tokyo store actually charges. Anything that could not be confirmed (such as the exact bar-time switch hour at a given Pronto) is labeled as varying by store rather than stated as a fact.
 
-<!-- FIELD CHECK TODO (delete before publishing):
-Doutor:
-- Photos: storefront sign / counter menu board / Milano Sandwich as served / blend coffee cup and tray with return shelf in frame / receipt
-- Measure: blend coffee S price as paid, Milano Sandwich A price as paid, confirm eat-in vs takeout tax handling
-Komeda:
-- Photos: brick storefront sign / morning set as served (drink, toast, egg) / Shiro-Noir regular and mini if ordered / menu page for morning service hours / receipt
-- Measure: morning drink price as paid and what the set includes at no charge, Shiro-Noir regular and mini prices as paid, confirm morning service end time at the visited store
-Starbucks:
-- Photos: storefront sign / counter and pickup area / Brewed Coffee Short as served / window counter seats with outlets / receipt
-- Measure: Brewed Coffee Short price as paid at the visited store (location pricing), one Japan-only seasonal item price if available, confirm outlet availability at the visited store
-Tully's:
-- Photos: storefront sign / counter and Today's Coffee board naming the day's bean / Today's Coffee Short as served / seating area / receipt
-- Measure: Today's Coffee Short price as paid, confirm Wi-Fi and outlet availability at the visited store
-Café Renoir:
-- Photos: storefront sign / interior seating with spacing between tables / Renoir Blend as served in a cup / menu page showing the visited store's prices / receipt
-- Measure: Renoir Blend price as paid at the visited store (prices are set per store), note the store name and area with the price
-Excelsior Caffé:
-- Photos: storefront sign / counter menu board / blend coffee in the ceramic cup / cake or light meal as served / receipt
-- Measure: Blend Coffee R price as paid, confirm seat count feel vs Doutor nearby
-Pronto:
-- Photos: storefront sign (cafe time) / hot coffee as served / pasta lunch if ordered / the same store in bar time if possible, or the Kissakaba sign / receipt
-- Measure: Hot Coffee Regular price as paid, confirm the bar-time switch hour and whether the visited store runs Kissakaba at all
-Common:
-- Confirm Wi-Fi availability and any posted time limits at each visited store
-- Note seat counts / crowding at a weekday morning peak and a weekend morning (Komeda)
--->
