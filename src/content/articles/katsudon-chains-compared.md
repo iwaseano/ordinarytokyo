@@ -14,17 +14,17 @@ heroAlt: "Illustration of a pork cutlet over a bowl of rice"
 draft: false
 measured:
   - item: "Katsudon (standard, takeout or eat-in)"
-    priceJpy: 0
-    place: "Katsuya, Tokyo"
-    note: "PLACEHOLDER — replace with measured price before publishing"
+    priceJpy: 682
+    place: "Katsuya, official website price"
+    note: "Official website price (tax included, eat-in) for the Katsudon (Ume, 80g loin) as of 2026-12-04. Replace with the price actually paid at the field check."
   - item: "Katsudon (standard, takeout or eat-in)"
-    priceJpy: 0
-    place: "Matsunoya, Tokyo"
-    note: "PLACEHOLDER — replace with measured price before publishing"
+    priceJpy: 690
+    place: "Matsunoya, official website price"
+    note: "Official website price (tax included) for the Loin Katsudon (regular) as of 2026-12-04. Replace with the price actually paid at the field check."
   - item: "Katsudon (standard, takeout or eat-in)"
-    priceJpy: 0
-    place: "Katsuan, Tokyo"
-    note: "PLACEHOLDER — replace with measured price before publishing"
+    priceJpy: 650
+    place: "Katsuan, official website price"
+    note: "Official website price (tax included) for the Jukusei Loin Katsudon (regular) as of 2026-12-04. Replace with the price actually paid at the field check."
 phrasesAsked:
   - jp: "店内でお召し上がりですか？"
     romaji: "Ten'nai de omeshiagari desu ka?"
@@ -174,16 +174,5 @@ What satisfies people about all three is the same: a cutlet fried after you orde
 
 ## What was checked for this page
 
-Chain positions, ordering systems, and menu structures on this page reflect the standard formats of the three chains in Tokyo as of the date above. Prices in the data table are placeholders until each chain's standard katsudon is purchased and measured in-store; anything not yet confirmed by an actual purchase is labeled as such rather than presented as a measurement.
+Chain positions, ordering systems, and menu structures on this page reflect the standard formats of the three chains in Tokyo as of the date above. Prices in the data table are official website prices checked on 2026-12-04, and will be replaced with the actual amount paid when each chain's standard katsudon is purchased and measured in-store; anything not yet confirmed by an actual purchase is labeled as such rather than presented as a measurement.
 
-<!-- FIELD CHECK TODO (delete before publishing):
-Katsuya:
-- Photo: storefront sign / ticket machine or menu board / standard katsudon (plum) as served / receipt
-- Measure: katsudon (plum) price; note coupon received
-Matsunoya:
-- Photo: storefront sign / ticket machine screen / standard katsudon or set meal as served / receipt
-- Measure: katsudon price; check whether this store offers rice/miso refills
-Katsuan:
-- Photo: storefront sign / photo menu / standard katsudon as served / receipt
-- Measure: katsudon price; confirm ordering method at this store (counter vs register)
--->

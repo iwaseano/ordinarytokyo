@@ -13,18 +13,18 @@ heroImage: "./images/hero.webp"
 heroAlt: "Illustration of sushi plates on a conveyor belt"
 draft: false
 measured:
-  - item: "Standard sushi plate (two pieces, weekday base price)"
-    priceJpy: 0
-    place: "Sushiro, Tokyo"
-    note: "PLACEHOLDER — replace with measured price before publishing"
-  - item: "Standard sushi plate (two pieces, weekday base price)"
-    priceJpy: 0
-    place: "Kura Sushi, Tokyo"
-    note: "PLACEHOLDER — replace with measured price before publishing"
-  - item: "Standard sushi plate (two pieces, weekday base price)"
-    priceJpy: 0
-    place: "Hama Sushi, Tokyo"
-    note: "PLACEHOLDER — replace with measured price before publishing"
+  - item: "Standard sushi plate (two pieces, base price)"
+    priceJpy: 120
+    place: "Sushiro, official website price"
+    note: "Official price (tax included) as of 2026-12-04: basic plates start at ¥120 and vary by store (some Tokyo stores start at ¥130–¥150). Replace with the price actually paid at the field check."
+  - item: "Standard sushi plate (two pieces, base price)"
+    priceJpy: 110
+    place: "Kura Sushi, official website price"
+    note: "Official price (tax included) as of 2026-12-04: basic plates start at ¥110–¥145 depending on the store. Replace with the price actually paid at the field check."
+  - item: "Standard sushi plate (two pieces, base price)"
+    priceJpy: 110
+    place: "Hama Sushi, official website price"
+    note: "Official price (tax included) as of 2026-12-04; some city-center stores price differently. Replace with the price actually paid at the field check."
 phrasesAsked:
   - jp: "何名様ですか？"
     romaji: "Nanmei-sama desu ka?"
@@ -197,17 +197,3 @@ Japanese families, it should be said, are not loyal the way gyudon fans are loya
 - [Kura Sushi — official site (Japanese)](https://www.kurasushi.co.jp/)
 - [Hama Sushi — official concept page (Japanese)](https://www.hamazushi.com/concept/)
 
-<!-- FIELD CHECK TODO (delete before publishing):
-Sushiro:
-- Photos: storefront sign / check-in machine and app queue screen / touch panel home screen / a standard plate and one limited-time plate as served / receipt
-- Measure: base plate price (weekday), one premium plate price, confirm app reservation flow and self-checkout availability at the visited store
-Kura Sushi:
-- Photos: storefront sign / touch panel and the plate slot at the table / the Bikkura Pon capsule machine / a standard plate as served / receipt
-- Measure: base plate price (weekday), confirm the game interval (plates per play) and whether ordered-item covers are in use at the visited store
-Hama Sushi:
-- Photos: storefront sign / entrance (Pepper robot if present) / touch panel home screen / a standard plate and one dessert as served / receipt
-- Measure: base plate price (weekday), confirm the soy sauce varieties at the table and the dessert lineup
-Common:
-- Confirm eat-in tax handling and payment methods at each chain
-- Confirm whether wasabi is included by default on standard nigiri at each chain
--->

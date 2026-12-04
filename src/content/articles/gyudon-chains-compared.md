@@ -14,21 +14,21 @@ heroAlt: "Illustration of a steaming beef bowl with chopsticks"
 draft: false
 measured:
   - item: "Gyudon (regular size)"
-    priceJpy: 0
-    place: "Yoshinoya, Tokyo"
-    note: "PLACEHOLDER — replace with measured price before publishing"
+    priceJpy: 498
+    place: "Yoshinoya, official website price"
+    note: "Official website price (tax included, eat-in) as of 2026-12-04; takeout is ¥489. Replace with the price actually paid at the field check."
   - item: "Gyumeshi beef bowl (regular size)"
-    priceJpy: 0
-    place: "Matsuya, Tokyo"
-    note: "PLACEHOLDER — replace with measured price before publishing"
+    priceJpy: 480
+    place: "Matsuya, official website price"
+    note: "Official website price (tax included) as of 2026-12-04; the same price for eat-in and takeout. Replace with the price actually paid at the field check."
   - item: "Gyudon (regular size / namimori)"
-    priceJpy: 0
-    place: "Sukiya, Tokyo"
-    note: "PLACEHOLDER — replace with measured price before publishing"
+    priceJpy: 480
+    place: "Sukiya, official website price"
+    note: "Official website price (tax included) as of 2026-12-04; the same price for eat-in and takeout. Replace with the price actually paid at the field check."
   - item: "Oyakodon (regular size)"
-    priceJpy: 0
-    place: "Nakau, Tokyo"
-    note: "PLACEHOLDER — replace with measured price before publishing. Nakau's signature is oyakodon rather than gyudon; also measure its gyudon if ordered."
+    priceJpy: 480
+    place: "Nakau, official website price"
+    note: "Official website price (tax included) as of 2026-12-04. Nakau's signature is oyakodon rather than gyudon. Replace with the price actually paid at the field check."
   - item: "Natto breakfast set (asa teishoku)"
     priceJpy: 430
     place: "Yoshinoya, official website price"
@@ -253,23 +253,5 @@ The honest answer is that most people do not re-decide every day. They pick the 
 
 ## What was checked for this page
 
-Ordering flows and menu structures were checked at Tokyo stores of all four chains and are dated above. The breakfast set and beyond-beef items in the data table carry official website prices checked on 2026-11-26, and will be replaced with the actual amount paid at the field check. The four core bowls stay placeholders until each is bought and measured in-store; they are replaced with the actual paid price, chain, and store area at the field check, and anything that could not be confirmed in-store is labeled as general information rather than a measurement.
+Ordering flows and menu structures were checked at Tokyo stores of all four chains and are dated above. The prices in the data table carry official website prices checked on 2026-11-26 and 2026-12-04, and will be replaced with the actual amount paid at the field check. Anything that could not be confirmed in-store is labeled as general information rather than a measurement.
 
-<!-- FIELD CHECK TODO (delete before publishing):
-Yoshinoya:
-- Photos: storefront sign / counter and menu board / regular gyudon as served / receipt / a breakfast set on its tray (natto set) / a raw egg cracked over rice
-- Also shoot when ordered: Sukiya maguro tataki don, unadon and Gyudon Light; Matsuya bibin-don and founding beef curry; a winter nabe pot if in season
-- Measure: regular gyudon price (eat-in), large size price, set price if ordered
-Matsuya:
-- Photos: storefront sign / ticket machine screen and buttons / gyumeshi with the included miso soup / receipt (ticket stub)
-- Measure: gyumeshi regular price, confirm miso soup inclusion for eat-in
-Sukiya:
-- Photos: storefront sign / table tablet or menu / regular gyudon and one topping version (e.g. three-cheese) / receipt
-- Measure: gyudon regular price, one topping version price, confirm opening hours of the visited store
-Nakau:
-- Photos: storefront sign / ticket machine screen and buttons / oyakodon as served (and gyudon if ordered) / receipt (ticket stub)
-- Measure: oyakodon regular price, gyudon regular price, confirm udon set options
-Common:
-- Eat-in / takeout pricing desk-checked 2026-11-26 (Sukiya, Matsuya, Nakau: same tax-included price either way; Yoshinoya: takeout slightly cheaper, gyudon regular ¥498 eat-in / ¥489 takeout) — confirm on the receipts at the field check
-- Confirm payment methods at the ticket machine (Matsuya) and registers
--->
