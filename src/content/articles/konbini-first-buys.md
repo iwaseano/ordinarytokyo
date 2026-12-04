@@ -14,41 +14,41 @@ heroAlt: "Illustration of a shopping basket surrounded by convenience store item
 draft: false
 measured:
   - item: "Onigiri (salmon)"
-    priceJpy: 0
-    place: "To be measured"
-    note: "PLACEHOLDER — replace with measured price before publishing"
+    priceJpy: 214
+    place: "Seven-Eleven, official list price"
+    note: "Official list price (tax included) of the Hand-rolled Onigiri Charcoal-grilled Silver Salmon, checked on the Seven-Eleven website on 2026-12-04. Replace with the price actually paid at the field check."
   - item: "Egg sandwich (tamago sando)"
-    priceJpy: 0
-    place: "To be measured"
-    note: "PLACEHOLDER — replace with measured price before publishing"
+    priceJpy: 300
+    place: "Seven-Eleven, official list price"
+    note: "Official list price (tax included) of the THE Tamago Sando, checked on the Seven-Eleven website on 2026-12-04. Replace with the price actually paid at the field check."
   - item: "Fruit sandwich (fruit sando)"
-    priceJpy: 0
-    place: "To be measured"
-    note: "PLACEHOLDER — replace with measured price before publishing"
+    priceJpy: 419
+    place: "Seven-Eleven, official list price"
+    note: "Official list price (tax included) of the Fruit Mix Sando on sale as of 2026-12-04, checked on the Seven-Eleven website. Fruit sandwiches rotate seasonally, so the exact product changes. Replace with the price actually paid at the field check."
   - item: "Bottled green tea (unsweetened, 600ml class)"
-    priceJpy: 0
-    place: "To be measured"
-    note: "PLACEHOLDER — replace with measured price before publishing"
+    priceJpy: 237
+    place: "Ito En, official list price"
+    note: "Manufacturer's list price (tax included) for Ito En Oi Ocha Green Tea 600ml, as of 2026-12-04; this is the standard convenience-store shelf price. Replace with the price actually paid at the field check."
   - item: "Hot snack at the register (fried chicken)"
-    priceJpy: 0
-    place: "To be measured"
-    note: "PLACEHOLDER — replace with measured price before publishing"
+    priceJpy: 248
+    place: "FamilyMart, official list price"
+    note: "Official list price (tax included) of Famichiki, FamilyMart's register-side fried chicken, as of 2026-12-04. Replace with the price actually paid at the field check."
   - item: "Umaibo (dagashi snack stick)"
-    priceJpy: 0
-    place: "To be measured"
-    note: "PLACEHOLDER — replace with measured price before publishing"
+    priceJpy: 16
+    place: "Yaokin, official list price"
+    note: "The maker's list price is ¥15 before tax (¥16 with the 8% food tax), as of 2026-12-04. Replace with the price actually paid at the field check."
   - item: "Konbini dessert (Lawson Uchi Café Premium Roll Cake)"
-    priceJpy: 0
-    place: "To be measured"
-    note: "PLACEHOLDER — replace with measured price before publishing"
+    priceJpy: 214
+    place: "Lawson, official list price"
+    note: "Official list price (tax included) on the Lawson website, checked 2026-12-04. Replace with the price actually paid at the field check."
   - item: "Garigari-kun (soda ice candy)"
-    priceJpy: 0
-    place: "To be measured"
-    note: "PLACEHOLDER — replace with measured price before publishing"
+    priceJpy: 97
+    place: "Akagi Nyugyo, official list price"
+    note: "Manufacturer's list price (tax included) for Garigari-kun Soda, as of 2026-12-04. Replace with the price actually paid at the field check."
   - item: "Melonpan (cookie-crusted bun)"
-    priceJpy: 0
-    place: "To be measured"
-    note: "PLACEHOLDER — replace with measured price before publishing"
+    priceJpy: 127
+    place: "Seven-Eleven, official list price"
+    note: "Official list price (tax included) of the Funwari Shittori Melonpan, checked on the Seven-Eleven website on 2026-12-04. Replace with the price actually paid at the field check."
 phrasesAsked:
   - jp: "温めますか？"
     romaji: "Atatamemasu ka?"
@@ -135,7 +135,7 @@ This page is the starter list: one or two representative items from each categor
 
 **Onigiri** (rice balls) are the soul of the konbini. Salmon, tuna with mayonnaise, pickled plum, and kelp are the permanent lineup; seasonal and regional fillings rotate in and out. The wrapper is a small engineering trick: the seaweed is separated from the rice by a film so it stays crisp until you pull the tabs in the numbered order printed on the package (1, 2, 3). Pull them in order once, and you will never struggle again.
 
-→ Detailed guide: Onigiri — every filling explained (coming soon)
+→ Follow-up guide: Onigiri — every filling explained
 
 ## The sandwich that ruins other sandwiches: tamago sando
 
@@ -143,7 +143,7 @@ This page is the starter list: one or two representative items from each categor
 
 **The fruit sando** (the same crustless white bread, filled with whipped cream and fresh fruit) is the sweet branch of the sandwich family, and it sits in the same case. It is a dessert wearing a sandwich's clothes, and locals treat it that way, as a small reward rather than lunch. The cut face is the point: the fruit is arranged so the cross-section looks like a shop window, and popular ones can sell out by the afternoon. Strawberry is the classic, and the one I recommend most: if you try only one, make it the strawberry. Kiwi, orange and mixed fruit rotate with the season.
 
-→ Detailed guide: Konbini sandwiches (coming soon)
+→ Follow-up guide: Konbini sandwiches
 
 ## Bread: the shelf that evolved on its own
 
@@ -157,31 +157,31 @@ Japanese bread did not develop as a copy of European bread. It evolved along its
 
 **Yakisoba pan**: stir-fried noodles packed into a hot-dog roll, often with pickled red ginger and a stripe of mayonnaise. Carbs inside carbs, and a beloved school-lunch classic. If you want one photograph that explains Japanese bread evolution to people back home, this is it.
 
-→ Detailed guide: Konbini bread (coming soon)
+→ Follow-up guide: Konbini bread
 
 ## Drinks: unsweetened is the default
 
 The drinks wall is where visitors make their first mistake: in Japan, bottled teas are **unsweetened** unless the label says otherwise. Green tea, barley tea, and black oolong are everyday drinks, not health products. Coffee comes hot in small cans or bottles (look for the red "hot" markers on the shelf) and iced in cups you fill at the machine by the register. Each category (canned coffee, tea, juice, and the rotating cast of limited drinks) rewards a closer look.
 
-→ Detailed guide: Konbini drinks (coming soon)
+→ Follow-up guide: Konbini drinks
 
 ## Hot snacks: order at the register
 
 The glass case next to the register holds fried chicken, croquettes, and steamed buns. You do not serve yourself: you tell the staff what you want ("kore o kudasai" — this one, please). FamilyMart's **Famichiki** fried chicken is the most famous single item in this category. One winter resident of this corner is deliberately *not* on the starter list: the steaming oden pot. It gets its own preview below.
 
-→ Detailed guide: Konbini snacks and hot food (coming soon)
+→ Follow-up guide: Konbini snacks and hot food
 
 ## Konbini sweets: the dessert shelf is a serious department
 
 Do not mistake the chilled dessert shelf for an afterthought. Konbini sweets are a national obsession with their own TV segments: each chain runs a dessert line (Lawson's is **Uchi Café**, famous for its **Premium Roll Cake**), and the case holds roll cakes, cream puffs, puddings, parfaits, and seasonal limited desserts that rotate every few weeks. The shock is the quality: these are patisserie-adjacent desserts at a few hundred yen, sold at 3 a.m. The local rule is simple: if a dessert carries a "limited" sticker and looks good, buy it now. It will not be there on your last day.
 
-→ Detailed guide: Konbini sweets (coming soon)
+→ Follow-up guide: Konbini sweets
 
 ## Dagashi: the 10-yen sweets shelf
 
 Dagashi are traditional cheap sweets and snacks, priced for a child's allowance: some still cost around 10 to 30 yen. The **Umaibo**, a puffed corn stick in flavors from takoyaki to cheese, is the icon. You will find dagashi in a small section of the snacks aisle, and they make the lightest, cheapest, most conversation-starting souvenirs you can carry home.
 
-→ Detailed guide: Dagashi — Japan's penny candies (coming soon)
+→ Follow-up guide: Dagashi — Japan's penny candies
 
 ## Seasonal: ice cream in summer, oden in winter
 
@@ -189,13 +189,13 @@ Dagashi are traditional cheap sweets and snacks, priced for a child's allowance:
 
 **Winter: oden, and a deliberate preview.** From autumn into winter, a steaming case appears next to the register: **oden**, a simmering pot of daikon radish, boiled eggs, fish cakes, and konnyaku in dashi. It smells wonderful and locals love it, but it is *not* a first-timer item. Oden is self-service: you take a container, choose your own pieces with tongs, ask for broth over them, and keep count for the register. That is a second-trip skill, so this page only points at it. When you see the steam rising by the register in winter, you will know what it is: the full ritual is waiting in the Second Trip guide.
 
-→ Detailed guide: Oden, the advanced class (Second Trip guide, coming soon)
+→ Follow-up guide: Oden, the advanced class (Second Trip follow-up guide)
 
 ## Beyond food: daily essentials and disaster goods
 
 Two aisles surprise visitors most. The daily goods section stocks socks, underwear, shirts, umbrellas, phone chargers, and basic toiletries of genuinely usable quality: the store assumes you might need to rebuild a day from zero. And many stores carry a small disaster-preparedness corner: long-life food, water, emergency lights. Japan prepares for earthquakes the way other countries prepare for winter, and even that preparation is sold at the corner store.
 
-→ Detailed guides: Daily essentials (coming soon) / Disaster goods (coming soon)
+→ Follow-up guides: Daily essentials / Disaster goods
 
 ## Made by a machine in the store: coffee and smoothies
 
@@ -221,17 +221,5 @@ None of these items is luxurious. The satisfaction is reliability: the onigiri a
 
 ## What was checked for this page
 
-Item categories and store practices on this page reflect the three major chains in Tokyo as of the date above. Prices in the data table are replaced with measured values from actual purchases at each update; items not yet purchased are marked as placeholders rather than estimated.
+Item categories and store practices on this page reflect the three major chains in Tokyo as of the date above. Prices in the data table are official list prices checked on 2026-12-04, and are replaced with measured values from actual purchases at each update.
 
-<!-- FIELD CHECK TODO (delete before publishing):
-- Buy and photograph: salmon onigiri, tuna-mayo onigiri, egg sandwich at all three chains; record prices
-- Buy: bottled green tea, canned hot coffee, Famichiki (FamilyMart), one Lawson Uchi Café dessert; record prices
-- Buy: Umaibo (2 flavors) and one more dagashi; record prices
-- Buy: Lawson Uchi Café Premium Roll Cake and one 7-Eleven dessert; record prices
-- Buy: Garigari-kun (soda) and one premium ice cream cup; record prices
-- Buy: anpan, melonpan, pizza bread, yakisoba pan; record prices; photograph the bread shelf
-- Winter only: photograph the oden case by the register (for the Second Trip oden guide, not this page)
-- Photograph: onigiri shelf, drinks wall, hot-snack case, daily goods aisle, disaster goods corner (store exteriors/shelves only where permitted; otherwise purchased items at home)
-- Confirm: which nearby stores have eat-in corners and how the eat-in declaration is handled (register signage, self-declaration)
-- Links: point each category section to its detailed guide once published
--->

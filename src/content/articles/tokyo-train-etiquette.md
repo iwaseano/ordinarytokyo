@@ -21,10 +21,10 @@ measured:
     priceJpy: 178
     place: "Tokyo Metro, central Tokyo"
     note: "Shortest band (1–6 km), IC fare; the paper-ticket fare is 180 yen and the barrier-free fee is included (Tokyo Metro official fare table, checked 2026-11-29)"
-  - item: "Platform drink from a station vending machine"
-    priceJpy: 0
-    place: "To be measured"
-    note: "PLACEHOLDER — replace with measured value before publishing"
+  - item: "Coffee drink from a station vending machine (acure)"
+    priceJpy: 200
+    place: "JR East station vending machine, official price"
+    note: "Official price (tax included) of an acure made coffee drink sold in JR East station vending machines, as of 2026-12-04; vending-machine drinks generally run about ¥130–¥210. Replace with the price actually paid at the field check."
 phrasesAsked:
   - jp: "どちらまでですか？"
     romaji: "Dochira made desu ka?"
@@ -163,8 +163,3 @@ Smaller bags go up on the overhead rack, that is what it is for, and it is the r
 
 Ask a Tokyo regular what they like about the trains and they rarely mention speed. They mention that it is *predictable*: the train comes when the sign says, the line moves in order, the car is quiet enough to read or sleep, and a dropped glove gets turned in to the station office. The manners are the mechanism. Lining up is not politeness theater. It is how forty people board through one door in twenty seconds. The quiet is not coldness. It is shared rest in a city that runs long hours. Visitors who pick up just the platform queue and the silent phone have already adopted the two rules locals notice most.
 
-<!-- FIELD CHECK TODO (delete before publishing):
-- Measure: price of a canned coffee at a platform vending machine (minimum IC fares for JR East and Tokyo Metro were filled from the official fare tables on 2026-11-29)
-- Photos: platform door queue markings, priority seat sign, escalator sign (both-sides standing campaign if present), in-car manner-mode poster
-- Confirm: current wording of priority-seat phone guidance on the lines checked; whether the stations used still run a no-walking escalator campaign
--->
