@@ -3,6 +3,7 @@ import affiliateLinks from './affiliate-links.json';
 interface AffiliateLink {
 	label: string;
 	url: string;
+	comment?: string;
 }
 
 const links: Record<string, AffiliateLink> = affiliateLinks;
