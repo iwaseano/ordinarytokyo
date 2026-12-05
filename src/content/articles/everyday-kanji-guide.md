@@ -11,7 +11,7 @@ updatedAt: "2026-12-06"
 checkedAt: "2026-12-06"
 heroImage: "./images/hero.webp"
 heroAlt: "A large station sign with the word kanji written in kanji, with small entrance, toilet, train, and noodle bowl icons in the corners"
-draft: true
+draft: false
 measured:
   - item: "This sign-reading guide"
     priceJpy: 0

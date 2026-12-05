@@ -7,7 +7,7 @@ domain: essentials
 tags: [trouble, help, phrases, phrase-cards, hub]
 chain: []
 publishedAt: "2026-12-04"
-updatedAt: "2026-12-04"
+updatedAt: "2026-12-06"
 checkedAt: "2026-12-04"
 heroImage: "./images/hero.webp"
 heroAlt: "A large speech bubble with a question mark, with a map pin, a train, a phone, and a chat bubble in the corners"
@@ -119,6 +119,7 @@ Jump straight to your situation:
 **The language barrier comes first.** Everyday shops, stations, and restaurants in Japan run in Japanese. Staff are usually willing, the systems are usually logical, and the missing piece is often just one sentence. One page on this site collects the sentences that work anywhere, organized by scene: at the register, at a restaurant entrance, at a station counter. Start there, and keep it open in a tab for the whole trip.
 
 - [When the words will not come](/universal-phrases/)
+- [When the words are written on a sign and you cannot read them](/everyday-kanji-guide/)
 
 ## When food goes wrong
 
