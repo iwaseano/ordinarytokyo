@@ -169,7 +169,7 @@ If you only learn one set of phrases, make it the ones that work in any shop: th
   - **Sukiya:** groups, late nights, and anyone who wants options.
   - **Nakau:** when half the group wants oyakodon or udon instead.
 - **Speed:** all four are fast. Yoshinoya is the fastest in and out: order at the counter, pay after eating. Matsuya and Nakau start at a ticket machine. Sukiya is slightly more relaxed, with ordering at your seat.
-- **Price per person:** about ¥480–¥836 for a beef bowl from regular to large, with miso soup. Matsuya is the only chain where miso soup is included free; Yoshinoya, Sukiya, and Nakau charge for it. Tax included.
+- **Price per person:** about ¥500–¥900 for a beef bowl from regular to large. Matsuya is the only chain where miso soup is included free; Yoshinoya, Sukiya, and Nakau charge for it. Tax included.
 
 Ask a Tokyo office worker where they eat lunch and a beef bowl chain will come up within the first three answers. Gyudon (thin-sliced beef and onion simmered in a sweet soy broth, served over a bowl of rice) is Japan's original fast food: ordered in seconds, eaten in minutes, and priced so a full meal costs about the same as a coffee in most Western capitals.
 
