@@ -9,7 +9,7 @@ chain: []
 publishedAt: "2026-12-06"
 updatedAt: "2026-12-06"
 checkedAt: "2026-12-06"
-heroImage: "./images/hero.svg"
+heroImage: "./images/hero.webp"
 heroAlt: "A large exit sign character, with small signs for entrance, toilets, and a train in the corners"
 draft: true
 measured:
