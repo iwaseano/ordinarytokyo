@@ -2,7 +2,7 @@
 import AdSlot from '../components/AdSlot.astro';
 import ArticleList from '../components/ArticleList.astro';
 import SiteLayout from '../layouts/SiteLayout.astro';
-import { getArticlePath, getSortedArticles } from '../data/articles';
+import { getSortedArticles } from '../data/articles';
 import { DOMAINS, GUIDE_DOMAIN_IDS, JOURNEY_STAGES, SITE } from '../data/site';
 
 const articles = await getSortedArticles();
@@ -133,6 +133,7 @@ const recent = articles.slice(0, 6);
 				</div>
 			</div>
 			<ArticleList articles={recent} />
+			<p class="small-note"><a href="/guides/">&gt;&gt; All guides</a></p>
 		</section>
 
 		<section aria-labelledby="popular-heading">
@@ -143,11 +144,8 @@ const recent = articles.slice(0, 6);
 				</div>
 			</div>
 			<ArticleList articles={popular} emptyMessage="Popular guides will appear here." />
+			<p class="small-note"><a href="/guides/">&gt;&gt; All guides</a></p>
 		</section>
-
-		<p class="small-note">
-			<a href={getArticlePath('universal-phrases')}>See the phrase cards in action</a>
-		</p>
 	</div>
 </SiteLayout>
 
