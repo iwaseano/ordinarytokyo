@@ -130,7 +130,13 @@ test('一覧に公開記事だけを新着順で表示し、サムネイルと�
 			.replace('slug: saizeriya-ordering', 'slug: thumbnail-fixture')
 			.replace('heroImage: "./images/hero.webp"\n', '')
 			.replace(/^galleries:\n[\s\S]*?(?=^phrasesAsked:)/m, '')
+			.replace('affiliateLinks: []', 'affiliateLinks: [amazon-lyart-training-chopsticks-5-pairs, rakuten-ichiran-ramen-3box, rakuten-ichiran-ramen-assortment]')
 			.replace(/publishedAt: "[^"]+"/, 'publishedAt: "2099-01-01"');
+		const linksPath = path.join(project, 'src/data/affiliate-links.json');
+		const links = JSON.parse(await readFile(linksPath, 'utf8'));
+		links['amazon-lyart-training-chopsticks-5-pairs'].comment = 'Try <this> & practice.';
+		links['rakuten-ichiran-ramen-assortment'].comment = '   ';
+		await writeFile(linksPath, JSON.stringify(links, null, 2));
 		await writeFile(path.join(project, 'src/content/articles/thumbnail-fixture.md'), fixture);
 		await writeFile(
 			path.join(project, 'src/content/articles/draft-fixture.md'),
@@ -147,6 +153,13 @@ test('一覧に公開記事だけを新着順で表示し、サムネイルと�
 		const home = await readFile(path.join(project, 'dist/index.html'), 'utf8');
 		const stage = await readFile(path.join(project, 'dist/stage/first-trip/index.html'), 'utf8');
 		const related = await readFile(path.join(project, 'dist/saizeriya-ordering/index.html'), 'utf8');
+		const affiliateFixture = await readFile(path.join(project, 'dist/thumbnail-fixture/index.html'), 'utf8');
+		const affiliateSection = affiliateFixture.match(/<section aria-labelledby="affiliate-heading"[\s\S]*?<\/section>/)?.[0];
+		assert.ok(affiliateSection);
+		assert.equal((affiliateSection.match(/class="affiliate-list__comment"/g) ?? []).length, 1);
+		assert.match(affiliateSection, /href="\/go\/amazon-lyart-training-chopsticks-5-pairs\/" data-affiliate-id="amazon-lyart-training-chopsticks-5-pairs" rel="sponsored"[\s\S]*?<\/a>\s*<p class="affiliate-list__comment">Try &lt;this&gt; &amp; practice\.<\/p>/);
+		assert.match(affiliateSection, /href="\/go\/rakuten-ichiran-ramen-3box\/"/);
+		assert.match(affiliateSection, /href="\/go\/rakuten-ichiran-ramen-assortment\/"/);
 		for (const html of [guides, home, stage, related]) {
 			assert.doesNotMatch(html, /href="\/draft-fixture\/"/);
 		}

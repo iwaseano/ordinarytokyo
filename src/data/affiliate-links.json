@@ -1,27 +1,33 @@
 {
   "rakuten-yoshinoya-beef-bowl-set": {
     "label": "Yoshinoya frozen beef bowl tasting set, 11 meals (Rakuten)",
-    "url": "https://hb.afl.rakuten.co.jp/ichiba/5a10fd12.f0a89bb3.5a10fd13.1f7cb8c1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyoshinoya-shop%2F666964%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+    "url": "https://hb.afl.rakuten.co.jp/ichiba/5a10fd12.f0a89bb3.5a10fd13.1f7cb8c1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyoshinoya-shop%2F666964%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+    "comment": "The shop's beef-and-onion simmer, frozen for home bowls. Japan delivery only — no overseas shipping."
   },
   "amazon-yunohana-okuhida-bath-salts-250g": {
     "label": "JAPAN NINJA Yunohana Natural Onsen Bath Salts, 250g (Amazon)",
-    "url": "https://link.amazon/B0bwKAN7n"
+    "url": "https://link.amazon/B0bwKAN7n",
+    "comment": "Real hot-spring mineral powder for trying onsen-style bathing at home."
   },
   "amazon-mykirei-kao-onsen-therapy-bath-soak-5ct": {
     "label": "MyKirei by KAO Onsen Therapy Mineral Bath Soak, Hinoki, 5 Count (Amazon)",
-    "url": "https://link.amazon/B02pD5zhO"
+    "url": "https://link.amazon/B02pD5zhO",
+    "comment": "Single-use packets, easier if you want to try it once or twice."
   },
   "amazon-bulldog-tonkatsu-sauce": {
     "label": "Bull-Dog tonkatsu sauce, 10.1 fl oz (Amazon)",
-    "url": "https://link.amazon/B02PYmNN9"
+    "url": "https://link.amazon/B02PYmNN9",
+    "comment": "The standard sauce on katsudon and tonkatsu at home and in shops."
   },
   "amazon-umaibo-assortment": {
     "label": "Umaibo corn puff snacks, 10 flavors, 20 packs (Amazon)",
-    "url": "https://link.amazon/B0bVDP85N"
+    "url": "https://link.amazon/B0bVDP85N",
+    "comment": "The 10-yen dagashi stick kids buy after school; this box covers ten flavors."
   },
   "amazon-itoen-oi-ocha": {
     "label": "Ito En Oi Ocha unsweetened green tea, pack of 12 (Amazon)",
-    "url": "https://link.amazon/B07Fnz7Sx"
+    "url": "https://link.amazon/B07Fnz7Sx",
+    "comment": "The unsweetened green tea locals grab with any konbini meal."
   },
   "rakuten-ichiran-ramen-3box": {
     "label": "Ichiran ramen, 5 meals x 3 boxes (Rakuten)",
@@ -33,42 +39,52 @@
   },
   "amazon-ichiran-ramen-kit": {
     "label": "Ichiran take-home tonkotsu ramen kit (Amazon)",
-    "url": "https://link.amazon/B09oZcYZA"
+    "url": "https://link.amazon/B09oZcYZA",
+    "comment": "Closest take-home version of the shop's tonkotsu, broth and noodles included."
   },
   "amazon-japans-amazing-bullet-trains": {
     "label": "Tuttle Japan's Amazing Bullet Trains Hardcover Book (1 book) (Amazon)",
-    "url": "https://link.amazon/B0dLg5jQY"
+    "url": "https://link.amazon/B0dLg5jQY",
+    "comment": "Photo-heavy, a good pick for train fans and kids who love the shinkansen."
   },
   "amazon-japan-by-rail-5th-edition": {
     "label": "Trailblazer Japan by Rail Guide Book, 5th Edition, Paperback (1 book) (Amazon)",
-    "url": "https://link.amazon/B0gB9VuIT"
+    "url": "https://link.amazon/B0gB9VuIT",
+    "comment": "The practical one: routes, fares and station tips for planning rail trips."
   },
   "amazon-plarail-s08-e2-shinkansen": {
     "label": "Takara Tomy Plarail 200 Series Color Shinkansen (E2) & E3 Komachi Double Set (Amazon)",
-    "url": "https://link.amazon/B0h8xHMx6"
+    "url": "https://link.amazon/B0h8xHMx6",
+    "comment": "The toy train Japanese kids grow up with; plenty of adults collect it seriously too."
   },
   "amazon-mishima-demi-glace-sauce-8oz": {
     "label": "Mishima Japanese Style Demi-Glace Sauce, 8 oz (Amazon)",
-    "url": "https://link.amazon/B00B1FBGZ"
+    "url": "https://link.amazon/B00B1FBGZ",
+    "comment": "The demi-glace style poured over hamburg steak at family restaurants."
   },
   "amazon-kikkoman-tonkatsu-steak-sauce-2-1kg": {
     "label": "Kikkoman Tonkatsu Japanese Steak and Cutlet Sauce, 2.1 kg (Amazon)",
-    "url": "https://link.amazon/B0iFPCU7p"
+    "url": "https://link.amazon/B0iFPCU7p",
+    "comment": "A big bottle for households that fry cutlets often; it lasts ages."
   },
   "amazon-lyart-training-chopsticks-5-pairs": {
     "label": "LYART Japanese Wooden Training Chopsticks with Helpers (5 Pairs) (Amazon)",
-    "url": "https://link.amazon/B0bSqZqvl"
+    "url": "https://link.amazon/B0bSqZqvl",
+    "comment": "Good for practice if regular chopsticks still feel slippery in your hand."
   },
   "amazon-japanbargain-bamboo-chopsticks-5-pairs": {
     "label": "JapanBargain Bamboo Chopsticks Gift Set (5 Pairs) (Amazon)",
-    "url": "https://link.amazon/B0hMbN65R"
+    "url": "https://link.amazon/B0hMbN65R",
+    "comment": "Plain bamboo pairs like the ones on most home tables in Japan."
   },
   "amazon-kenpal-chopsticks-panda-holders-2": {
     "label": "Kenpal Japanese Chopsticks Set with Ceramic Panda Holders (2 Holders) (Amazon)",
-    "url": "https://link.amazon/B00BXtLnF"
+    "url": "https://link.amazon/B00BXtLnF",
+    "comment": "Two matching pairs with cute panda rests, an easy pick for couples."
   },
   "amazon-craspire-ceramic-chopstick-rests-5": {
     "label": "CRASPIRE Ceramic Chopstick Rests Japanese Floral (5 Pieces) (Amazon)",
-    "url": "https://link.amazon/B0h7Tc22Q"
+    "url": "https://link.amazon/B0h7Tc22Q",
+    "comment": "Rests like these are what keep chopsticks off the table at home."
   }
 }

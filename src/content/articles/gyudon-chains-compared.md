@@ -7,7 +7,7 @@ domain: food
 tags: [gyudon, beef-bowl, chain-restaurants, yoshinoya, matsuya, sukiya, first-trip]
 chain: [yoshinoya, matsuya, sukiya, nakau]
 publishedAt: "2026-11-26"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-05"
 checkedAt: "2026-11-26"
 heroImage: "./images/hero.webp"
 heroAlt: "Illustration of a steaming beef bowl with chopsticks"
@@ -17,14 +17,34 @@ measured:
     priceJpy: 498
     place: "Yoshinoya, official website price"
     note: "Official website price (tax included, eat-in) as of 2026-12-04; takeout is ¥489. Replace with the price actually paid at the field check."
+  - item: "Gyudon (large size)"
+    priceJpy: 740
+    place: "Yoshinoya, official website price"
+    note: "Official website price (tax included, eat-in) as of 2026-12-05; takeout is ¥726. Replace with the price actually paid at the field check."
+  - item: "Miso soup"
+    priceJpy: 96
+    place: "Yoshinoya, official website price"
+    note: "Official website price (tax included, eat-in) as of 2026-12-05; takeout is ¥95. Replace with the price actually paid at the field check."
   - item: "Gyumeshi beef bowl (regular size)"
     priceJpy: 480
     place: "Matsuya, official website price"
     note: "Official website price (tax included) as of 2026-12-04; the same price for eat-in and takeout. Replace with the price actually paid at the field check."
+  - item: "Gyumeshi beef bowl (large size)"
+    priceJpy: 700
+    place: "Matsuya, official website price"
+    note: "Official website price (tax included) as of 2026-12-05; miso soup is included with eat-in meals. Replace with the price actually paid at the field check."
   - item: "Gyudon (regular size / namimori)"
     priceJpy: 480
     place: "Sukiya, official website price"
     note: "Official website price (tax included) as of 2026-12-04; the same price for eat-in and takeout. Replace with the price actually paid at the field check."
+  - item: "Gyudon (large size)"
+    priceJpy: 680
+    place: "Sukiya, official website price"
+    note: "Official website price (tax included) as of 2026-12-05; the same price for eat-in and takeout. Replace with the price actually paid at the field check."
+  - item: "Miso soup"
+    priceJpy: 110
+    place: "Sukiya, official website price"
+    note: "Official price (tax included) as of 2026-12-05. Replace with the price actually paid at the field check."
   - item: "Oyakodon (regular size)"
     priceJpy: 480
     place: "Nakau, official website price"
@@ -141,6 +161,16 @@ faq:
 
 If you only learn one set of phrases, make it the ones that work in any shop: the [universal phrases for Japan](/universal-phrases/) cover the counter, the register, and the door, including every chain in this guide.
 
+**The short answer:**
+
+- **Best for:**
+  - **Yoshinoya:** a first gyudon, exactly as locals picture it.
+  - **Matsuya:** the only chain where miso soup comes free with eat-in meals (the other three charge for it), and limited-time menus to look forward to.
+  - **Sukiya:** groups, late nights, and anyone who wants options.
+  - **Nakau:** when half the group wants oyakodon or udon instead.
+- **Speed:** all four are fast. Yoshinoya is the fastest in and out: order at the counter, pay after eating. Matsuya and Nakau start at a ticket machine. Sukiya is slightly more relaxed, with ordering at your seat.
+- **Price per person:** about ¥500–¥900 for a beef bowl from regular to large. Matsuya is the only chain where miso soup is included free; Yoshinoya, Sukiya, and Nakau charge for it. Tax included.
+
 Ask a Tokyo office worker where they eat lunch and a beef bowl chain will come up within the first three answers. Gyudon (thin-sliced beef and onion simmered in a sweet soy broth, served over a bowl of rice) is Japan's original fast food: ordered in seconds, eaten in minutes, and priced so a full meal costs about the same as a coffee in most Western capitals.
 
 Three chains dominate, and locals do not treat them as interchangeable. People have a chain the way they have a football team. This page compares Yoshinoya, Matsuya, and Sukiya (plus Nakau, the fourth name that quietly covers oyakodon and udon) on the things that actually differ: how you order, what you get for the base price, and which one fits which moment.
@@ -174,7 +204,7 @@ Gyudon is chosen by mood and situation more than by appetite for beef specifical
 
 - **The rushed lunch.** Twenty minutes between meetings, a station nearby, no time to decide. Gyudon is the default answer because the decision was made years ago: you walk in already knowing your order.
 - **After overtime, late at night.** It is past ten, everything else is closing, and you want something hot, salty, and substantial before the train home. A beef bowl at a counter, eaten in silence among other tired people, is a Tokyo ritual.
-- **When money is tight but standards are not.** At the end of the month, or on a student budget, gyudon is how you eat a real, hot, cooked meal (meat, rice, sometimes soup) for the price of a convenience-store sandwich.
+- **When money is tight but standards are not.** At the end of the month, or on a student budget, gyudon is how you eat a real, hot, cooked meal (meat, rice, sometimes miso soup) for the price of a convenience-store sandwich.
 - **The morning after, or before a long day.** Chains open early or around the clock, and a beef bowl with a raw egg is a working breakfast for people who skip the pastry idea entirely.
 - **Pure habit and comfort.** Some people simply have a standing order (same chain, same size, tsuyudaku), and the craving is for that exact, known bowl. It is comfort food in the truest sense: predictable, warm, and unchanged.
 
@@ -184,11 +214,11 @@ If your mood is "hot, fast, cheap, and no thinking," you are in a gyudon mood. T
 
 | | Yoshinoya | Matsuya | Sukiya | Nakau |
 |---|---|---|---|---|
-| Price feel | Simple, low | Low, soup included | Low, many set deals | Low, oyakodon-led |
+| Price feel | Simple, low | Low, miso soup included | Low, many set deals | Low, oyakodon-led |
 | Ordering style | Order at the counter, pay after eating | Buy a ticket from the machine first | Order at your seat (tablet or staff), pay at the register | Buy a ticket from the machine first |
 | Speed | Fastest in and out | Fast once the ticket is bought | Fast, slightly more relaxed | Fast |
 | Signature | The original gyudon, unchanged for decades | Gyumeshi with miso soup included | Gyudon with toppings — cheese, kimchi, and seasonal specials | Oyakodon (chicken and egg) and udon, with gyudon alongside |
-| Best for | A first gyudon, exactly as locals picture it | A sit-down meal with soup, on a budget | Groups, late nights, and anyone who wants options | When half the group wants oyakodon or udon instead |
+| Best for | A first gyudon, exactly as locals picture it | Miso soup included with eat-in meals, on a budget | Groups, late nights, and anyone who wants options | When half the group wants oyakodon or udon instead |
 
 ## Yoshinoya: the original
 
@@ -198,7 +228,7 @@ Yoshinoya is the oldest of the four and the one that defined the dish. The menu 
 
 **What to know.** Because you pay afterwards, the phrase "okaikei o onegai shimasu" (the bill, please) is genuinely useful here. Regulars customize quietly: "tsuyudaku" for extra sauce is the famous one.
 
-## Matsuya: the ticket machine, and soup with everything
+## Matsuya: the ticket machine, and miso soup with everything
 
 Matsuya calls its bowl "gyumeshi" and runs the most systematic operation of the four. Its quiet superpower is that miso soup is included with most eat-in meals: order a beef bowl and a small bowl of soup simply arrives, which makes the same headline price stretch further.
 
@@ -249,7 +279,7 @@ The name says beef bowl, but regulars order across a much wider menu. The parts 
 
 ## How locals actually choose
 
-The honest answer is that most people do not re-decide every day. They pick the chain nearest their station or office, learn its flow once, and become regulars. Beyond habit, the split looks like this: Yoshinoya for the classic bowl eaten standing-adjacent in five minutes; Matsuya when you want soup and a slightly more complete meal for the same money; Sukiya for toppings, tables, families, and the middle of the night; Nakau when the craving is actually oyakodon or udon wearing a gyudon-chain price tag. Salarymen rotate by the day's appetite; students chase Sukiya's set deals; nobody is doing it wrong.
+The honest answer is that most people do not re-decide every day. They pick the chain nearest their station or office, learn its flow once, and become regulars. Beyond habit, the split looks like this: Yoshinoya for the classic bowl eaten standing-adjacent in five minutes; Matsuya when you want miso soup and a slightly more complete meal for the same money; Sukiya for toppings, tables, families, and the middle of the night; Nakau when the craving is actually oyakodon or udon wearing a gyudon-chain price tag. Salarymen rotate by the day's appetite; students chase Sukiya's set deals; nobody is doing it wrong.
 
 ## What was checked for this page
 
