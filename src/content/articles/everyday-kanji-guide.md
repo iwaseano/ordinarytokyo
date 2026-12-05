@@ -82,6 +82,12 @@ faq:
     answer: "Many come from the same roots, and Chinese readers will recognize a good share of this page. A few have drifted apart, though. 手紙 means a letter in Japanese and toilet paper in Chinese, so even fluent hanzi readers should trust the readings given here rather than guessing."
 ---
 
+<!-- Trial for issue #85: load Noto Sans JP as a webfont on this page only, so Japanese glyphs render in Japanese forms on every device. -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap');
+body { font-family: Inter, "Public Sans", "Noto Sans JP", sans-serif; }
+</style>
+
 **About the phrases in this guide:** every phrase below comes as a card. If pronouncing Japanese feels like too much, just open this page and show the card to the staff; you'll be understood. And if you do try saying it out loud, however it comes out, they'll be even happier that you tried.
 
 Nobody learns two thousand kanji for a two-week trip, and nobody needs to. Japan runs on a small working set of signs, and the same characters come back all day: on the door you are about to push, on the toilet you are looking for, on the menu, on the platform screen. This page collects the ones a visitor actually meets, grouped by where they appear. It assumes no Japanese at all: if you are the traveller standing in front of the sign, this is your starter set. Kanji are one of the first things learners trip over in Japanese, but if the language interests you, this is the place to start learning them. Learn them by sight and whole neighbourhoods of text go quiet, in a good way: the noise turns into instructions. And underneath the lists, five shared parts repeat inside signs you have never seen; they get their own section near the end.
