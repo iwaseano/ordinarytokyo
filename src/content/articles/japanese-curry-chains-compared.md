@@ -7,7 +7,7 @@ domain: food
 tags: [curry, chain-restaurants, comparison, coco-ichibanya, kanazawa-curry, first-trip]
 chain: [coco-ichibanya, gogo-curry, my-curry-shokudo, hinoya-curry]
 publishedAt: "2026-11-26"
-updatedAt: "2026-11-30"
+updatedAt: "2026-12-05"
 checkedAt: "2026-11-30"
 heroImage: "./images/hero.webp"
 heroAlt: "Illustration of Japanese curry and rice on a plate"
@@ -165,6 +165,16 @@ faq:
 
 If you only learn one set of phrases, make it the ones that work in any shop: the [universal phrases for Japan](/universal-phrases/) cover the counter, the register, and the door, including every chain in this guide.
 
+**The short answer:**
+
+- **Best for:**
+  - **CoCo Ichibanya:** when you want a standard Japanese curry.
+  - **Go Go Curry:** katsu curry in the Kanazawa style, the thick, dark sauce poured over the cutlet.
+  - **My Curry Shokudo:** the cheapest solid curry.
+  - **Hinoya Curry:** the old-school Tokyo curry.
+- **Speed:** Go Go Curry starts at the ticket machine: take a seat, and your number is called when the plate is ready. My Curry Shokudo and Hinoya Curry also start at a ticket machine at many stores. CoCo Ichibanya is the slowest of the four, because you sit down and build the plate step by step.
+- **Price per person:** about ¥550–¥950 for a signature plate, from My Curry Shokudo's plain original curry to Go Go Curry's roast katsu curry. The fukujinzuke pickles on the table are free. Tax included.
+
 Japanese curry is not a special-occasion food. It is what families cook on weeknights, what school cafeterias serve, and what office workers eat standing between meetings. The roux is thick and glossy, the spice is gentle unless you ask otherwise, and the plate always comes with rice and a small pile of bright red pickles. Because the dish started as home cooking, the chains that serve it compete on everyday things: price, speed, and how precisely you can tune the plate to your mood.
 
 This page compares four curry chains a first-time visitor is most likely to walk into in Tokyo: **CoCo Ichibanya**, the customisation specialist; **Go Go Curry**, the Kanazawa-style heavyweight; **My Curry Shokudo**, the curry specialty shop run by the Matsuya group; and **Hinoya Curry**, the old-school champion from Kanda, Tokyo's curry battleground.
@@ -196,7 +206,7 @@ A third mood is indecision. Curry accepts almost any topping and any appetite, s
 | | CoCo Ichibanya | Go Go Curry | My Curry Shokudo | Hinoya Curry |
 |---|---|---|---|---|
 | Price range | Mid — a topped curry costs more than a basic one | Mid — set sizes, few extras | Lowest of the four (plain curry ¥550) | Mid — katsu curry is the standard order |
-| How you order | Sit down and order from staff, or scan the table's QR code and order on your phone | Counter or ticket machine; fast, minimal steps | Ticket machine first, then sit down (many stores sit inside a Matsuya) | Ticket machine at many stores; counter seats |
+| How you order | Sit down and order from staff, or scan the table's QR code and order on your phone | Ticket machine; take a seat and your number is called | Ticket machine first, then sit down (many stores sit inside a Matsuya) | Ticket machine at many stores; counter seats |
 | The roux | Smooth and pourable — flows over the rice | Paste-thick, dark, between solid and liquid — clings to the rice | Middle-weight; a choice of sauces (original, European beef, spicy) | Sweet on the first bite, then the heat chases after it |
 | Spice control | Full control — numbered levels from sweet-mild to challenge-grade, plus rice weight in grams | Almost none — the sauce is fixed; choose size instead | Limited — sauce choice instead of a spice ladder | Fixed — one roux, sweet-then-hot |
 | Signature plate | Pork curry with your choice of toppings | Roast Katsu Curry: thick dark sauce, shredded cabbage, a pork cutlet on top | Roast Katsu Curry (¥780), or the ¥550 original curry | Signature Katsu Curry, cutlet breaded by hand in-store |
@@ -225,7 +235,7 @@ The satisfaction here is control. Locals have personal "usual" combinations, a r
 
 Go Go Curry serves Kanazawa curry, a regional style from the city of Kanazawa, and its roux is the exact opposite of CoCo Ichi's. Where CoCo's sauce pours, Go Go's barely moves: a very thick, dark, almost black roux that sits between solid and liquid, dense enough to cling to every grain of rice it touches and stay where the spoon puts it. The chain says the sauce is simmered through 55 steps over 5 hours, then rested for 55 hours to mature. It arrives in a stainless-steel dish, poured over the rice and over the pork cutlet on the signature plate, with shredded cabbage on the side and a drizzle of sauce on the cutlet. You eat it with a fork or a spork, Kanazawa style — a spoon would bend under the roux's authority. The flavour is rich and concentrated rather than fiery.
 
-The flow is the opposite of CoCo Ichi too. You order at the counter or a ticket machine, choose a size, and the plate arrives quickly. There is no spice ladder to climb and no topping spreadsheet. The customisation is deliberately small, which is the point. The cabbage is not decoration: its freshness cuts through the heaviness of the roux, eating them together is the intended balance, and refills of it are free at many stores.
+The flow is the opposite of CoCo Ichi too. You buy a ticket at the machine, choose a size, and take a seat; when the plate is ready, your number is called. There is no spice ladder to climb and no topping spreadsheet. The customisation is deliberately small, which is the point. The cabbage is not decoration: its freshness cuts through the heaviness of the roux, eating them together is the intended balance, and refills of it are free at many stores.
 
 Portions are serious. A medium is a full lunch for most people, and the larger sizes are aimed at students and workers who plan to skip dinner. If you finish a large and feel fine, you have understood something about Kanazawa.
 
