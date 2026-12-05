@@ -301,6 +301,7 @@ const structuredData = JSON.stringify([
 								<a href={`/go/${link.id}/`} data-affiliate-id={link.id} rel="sponsored">
 									{link.label}
 								</a>
+								{link.comment?.trim() && <p class="affiliate-list__comment">{link.comment.trim()}</p>}
 							</li>
 						))}
 					</ul>
