@@ -84,14 +84,17 @@ faq:
 
 **About the phrases in this guide:** every phrase below comes as a card. If pronouncing Japanese feels like too much, just open this page and show the card to the staff; you'll be understood. And if you do try saying it out loud, however it comes out, they'll be even happier that you tried.
 
-If you only learn one set of phrases, make it the ones that work in any shop: the [universal phrases for Japan](/universal-phrases/) cover the counter, the register, and the door, including every chain in this guide.
-
-Nobody learns two thousand kanji for a two-week trip, and nobody needs to. Japan runs on a small working set of signs, and the same characters come back all day: on the door you are about to push, on the toilet you are looking for, on the menu, on the platform screen. This page collects the ones a visitor actually meets, grouped by where they appear. It assumes no Japanese at all: if you are the traveller standing in front of the sign, this is your starter set. Learn them by sight and whole neighbourhoods of text go quiet, in a good way: the noise turns into instructions. And underneath the lists, five shared parts repeat inside signs you have never seen; they get their own section near the end.
+Nobody learns two thousand kanji for a two-week trip, and nobody needs to. Japan runs on a small working set of signs, and the same characters come back all day: on the door you are about to push, on the toilet you are looking for, on the menu, on the platform screen. This page collects the ones a visitor actually meets, grouped by where they appear. It assumes no Japanese at all: if you are the traveller standing in front of the sign, this is your starter set. Kanji are one of the first things learners trip over in Japanese, but if the language interests you, this is the place to start learning them. Learn them by sight and whole neighbourhoods of text go quiet, in a good way: the noise turns into instructions. And underneath the lists, five shared parts repeat inside signs you have never seen; they get their own section near the end.
 
 Two honest limits before the lists. First, readings: each entry gives the reading the sign itself uses, because that is the only one you need. Second, this is recognition only. You will never have to write any of these, and the locals do not expect you to.
 
+## The one set of phrases worth learning first
+
+If you only learn one set of phrases, make it the ones that work in any shop: the [universal phrases for Japan](/universal-phrases/) cover the counter, the register, and the door, including every chain in this guide.
+
 On this page:
 
+- [The one set of phrases worth learning first](#the-one-set-of-phrases-worth-learning-first)
 - [First, the numbers: reading prices](#first-the-numbers-reading-prices)
 - [Doors, entrances, and which way](#doors-entrances-and-which-way)
 - [Toilets](#toilets)
