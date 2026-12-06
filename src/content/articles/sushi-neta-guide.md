@@ -79,6 +79,7 @@ phrasesSay:
     romaji: Oishikatta desu
     en: "That was delicious."
     situation: "The direct compliment, right after gochisousama deshita. Both together are the full set."
+affiliateLinks: ["amazon-sushi-master-sakagami-book","amazon-art-and-science-of-sushi-book"]
 faq:
   - question: "Is salmon a traditional sushi topping?"
     answer: "No, and it is the most successful newcomer in sushi history. Raw salmon carries parasites in the wild, so Japan did not eat it raw for centuries. The salmon on today's nigiri is farmed fish raised for raw eating, promoted by Norway from the 1980s onward. Within one generation it went from absent to the most popular topping in the country."
