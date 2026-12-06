@@ -7,7 +7,7 @@ domain: infrastructure
 tags: [shinkansen, transport, tickets, phrases, first-trip]
 chain: []
 publishedAt: "2026-12-01"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-06"
 checkedAt: "2026-12-01"
 heroImage: "./images/hero.webp"
 heroAlt: "Illustration of a Shinkansen bullet train surrounded by station and travel symbols"
@@ -131,11 +131,11 @@ One boundary, matching our guide to Tokyo's city trains: this page covers only t
 
 ## The lines out of Tokyo
 
-Five families of trains leave Tokyo's Shinkansen platforms, run by two companies. Which one you want decides everything else on this page: the booking site, the IC options, even the luggage rules.
+Five families of trains leave Tokyo's Shinkansen platforms, run by two companies. Which one you want decides everything else on this page: the booking site, the IC options, even the luggage rules. For scale, Japan has ten Shinkansen lines in all; the five families below are the ones that start here.
 
 - **Tokaido Shinkansen (JR Central)**: the famous one, west along the Pacific coast: Nagoya (about 1 hour 40 minutes), Kyoto (just over 2 hours), and Shin-Osaka (2 hours 21 minutes at the fastest). Trains are the **Nozomi** (fastest, fewest stops), **Hikari**, and **Kodama** (stops everywhere). Most Nozomi and Hikari continue past Shin-Osaka onto the Sanyo Shinkansen to Hiroshima and Hakata (Fukuoka). This is the line for Kyoto and Osaka trips.
 - **Tohoku Shinkansen (JR East)**: north to Sendai (about 1 hour 30 minutes on the **Hayabusa**), Morioka, and Shin-Aomori. Hayabusa trains continue onto the Hokkaido Shinkansen to Shin-Hakodate-Hokuto, about 4 hours from Tokyo. The slower **Yamabiko** and the Tokyo–Sendai **Nasuno** fill in the stops.
-- **Akita and Yamagata Shinkansen (JR East)**: the **Komachi** splits from the Tohoku line at Morioka for Akita; the **Tsubasa** splits at Fukushima for Yamagata and Shinjo. Both run coupled to a Tohoku train out of Tokyo, then continue on their own: sit in the right half of the train.
+- **Akita and Yamagata Shinkansen (JR East)**: the **Komachi** splits from the Tohoku line at Morioka for Akita; the **Tsubasa** splits at Fukushima for Yamagata and Shinjo. Both run coupled to a Tohoku train out of Tokyo, then continue on their own: sit in the right half of the train. The Tsubasa's previous trains have a second career: the E3 series sets that ran the Yamagata Shinkansen carried their last passengers in December 2025, and one set was rebuilt with its seats removed as Japan's first freight-only Shinkansen. It now runs coupled to a Yamabiko between Morioka and Tokyo on weekdays, carrying parcels for JR East's Hako-byun service.
 - **Joetsu Shinkansen (JR East)**: over the mountains to Niigata, on the **Toki** and **Tanigawa**. This is also the line for Echigo-Yuzawa and the ski country in winter.
 - **Hokuriku Shinkansen (JR East / JR West)**: to Nagano, Toyama, Kanazawa (about 2 hours 30 minutes on the **Kagayaki**), and Tsuruga. The **Hakutaka** and **Asama** make more stops.
 
@@ -190,9 +190,11 @@ If you would rather board with an IC card than a paper ticket, [getting and char
 
 ## Column: what to watch from the platform
 
-Boarding starts before your train is called. At a terminal station the platform is a small theater, and four things are worth watching while you wait.
+Boarding starts before your train is called. At a terminal station the platform is a small theater, and six things are worth watching while you wait.
 
 - **The shape of the train.** That absurdly long nose is not styling. A train bursting out of a tunnel at full speed pushes a pressure wave ahead of it that exits with a bang, so the noses grew longer as the trains grew faster: on the Hayabusa's E5 series, the nose alone is 15 meters long, more than half the end car. Compare the shapes as different trains arrive: each generation is a different answer to the same physics problem.
+- **The snow plow.** In winter, look low at the nose of a Tohoku or Joetsu train: a plow blade sits under the front car, fitted to shove snow aside at speed on the lines that cross the snow country.
+- **The owl in the pantograph.** Look at the arm on the roof that collects power from the overhead wires: at speed it was once one of the loudest parts of the train. For the 500 series, engineers copied the serrated front edge of an owl's wing feathers, the feature that lets an owl fly almost without sound, onto the pantograph's supports. The tiny teeth break the airflow into small eddies, and the roar drops with it.
 - **The seven-minute cleaning.** At Tokyo Station, an arriving train leaves again about 12 minutes later, and once the arriving passengers are off, the cleaning crew has roughly seven of those minutes to turn the whole train around. Watch through the windows: one cleaner per car, collecting trash, wiping every tray table and window, changing headrest covers, checking for forgotten items. The crews line up on the platform and bow as the train comes in. The routine is famous enough to have a nickname overseas: the seven-minute miracle.
 - **The seats turning around.** Part of that same seven minutes: every seat is rotated 180 degrees, so the whole train faces the new direction of travel and nobody rides backwards. The trick works for passengers too: seat pairs rotate (there is a pedal at the base of the seat), so a group of four can turn two rows and face each other.
 - **The special trains.** Two kinds of trains wear something other than the standard colors. The first you cannot plan for: about once every ten days, a bright yellow Shinkansen passes through: **Doctor Yellow**, the inspection train that checks the tracks and overhead wires at full speed. It carries no passengers and its schedule is never published, so a sighting is pure luck: which is exactly why seeing one is said to bring good fortune. Time is short: JR Central's set retired in 2025, and JR West's last set makes its final inspection runs in January 2027. The second kind you *can* plan for: collaboration trains wrapped in anime and character art, running as ordinary services you board with a normal ticket. The current one is JR West's **ONE PIECE Shinkansen**: three differently decorated trains running as Kodama services between Shin-Osaka and Hakata, west of where most Tokaido trains turn back (JR West's official site publishes the running days; which of the three designs you get is luck). They follow a famous lineage: the Evangelion-themed 500 TYPE EVA (2015–2018) and the pink Hello Kitty Shinkansen, which ran until May 2026.
@@ -211,7 +213,7 @@ The line split matters: **JR East's Shinkansen have no baggage-space reservation
 
 ## Manners on board
 
-The Shinkansen is quiet by design, and the rules are mostly about not exporting noise and not wasting the short stops.
+The Shinkansen is quiet by design. Part of the quiet is the track itself: the rails are welded into long continuous lengths, the longest running 30 km (about 19 miles) without a single joint, so the seams that make ordinary trains click and clatter are mostly absent. The rules on board are mostly about not exporting noise and not wasting the short stops.
 
 - **Phone calls happen in the deck.** Browsing and texting at your seat are fine, but voice calls are not: both JR companies ask passengers to take calls in the deck areas between cars. Set your phone to silent (manner mode) for the ride.
 - **A word before you recline.** Reclining is your right, but the custom is a quick acknowledgement to the passenger behind: a glance, a nod, or the phrase card on this page. It costs two seconds and is universally appreciated.
