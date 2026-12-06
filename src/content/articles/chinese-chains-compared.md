@@ -7,7 +7,7 @@ domain: food
 tags: [chinese-food, gyoza, chain-comparison, restaurants, osaka-ohsho, drink-bar, first-trip]
 chain: [gyoza-no-ohsho, osaka-ohsho, hidakaya, bamiyan]
 publishedAt: "2026-11-26"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-06"
 checkedAt: "2026-11-26"
 heroImage: "./images/hero.webp"
 heroAlt: "Illustration of gyoza on a plate surrounded by Chinese restaurant items"
@@ -134,6 +134,16 @@ faq:
 **About the phrases in this guide:** every phrase below comes as a card. If pronouncing Japanese feels like too much, just open this page and show the card to the staff; you'll be understood. And if you do try saying it out loud, however it comes out, they'll be even happier that you tried.
 
 If you only learn one set of phrases, make it the ones that work in any shop: the [universal phrases for Japan](/universal-phrases/) cover the counter, the register, and the door, including every chain in this guide.
+
+**The short answer:**
+
+- **Best for:**
+  - **Gyoza no Ohsho:** a proper, hearty machi-chuka meal.
+  - **Osaka Ohsho:** the same gyoza-first meal, in a more standardized form.
+  - **Hidakaya:** the cheapest fast meal near a station, or a casual drink after work.
+  - **Bamiyan:** groups, families, and unhurried meals.
+- **Speed:** Hidakaya is the fastest, with a short menu turned around in minutes. At both Ohsho chains you sit down, order with staff, and pay at the register on the way out. Bamiyan is the relaxed one: order on the tablet at your table, and a serving robot may bring the food.
+- **Price per person:** about ¥650–¥1,400 for one main dish. Almost nobody stops at a plate of gyoza alone: a single main such as Bamiyan's fried rice runs about ¥650, and limited-time menus reach about ¥1,400. At Bamiyan the drink bar costs extra per person (¥219 with a meal before 17:00). Tax included.
 
 Walk into any Japanese town and you will find a Chinese restaurant that has been there for decades: red sign, steam on the windows, a cook working a wok at speed. That neighborhood institution, the *machi-chuka* ("town Chinese place"), is where Japanese people actually eat Chinese food. The four chains in this article are that culture, scaled up: Gyoza no Ohsho, Osaka Ohsho, Hidakaya, and Bamiyan took the machi-chuka formula of fast, cheap, filling dishes and made it identical from city to city.
 
