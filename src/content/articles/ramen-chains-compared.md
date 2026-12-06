@@ -7,7 +7,7 @@ domain: food
 tags: [ramen, chain-restaurants, comparison, first-trip]
 chain: [ichiran, ippudo, tenkaippin]
 publishedAt: "2026-11-26"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-06"
 checkedAt: "2026-11-29"
 heroImage: "./images/hero.webp"
 heroAlt: "Illustration of noodles lifted from a ramen bowl with chopsticks"
@@ -103,6 +103,15 @@ faq:
 **About the phrases in this guide:** every phrase below comes as a card. If pronouncing Japanese feels like too much, just open this page and show the card to the staff; you'll be understood. And if you do try saying it out loud, however it comes out, they'll be even happier that you tried.
 
 If you only learn one set of phrases, make it the ones that work in any shop: the [universal phrases for Japan](/universal-phrases/) cover the counter, the register, and the door, including every chain in this guide.
+
+**The short answer:**
+
+- **Best for:**
+  - **Ichiran:** solo diners, first-timers, and anyone who wants zero conversation.
+  - **Ippudo:** groups, a relaxed meal, and a gentler introduction to tonkotsu.
+  - **Tenkaippin:** broth maximalists and the curious.
+- **Speed:** Ichiran is the fastest in and out: ticket machine, order sheet, and the bowl arrives through the curtain a few minutes later. Tenkaippin is quick too, ordered at the counter or your seat. Ippudo is the slow one of the three, a sit-down restaurant where you order from the menu and pay on the way out.
+- **Price per person:** about ¥850–¥1,200 for a standard bowl of each chain's signature ramen, from Ippudo's Shiromaru Classic to Ichiran's Natural Tonkotsu in central Tokyo. Tax included.
 
 Ramen is the Japanese food most visitors arrive already dreaming about, and the one where the ordering systems differ the most from shop to shop. Japan's big ramen chains have each turned ordering into a small ceremony of their own: a ticket machine and a written order sheet at one, a relaxed restaurant menu at another, a single thick broth with a cult following at the third.
 
