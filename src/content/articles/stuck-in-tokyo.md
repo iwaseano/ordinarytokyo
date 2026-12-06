@@ -75,6 +75,10 @@ phrasesSay:
     romaji: "Byouin wa doko desu ka?"
     en: "Where is a hospital?"
     situation: "For illness or injury that is not an emergency. For an emergency, call 119: the ambulance ride is free, though the treatment at the hospital is not."
+  - jp: "避難場所はどこですか？"
+    romaji: "Hinan basho wa doko desu ka?"
+    en: "Where is the evacuation area?"
+    situation: "After an earthquake, or whenever staff are directing people to gather in a safe open space."
   - jp: "バッグをなくしました"
     romaji: "Baggu wo nakushimashita"
     en: "I lost my bag."
@@ -226,6 +230,18 @@ Tokyo runs a lost property system that actually works, and the recovery rates ar
 For a cold, a stomach bug, or travel exhaustion, start with rest and a drugstore: Japanese pharmacies stock effective over-the-counter medicine, and the pharmacist can advise within limits. When you need an actual doctor, there is a phone line for exactly your situation. In Tokyo, the number is 03-5285-8181, the metropolitan medical information service for foreign patients, every day from 9:00 to 20:00, in English, Chinese, Korean, Thai, and Spanish. They will point you to a hospital or clinic that can work in your language, and they can explain how medical care and medical costs work in Japan, including what to expect if you have no Japanese health insurance. That number is for Tokyo only: other regions run the same kind of call center under different numbers, and the Ministry of Health, Labour and Welfare keeps the full list, linked below. For a problem that is not medical but still needs an official answer in your language, the Tokyo Multilingual Consultation Navi (0120-142-142, weekdays 10:00 to 16:00) covers daily life in fourteen languages. And when it is a real emergency, none of the above applies: call 119. The ambulance ride itself is free, but the treatment at the hospital is charged like any other medical care, and without Japanese insurance you pay the full amount there and claim it back from your travel insurance later, so keep every receipt.
 
 - <a href="https://www.mhlw.go.jp/stf/newpage_33178.html" target="_blank" rel="noopener noreferrer">Ministry of Health, Labour and Welfare: Information on Local Call Centers (When you are outside Tokyo and need your region's medical call center) [external site]</a>
+
+### When the ground shakes
+
+Earthquakes are part of the deal in Japan, and most are small. The system around them is built to give you seconds of warning and clear instructions. Japan's earthquake early warning makes phones across the area buzz with a loud, distinctive alarm and a Japanese message a few seconds before strong shaking arrives. Whether a visiting phone receives it depends on the carrier and the handset, so the reliable route for travellers is the Safety tips app, run by the Japan National Tourism Organization: it pushes the same early warnings, plus tsunami and severe weather alerts, in English and fourteen other languages, and it is free.
+
+Two things worth knowing before your first one. Modern Japanese buildings are engineered for earthquakes, with seismic resistance and base isolation built in, and collapses are rare: in most quakes the danger is falling objects, not the building itself, so there is no need to panic. And Japan measures shaking on its own intensity scale, shindo, which the alerts announce. At shindo 3 or 4, most Japanese barely look up. At 5 and above, everyone treats it as a big one.
+
+When the shaking starts: get low, cover your head, and hold on to something solid. A table is the standard shelter. In a tall building, the sway can feel bigger than the quake itself, and the upper floors can keep swinging gently after the ground has stopped. That slow sway is the building absorbing the energy, not failing. Stay away from windows, tall shelves, and vending machines, and do not run outside: falling glass and signs are the bigger danger. In a train, hold a rail or a strap and follow the staff; trains stop on their own. When it stops, expect aftershocks, use the stairs rather than the elevator, and check for fire before anything else. If you are near the sea or a river mouth and the shaking was long or strong, move to higher ground without waiting to be told: a tsunami arrives on its own schedule.
+
+Afterwards, the official word comes from NHK World (English TV, radio, and app) and from station and shop staff, who are drilled for exactly this. Big parks and school grounds marked as evacuation areas are the gathering points, and convenience stores and gas stations signed as return-home support stations give out water, toilets, and road information when transport stops. The phrase card at the bottom of this page asks where the evacuation area is.
+
+- <a href="https://www.jnto.go.jp/safety-tips/eng/app.html" target="_blank" rel="noopener noreferrer">Japan National Tourism Organization: Safety tips app (When you want earthquake and tsunami alerts in your language) [external site]</a>
 
 This page grows. As new guides are published, the entries above gain links, and the situations without a guide get one. If you are standing on that street corner right now: koban first, phrase cards second, and the deep breath is free.
 
