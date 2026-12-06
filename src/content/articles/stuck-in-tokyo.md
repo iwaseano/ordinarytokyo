@@ -139,6 +139,7 @@ Jump straight to your situation:
 - [When Japanese Chinese food is the plan](/chinese-chains-compared/)
 - [When noodles are the plan: udon and soba](/udon-soba-chains-compared/)
 - [When conveyor-belt sushi is the plan](/kaiten-sushi-chains-compared/)
+- [When you want to know what is on top of the rice](/sushi-neta-guide/)
 - [When a cafe break is the plan](/cafe-chains-compared/)
 - [When ramen is the plan](/ramen-chains-compared/)
 - [When a hamburg steak is the plan](/hamburg-steak-chains-compared/)
