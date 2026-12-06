@@ -86,5 +86,25 @@
     "label": "CRASPIRE Ceramic Chopstick Rests Japanese Floral (5 Pieces) (Amazon)",
     "url": "https://link.amazon/B0h7Tc22Q",
     "comment": "Rests like these are what keep chopsticks off the table at home."
+  },
+  "amazon-sushi-master-sakagami-book": {
+    "label": "Nick Sakagami Sushi Master hardcover book (Amazon)",
+    "url": "https://link.amazon/B0iJ0JhXg",
+    "comment": "For readers who want to judge fish quality and learn the terms chefs use."
+  },
+  "amazon-art-and-science-of-sushi-book": {
+    "label": "Tuttle The Art and Science of Sushi hardcover book (Amazon)",
+    "url": "https://link.amazon/B04X7LMOj",
+    "comment": "A deep dive into Edomae ingredients and technique, for readers who want the science."
+  },
+  "amazon-tuttle-japanese-kanji-and-kana-guide": {
+    "label": "Tuttle Japanese Kanji & Kana, a complete guide to the Japanese writing system (Amazon)",
+    "url": "https://link.amazon/B02Xj5qM7",
+    "comment": "The standard reference for looking up kanji and kana while travelling in Japan."
+  },
+  "amazon-japanese-kanji-for-beginners-140-workbook": {
+    "label": "Dr Asuka Tsuchiya Japanese Kanji for Beginners workbook, 140 kanji, JLPT N5 level (Amazon)",
+    "url": "https://link.amazon/B0cOn1Lil",
+    "comment": "A workbook for practising the first 140 kanji, aimed at complete beginners."
   }
 }

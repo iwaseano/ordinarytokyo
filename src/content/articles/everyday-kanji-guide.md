@@ -71,6 +71,7 @@ phrasesSay:
     romaji: "Kono kanji no imi wa nan desu ka?"
     en: "What does this kanji mean?"
     situation: "For the one sign your phone could not make sense of."
+affiliateLinks: ["amazon-tuttle-japanese-kanji-and-kana-guide","amazon-japanese-kanji-for-beginners-140-workbook"]
 faq:
   - question: "Do I need to learn how to write kanji?"
     answer: "No. Travelling needs recognition, not writing. Your job is to look at 出口 and know it means exit before you walk through the wrong door. Nobody will ever hand you a pen. Learn the shapes the way you learn road signs at home: by what they do, not by how they are drawn."
