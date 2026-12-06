@@ -7,7 +7,7 @@ domain: food
 tags: [udon, soba, noodles, chain-restaurants, first-trip]
 chain: [marugame-seimen, hanamaru-udon, fuji-soba]
 publishedAt: "2026-11-26"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-06"
 checkedAt: "2026-11-28"
 heroImage: "./images/hero.webp"
 heroAlt: "Illustration of noodles lifted from a bowl with chopsticks"
@@ -146,6 +146,15 @@ faq:
 **About the phrases in this guide:** every phrase below comes as a card. If pronouncing Japanese feels like too much, just open this page and show the card to the staff; you'll be understood. And if you do try saying it out loud, however it comes out, they'll be even happier that you tried.
 
 If you only learn one set of phrases, make it the ones that work in any shop: the [universal phrases for Japan](/universal-phrases/) cover the counter, the register, and the door, including every chain in this guide.
+
+**The short answer:**
+
+- **Best for:**
+  - **Marugame Seimen:** building exactly the bowl you want, one tempura piece at a time.
+  - **Hanamaru Udon:** the cheapest hot noodle lunch.
+  - **Fuji Soba:** a bowl between trains, eaten standing.
+- **Speed:** all three are fast. Marugame Seimen and Hanamaru Udon use a self-service line that takes a few minutes from tray to register. Fuji Soba is the fastest: buy a ticket first, hand it over, and the bowl arrives in a minute or two.
+- **Price per person:** about ¥350–¥950, from Hanamaru Udon's small kake udon to a bowl loaded with tempura. Toppings move the price more than the noodles do: at the two self-service chains, each tempura piece adds to the bowl. Tax included.
 
 If gyudon is Japan's rice bowl, udon and soba are its noodles: the meal people eat when they want something hot, fast, and cheap without thinking about it. Station platforms, shopping streets, and office districts all have a noodle counter, and the two big formats are opposites in everything except speed: the self-service udon line, where you build your own tray, and the standing soba shop, where you eat at a counter and leave.
 
