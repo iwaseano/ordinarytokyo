@@ -7,7 +7,7 @@ domain: food
 tags: [cafe, coffee, doutor, komeda, starbucks, tullys, renoir, excelsior, pronto, morning-service, chain-restaurants, first-trip]
 chain: [doutor, komeda, starbucks, tullys, renoir, excelsior, pronto]
 publishedAt: "2026-11-26"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-06"
 checkedAt: "2026-11-26"
 heroImage: "./images/hero.webp"
 heroAlt: "Illustration of a coffee cup surrounded by cafe items"
@@ -152,6 +152,19 @@ faq:
 **About the phrases in this guide:** every phrase below comes as a card. If pronouncing Japanese feels like too much, just open this page and show the card to the staff; you'll be understood. And if you do try saying it out loud, however it comes out, they'll be even happier that you tried.
 
 If you only learn one set of phrases, make it the ones that work in any shop: the [universal phrases for Japan](/universal-phrases/) cover the counter, the register, and the door, including every chain in this guide.
+
+**The short answer:**
+
+- **Best for:**
+  - **Doutor:** a fast coffee near the station, and a working lunch sandwich.
+  - **Komeda:** a slow breakfast, families, and a long conversation.
+  - **Starbucks:** working or studying, meeting someone, and a reliable rest stop.
+  - **Tully's:** a relaxed work session, and a softer alternative when Starbucks is packed.
+  - **Café Renoir:** business meetings, long calm stays, and reading.
+  - **Excelsior Caffé:** a calmer station-area coffee, and a cake break.
+  - **Pronto:** lunch near the office, and an easy first drink of the evening.
+- **Speed:** Doutor is the fastest, built for an eight-minute stop at the station front. Starbucks, Tully's, Excelsior Caffé, and Pronto run the same counter order. Komeda and Café Renoir are the slow seats: sit first, order at the table, and pay at the register on the way out.
+- **Price per person:** about ¥300–¥700 for the house coffee, from Doutor's blend to the top of Komeda's by-store range. At Komeda in the morning, toast and an egg come with the drink at no extra charge. Café Renoir is not in the range: it prices by store and publishes no standard price. Tax included.
 
 Every neighborhood in Tokyo runs on cafe chains, and the chains are not interchangeable. One is where salarymen drink a coffee in eight minutes before a train. One is a brick-walled time capsule where breakfast arrives free with your drink and nobody has hurried since 1968. One is the green logo you already know, doing a slightly different job here than it does at home. And there are more: a second American chain with softer chairs, a premium coffee house that charges for quiet, an Italian-style espresso bar hiding inside the Doutor family, and a cafe that turns into a bar when the sun goes down. This page compares seven chains (Doutor, Komeda, Starbucks, Tully's, Café Renoir, Excelsior Caffé, and Pronto) on the things that actually differ: how you order, what the coffee costs you in time and money, and which mood each one is for.
 
