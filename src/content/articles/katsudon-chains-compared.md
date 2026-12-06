@@ -7,7 +7,7 @@ domain: food
 tags: [katsudon, tonkatsu, chain-restaurants, comparison, first-trip]
 chain: [katsuya, matsunoya, katsuan]
 publishedAt: "2026-11-26"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-06"
 checkedAt: "2026-11-26"
 heroImage: "./images/hero.webp"
 heroAlt: "Illustration of a pork cutlet over a bowl of rice"
@@ -100,6 +100,15 @@ faq:
 **About the phrases in this guide:** every phrase below comes as a card. If pronouncing Japanese feels like too much, just open this page and show the card to the staff; you'll be understood. And if you do try saying it out loud, however it comes out, they'll be even happier that you tried.
 
 If you only learn one set of phrases, make it the ones that work in any shop: the [universal phrases for Japan](/universal-phrases/) cover the counter, the register, and the door, including every chain in this guide.
+
+**The short answer:**
+
+- **Best for:**
+  - **Katsuya:** your first katsudon, the reference standard.
+  - **Matsunoya:** eating as cheaply as possible, and big appetites.
+  - **Katsuan:** when someone in your group wants something other than katsudon.
+- **Speed:** all three fry the cutlet after you order, so the bowl takes about five to ten minutes. Matsunoya starts at a ticket machine. Katsuya uses a ticket machine or the counter, depending on the store. At Katsuan you order at the counter and pay at the register when you leave.
+- **Price per person:** about ¥650–¥700 for each chain's standard katsudon. Tax included.
 
 Before a big exam, a job interview, or a match that matters, a lot of people in Japan eat the same thing the night before: katsudon. The reason is a pun: *katsu*, the fried pork cutlet, sounds exactly like *katsu*, "to win." Underneath the wordplay is a very practical meal: a freshly fried cutlet, simmered for a moment in sweet dashi broth with onion and egg, laid over a full bowl of rice. It is fast, it is filling, and it costs about the same as a coffee-shop lunch.
 

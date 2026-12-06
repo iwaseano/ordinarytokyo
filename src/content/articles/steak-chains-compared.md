@@ -7,7 +7,7 @@ domain: food
 tags: [steak, chain-restaurant, comparison, first-trip]
 chain: [ikinari-steak, billy-the-kid, mansei]
 publishedAt: "2026-12-01"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-06"
 checkedAt: "2026-12-01"
 heroImage: "./images/hero.webp"
 heroAlt: "Editorial illustration of a thick steak sizzling on a cast-iron plate, with a knife, fork, and a small bowl of rice"
@@ -151,6 +151,15 @@ faq:
 **About the phrases in this guide:** every phrase below comes as a card. If pronouncing Japanese feels like too much, just open this page and show the card to the staff; you'll be understood. And if you do try saying it out loud, however it comes out, they'll be even happier that you tried.
 
 If you only learn one set of phrases, make it the ones that work in any shop: the [universal phrases for Japan](/universal-phrases/) cover the counter, the register, and the door, including every chain in this guide.
+
+**The short answer:**
+
+- **Best for:**
+  - **Ikinari Steak:** a fast, solo, meat-focused meal, and a good first steak in Japan.
+  - **Billy the Kid:** groups, big appetites, and late-night steak runs, when dinner should be an event.
+  - **Mansei:** wagyu done properly, celebrations, and Akihabara sightseeing with a meal attached.
+- **Speed:** Ikinari Steak is built for speed: you order from the menu at your seat, and locals are in and out in about half an hour. Billy the Kid and Mansei are slower table-service meals, and Billy the Kid is dinner only, opening in the evening and running late.
+- **Price per person:** about ¥2,200–¥4,950 for a signature steak: Ikinari Steak's Wild Steak (200g, steak only) at the low end, and Billy the Kid's Texas Steak Set (450g, with rice, salad, and coffee) at the high end. Mansei's wagyu Mansei Steak (120g) sits in between, with rice sets charged separately. Tax included.
 
 Steak in Japan is not a white-tablecloth category. It is an everyday celebration: thick beef on a screaming-hot iron plate, rice instead of fries, sauce you pour yourself while it sizzles. And like most Japanese food categories, it has split into personalities. One chain turned steak into fast food, with standing counters and beef sold by the gram. One Tokyo-born house serves frontier-size plates in a saloon straight out of the American West. And one Akihabara institution has been selling meat since 1949, and treats wagyu the way a family butcher would: because that is what it started as.
 

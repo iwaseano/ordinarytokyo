@@ -7,7 +7,7 @@ domain: food
 tags: [hamburg-steak, chain-restaurant, comparison, first-trip]
 chain: [bikkuri-donkey, big-boy]
 publishedAt: "2026-11-26"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-06"
 checkedAt: "2026-12-01"
 heroImage: "./images/hero.webp"
 heroAlt: "Editorial illustration of a sizzling hamburg steak on an iron plate with rice and salad"
@@ -110,6 +110,14 @@ faq:
 **About the phrases in this guide:** every phrase below comes as a card. If pronouncing Japanese feels like too much, just open this page and show the card to the staff; you'll be understood. And if you do try saying it out loud, however it comes out, they'll be even happier that you tried.
 
 If you only learn one set of phrases, make it the ones that work in any shop: the [universal phrases for Japan](/universal-phrases/) cover the counter, the register, and the door, including every chain in this guide.
+
+**The short answer:**
+
+- **Best for:**
+  - **Bikkuri Donkey:** first-timers and families who want the classic hamburg experience, complete on one wooden plate.
+  - **Big Boy:** groups, big appetites, and slow lunches, plus anyone who wants to finish their own hamburg on the tabletop grill.
+- **Speed:** both chains are sit-down family restaurants, not fast food. Bikkuri Donkey is the quicker meal: you order from the big wooden menu and the dish arrives complete. Big Boy takes longer on purpose, because you finish the Oodawara on the tabletop grill and the salad bar invites return trips.
+- **Price per person:** about ¥1,000–¥1,850 for the signature order at each chain: the Bikkuri Donkey hamburg dish (hamburg, rice, and salad on one plate) at the low end, and Big Boy's Oodawara hamburg with the full bar set (salad, soup, curry, and rice bars) at the high end. Tax included.
 
 Order a "hamburger" in Japan expecting a bun and you may be surprised. What arrives instead is **hamburg steak** (ハンバーグ, *hanbaagu*): a thick, seasoned ground-meat patty sizzling on an iron plate, covered in sauce, with rice on the side. It is one of Japan's defining home dishes (the thing many people grew up eating at their family table), and like a lot of home cooking here, it became a restaurant category of its own.
 
