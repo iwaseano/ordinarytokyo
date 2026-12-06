@@ -7,7 +7,7 @@ domain: food
 tags: [kaiten-sushi, conveyor-belt-sushi, sushi, chain-restaurants, sushiro, kura-sushi, hama-sushi, first-trip]
 chain: [sushiro, kura-sushi, hama-sushi]
 publishedAt: "2026-11-26"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-06"
 checkedAt: "2026-11-28"
 heroImage: "./images/hero.webp"
 heroAlt: "Illustration of sushi plates on a conveyor belt"
@@ -128,6 +128,8 @@ Modern chains have changed the balance of that system in two ways. First, **touc
 One distinction matters, for hygiene and for nerves. The classic image of kaiten sushi (every plate circling past every diner, anyone free to take anything) is not how these three chains mainly work. The shared belt still turns, but with a small, covered selection. The main event is what you order: it is made for you, travels the express lane, and stops at your seat: delivered into your own space, untouched by the room. Some older and smaller sushi shops still run the free-grab belt as the main system; at Sushiro, Kura Sushi, and Hama Sushi, treat the belt as a display case and the lane as your delivery route.
 
 One more piece of the setup matters: tea is free and self-service. Powdered green tea and a hot-water tap sit at every seat. Making your own tea is the first small ritual of the meal, and it is covered in the manners section below.
+
+- [When you want to know what is on top of the rice before a plate reaches you: the sushi neta field guide](/sushi-neta-guide/)
 
 ## When locals crave it
 
